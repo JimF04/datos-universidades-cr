@@ -1,0 +1,200 @@
+{
+ "id": "463",
+ "universidad": "TEC",
+ "carrera": "Maestría en Computación",
+ "codigo": "463",
+ "nombre": "Plan 463 · MAESTRIA EN COMPUTACION CON ENFASIS EN SISTEMAS DE INFORMACION -  PROFESIONAL.",
+ "grado": "Maestría",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "MC6001",
+     "nombre": "Coloquios",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6002",
+     "nombre": "Comunicación científica",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MC6201",
+     "nombre": "Diseño de software",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6202",
+     "nombre": "Administración de proyectos i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6203",
+     "nombre": "Administración de la función de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8890",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "MC6007",
+     "nombre": "Bases de datos avanzadas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6204",
+     "nombre": "Administración de proyectos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6205",
+     "nombre": "Reingeniería de procesos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8891",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MC7206",
+     "nombre": "Planificación estratégica de tecnología de información",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7207",
+     "nombre": "Outsourcing tecnológico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7208",
+     "nombre": "Inteligencia de negocios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7209",
+     "nombre": "Ingeniería de requerimientos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "MC7210",
+     "nombre": "Adquisición de tecnología de información",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC7206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7211",
+     "nombre": "Negocios electrónicos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7705",
+     "nombre": "Proyecto de graduación",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,124 @@
+{
+ "id": "1001",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Ingeniería Agrícola",
+ "codigo": "1001",
+ "nombre": "Plan 1001 · LIC. EN INGENIERIA AGRICOLA",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AA5311",
+     "nombre": "Diseños experimentales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5216",
+     "nombre": "Gerencia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5209",
+     "nombre": "Concreto y estructuras",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5211",
+     "nombre": "Programación y aplicación de software",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AE5121",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5106",
+     "nombre": "Agrometeorología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5309",
+     "nombre": "Diseño estructuras hidráulicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA5209"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "IA5005",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AA5311"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5307",
+     "nombre": "Aguas subterráneas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5406",
+     "nombre": "Relación suelo implemento",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA6310",
+     "nombre": "Métodos de riego",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

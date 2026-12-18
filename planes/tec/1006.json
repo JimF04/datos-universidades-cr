@@ -1,0 +1,73 @@
+{
+ "id": "1006",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Ingeniería Agrícola",
+ "codigo": "1006",
+ "nombre": "Plan 1006 · INGENIERIA AGRICOLA LICENCIATURA PARA EGRESADOS",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1224",
+     "nombre": "Inglés iii para ingeniería agrícola",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4003",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "IA4209",
+     "nombre": "Diseños experimentales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5002",
+     "nombre": "Electiva iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MA2116",
+     "nombre": "Matemática aplicada para ingeniería",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

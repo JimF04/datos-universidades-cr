@@ -1,0 +1,539 @@
+{
+ "id": "13622-1",
+ "universidad": "UNA",
+ "carrera": "Enseñanza del Arte y Comunicación Visual",
+ "nombre": "Bachillerato y Licenciatura en la Enseñanza del Arte y Comunicación Visual",
+ "codigo": "BA-ENACOV 2013-10 / LI-ENACOV 2013-10",
+ "grado": "Bachillerato y Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13622",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13622/BACH.%20Y%20LIC.%20ENSEN%cc%83.%20ARTE%20Y%20COMUNICACIO%cc%81N%20VISUAL.pdf?sequence=3&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ACA409",
+     "nombre": "Dibujo 1",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA410",
+     "nombre": "Introducción a la Historia del Arte",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo Anual",
+   "cursos": [
+    {
+     "sigla": "ACA411",
+     "nombre": "Módulo Integrador 1, Métodos de Diseño e Investigación",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA411",
+     "nombre": "Módulo Integrador 1, Métodos de Diseño e Investigación (A)",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ACA419",
+     "nombre": "Dibujo 2",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA420",
+     "nombre": "Historia del Arte de la Antigüedad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ACA429",
+     "nombre": "Dibujo 3",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB307",
+     "nombre": "Fundamentos de la Educación en Artes Visuales 1",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA430",
+     "nombre": "Historia del Arte del Medievo, Renacimiento y Barroco",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEX329",
+     "nombre": "Seminario de Formación Pedagógica: pedagogía y procesos educativos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEX330",
+     "nombre": "Desarrollo Docente y Escenarios de la Vida Profesional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB313",
+     "nombre": "Fundamentos de la Educación en Artes Visuales 2",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ACA439",
+     "nombre": "Dibujo 4",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA440",
+     "nombre": "Historia del Arte Europeo, Rococó, Pos-impresionismo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEX331",
+     "nombre": "Mediación Pedagógica para la Educación Inclusiva",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEX323",
+     "nombre": "Desarrollo Humano y Teorías de Aprendizaje",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ACA449",
+     "nombre": "Dibujo 5",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA450",
+     "nombre": "Historia del Arte Occidental Siglo XX 1900-1950",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY332",
+     "nombre": "Currículum y Planeamiento Didáctico para el Arte y la Comunicación Visual",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY320",
+     "nombre": "Recursos Didácticos para el Aprendizaje del Arte y la Comunicación Visual",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA488",
+     "nombre": "Tecnología Informática",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ACA459",
+     "nombre": "Dibujo 6",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA460",
+     "nombre": "Historia del Arte Occidental Siglo XX 1960-2000",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY334",
+     "nombre": "Didáctica para el Aprendizaje del Arte y la Comunicación Visual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY335",
+     "nombre": "Evaluación de los Aprendizajes para la Enseñanza del Arte y la Comunicación Visual",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB308",
+     "nombre": "Énfasis en Escultura A2",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB309",
+     "nombre": "Énfasis en Pintura A2",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB310",
+     "nombre": "Énfasis en Grabado A2",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB311",
+     "nombre": "Énfasis en Cerámica A2",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB312",
+     "nombre": "Énfasis en Textiles A2",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB316",
+     "nombre": "Énfasis en Diseño Gráfico 2",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB317",
+     "nombre": "Énfasis en Diseño Ambiental 2",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ACA470",
+     "nombre": "Historia del Arte Latinoamericano 1",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY450",
+     "nombre": "Desafíos Didácticos en la Práctica Docente para el Arte y la Comunicación Visual",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB305",
+     "nombre": "Énfasis en Cerámica A1",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA469",
+     "nombre": "Estrategias de Comunicación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ACA481",
+     "nombre": "Historia del Arte Latinoamericano 2",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY451",
+     "nombre": "Seminario de Innovación y Producción Educativa para el Arte y la Comunicación Visual",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo III BACHILLERATO",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel V, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ACA501",
+     "nombre": "Historia del Arte Costarricense I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB502",
+     "nombre": "Lectura Dirigida I",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY532",
+     "nombre": "Didáctica Crítica para el Arte y la Comunicación Visual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY533",
+     "nombre": "Investigación Cualitativa para el Arte y la Comunicación Visual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel V, ciclo Anual",
+   "cursos": [
+    {
+     "sigla": "ACA500",
+     "nombre": "Taller de la Creatividad Artística",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB500",
+     "nombre": "Programación trabajo final de graduación OPCIÓN A",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA500",
+     "nombre": "Taller de la Creatividad Artística (A)",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB500",
+     "nombre": "Programación trabajo final de graduación OPCIÓN A",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel V, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ACA505",
+     "nombre": "Historia del Arte Costarricense 2",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACB503",
+     "nombre": "Lectura Dirigida II",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY534",
+     "nombre": "Seminario de Debates Pedagógicos para el Arte y la Comunicación Visual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY535",
+     "nombre": "Imágenes del aula para el Arte y la Comunicación Visual LICENCIATURA DE DOCENCIA CENTRO DE INVESTIGACIÓN, ACTUALIZADA A DICIEMBRE DE ESCUELA BACHILLERATO Y LICENCIATURA EN LA ENSEÑANZA DEL ARTE Y BA-ENACOV 2013-10 / LI-ENACOV 2013-10",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "76b1b290c9bd"
+}

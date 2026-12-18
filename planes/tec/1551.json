@@ -1,0 +1,189 @@
+{
+ "id": "1551",
+ "universidad": "TEC",
+ "carrera": "Maestría en Educación Técnica",
+ "codigo": "1551",
+ "nombre": "Plan 1551 · MAESTRIA EN EDUCACION TECNICA MENCION AGROPECUARIA",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "AA7701",
+     "nombre": "Entorno económico de la empresa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC0850",
+     "nombre": "Multimedios en software educativo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "ET1141",
+     "nombre": "Universidad sociedad y educación técnica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET5012",
+     "nombre": "Desarrollo industrial, sus causas y efectos ambientales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "AA7702",
+     "nombre": "Contabilidad y finanzas agrícolas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1154",
+     "nombre": "Gestión tecnológica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "ET1142",
+     "nombre": "Diseño curricular para educación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET1141"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC0851",
+     "nombre": "Acceso y manejo de sistemas en línea",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC0850"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "AA7703",
+     "nombre": "Formulación y evaluación de proyectos agropecuarios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA7702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "ET1143",
+     "nombre": "Taller diseño curricular para educación técnica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET1142"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA7301",
+     "nombre": "Manejo de aguas y suelos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 7",
+   "cursos": [
+    {
+     "sigla": "ET1144",
+     "nombre": "Evaluación de programas de educación técnica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET1143"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA7101",
+     "nombre": "Sistema de producción agrícola sostenible",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 8",
+   "cursos": [
+    {
+     "sigla": "AA7704",
+     "nombre": "Comercio agropecuario internacional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA7701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

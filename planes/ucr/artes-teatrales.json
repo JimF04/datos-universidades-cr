@@ -1,0 +1,953 @@
+{
+ "id": "artes-teatrales",
+ "universidad": "UCR",
+ "carrera": "Artes Teatrales",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://www.ucr.ac.cr/medios/documentos/2026/plan-artes-teatrales-69d42c0d72500.pdf",
+ "pdf": "artes-teatrales.pdf",
+ "pdfOficial": "https://www.ucr.ac.cr/medios/documentos/2026/plan-artes-teatrales-69d42c0d72500.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AD0110",
+     "nombre": "Introducción al fenómeno teatral i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AD0111"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0111",
+     "nombre": "Entrenamiento escénico cuerpo/voz i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AD0110"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0112",
+     "nombre": "Historias, geografías y práxis del teatro i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0113",
+     "nombre": "Teatro costarricense",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AD0114",
+     "nombre": "Introducción al fenómeno teatral ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0110"
+      ]
+     ],
+     "correquisitos": [
+      "AD0115"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0115",
+     "nombre": "Entrenamiento escénico cuerpo/voz ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0111"
+      ]
+     ],
+     "correquisitos": [
+      "AD0114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0116",
+     "nombre": "Historias, geografías y práxis del teatro ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0117",
+     "nombre": "Teatro latinoamericano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "AD0118",
+     "nombre": "Actuación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AD0114"
+      ]
+     ],
+     "correquisitos": [
+      "AD0119"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0119",
+     "nombre": "Entrenamiento escénico cuerpo/voz iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0115"
+      ]
+     ],
+     "correquisitos": [
+      "AD0118"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0120",
+     "nombre": "Poéticas teatrales i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0121",
+     "nombre": "Análisis dramatúrgico",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativos generales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de idioma",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "AD0122",
+     "nombre": "Actuación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AD0118"
+      ]
+     ],
+     "correquisitos": [
+      "AD0123"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0123",
+     "nombre": "Entrenamiento escénico cuerpo/voz iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0119"
+      ]
+     ],
+     "correquisitos": [
+      "AD0122"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0124",
+     "nombre": "Poéticas teatrales ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0120"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0125",
+     "nombre": "Investigación i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0114"
+      ],
+      [
+       "AD0121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativos generales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "AD0126",
+     "nombre": "Actuación iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0122"
+      ],
+      [
+       "AD0123"
+      ],
+      [
+       "AD0125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0127",
+     "nombre": "Puesta en escena i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0124"
+      ],
+      [
+       "AD0125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0128",
+     "nombre": "Teatro aplicado i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0129",
+     "nombre": "Gestión y producción i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0130",
+     "nombre": "Diseño escénico i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativos generales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0131",
+     "nombre": "Actuación iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0126"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0132",
+     "nombre": "Puesta en escena ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0127"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0133",
+     "nombre": "Teatro aplicado ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0128"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0134",
+     "nombre": "Gestión y producción ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0129"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0135",
+     "nombre": "Diseño escénico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0130"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0136",
+     "nombre": "Investigación ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativos generales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "AD0137",
+     "nombre": "Módulo de creación",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AD0136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0168",
+     "nombre": "Práctica profesional en artes teatrales",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AD0136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0138",
+     "nombre": "Seminario de investigación i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativos de profundización i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "AD0144",
+     "nombre": "Proyecto creativo",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "AD0137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0145",
+     "nombre": "Seminario de investigación ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0138"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativos generales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativos de profundización ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "AD0164",
+     "nombre": "Seminario de investigación artística i",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AD0145"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0165",
+     "nombre": "Laboratorio de investigación creación i",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AD0145"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "AD0166",
+     "nombre": "Seminario de investigación artística ii",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AD0164"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0167",
+     "nombre": "Laboratorio de investigación creación ii",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AD0165"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Acto público de graduación, para ser juramentado y recibir el diploma correspondiente.",
+   "cursos": [
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3030",
+     "nombre": "Alemán intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5030",
+     "nombre": "Portugués intensivo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7030",
+     "nombre": "Japonés intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Chino intensivo i",
+   "cursos": [
+    {
+     "sigla": "AD0151",
+     "nombre": "Comedia del arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0152",
+     "nombre": "Acción poética del movimiento",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0153",
+     "nombre": "Introducción a la escritura dramática",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0154",
+     "nombre": "Dramaturgia",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0155",
+     "nombre": "Teatro de improvisación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0156",
+     "nombre": "Teatro de objetos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0157",
+     "nombre": "Juegos corales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0158",
+     "nombre": "Doblaje",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0159",
+     "nombre": "Pantomima",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0160",
+     "nombre": "Locución",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0161",
+     "nombre": "Prácticas meditativas",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0162",
+     "nombre": "Control y programación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0163",
+     "nombre": "Control y programación ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD0162"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD4144",
+     "nombre": "Maquillaje, caracterización para la escena",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD4145",
+     "nombre": "Taller de expresión corporal: un camino a caracterización",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD4146",
+     "nombre": "Entrenamiento en simulación clínica",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD4147",
+     "nombre": "Técnica de clown",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Caracterización",
+   "cursos": [
+    {
+     "sigla": "AD0139",
+     "nombre": "Actuación para otros medios i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0131",
+       "AD4231"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0140",
+     "nombre": "Puesta en escena iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0132",
+       "AD4241"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0141",
+     "nombre": "Teatro aplicado iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0133"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0142",
+     "nombre": "Gestión y producción iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0134"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0143",
+     "nombre": "Diseño escénico iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0146",
+     "nombre": "Actuación para otros medios ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0139"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0147",
+     "nombre": "Puesta en escena iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0140"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0148",
+     "nombre": "Teatro aplicado iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0141"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0149",
+     "nombre": "Gestión y producción iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0142"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD0150",
+     "nombre": "Diseño escénico iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AD0143"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "4e50e59ae2ed"
+}

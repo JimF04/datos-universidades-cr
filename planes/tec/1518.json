@@ -1,0 +1,433 @@
+{
+ "id": "1518",
+ "universidad": "TEC",
+ "carrera": "Educación Técnica",
+ "codigo": "1518",
+ "nombre": "Plan 1518 · AREA AGROPECUARIA CONCENTRACION AGROPECUARIA",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1101",
+     "nombre": "Fundamentos de educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1106",
+     "nombre": "Teoría del aprendizaje",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1220",
+     "nombre": "Inglés para educación técnica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1103",
+     "nombre": "Aplicación de la computadora a la educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1107",
+     "nombre": "Planeamiento educativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1105",
+     "nombre": "Seminario de tecnología educativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1108",
+     "nombre": "Fundamentos de tecnología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1109",
+     "nombre": "Didáctica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "CS1403",
+     "nombre": "Ética profesional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3102",
+     "nombre": "Sociología rural",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3304",
+     "nombre": "Legislación agrícola",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET2101",
+     "nombre": "Evaluación de programas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "AA1302",
+     "nombre": "Fundamentos de administración agropecuaria",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1103",
+     "nombre": "Biología agrícola",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4405",
+     "nombre": "Fundamentos de motores y tractores agrícolas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1505",
+     "nombre": "Química básica para educación técnica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "AA3321",
+     "nombre": "Introducción a la contabilidad agrícola",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE1201",
+     "nombre": "Gestión empresarial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA2100",
+     "nombre": "Edafología básica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4309",
+     "nombre": "Fertilidad de los suelos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 7",
+   "cursos": [
+    {
+     "sigla": "AA2304",
+     "nombre": "Análisis económico agrícola",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA2342",
+     "nombre": "Administración rural",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA3300",
+     "nombre": "Sistematización de tierras",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4300",
+     "nombre": "Principios de manejo de aguas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 8",
+   "cursos": [
+    {
+     "sigla": "AA2343",
+     "nombre": "Mercadeo agropecuario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3308",
+     "nombre": "Organizaciones rurales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4310",
+     "nombre": "Fundamentos de riego y drenaje",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4406",
+     "nombre": "Preparación de suelos agrícolas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 9",
+   "cursos": [
+    {
+     "sigla": "AA2201",
+     "nombre": "Métodos de control plagas y enfermedades",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3201",
+     "nombre": "Nutrición animal y manejo de pasturas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3204",
+     "nombre": "Cultivos i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3205",
+     "nombre": "Fundamentos de anatomía y fisiología animal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 10",
+   "cursos": [
+    {
+     "sigla": "AA4204",
+     "nombre": "Ganado bovino",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4206",
+     "nombre": "Cultivos ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4207",
+     "nombre": "Producción porcina y avícola",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4208",
+     "nombre": "Horticultura",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 11",
+   "cursos": [
+    {
+     "sigla": "AA4209",
+     "nombre": "Ecología y la agricultura",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4325",
+     "nombre": "Análisis de proyectos agrícolas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4326",
+     "nombre": "Economía de los recursos naturales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1102",
+     "nombre": "Elementos de investigación aplicada",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 12",
+   "cursos": [
+    {
+     "sigla": "ET1501",
+     "nombre": "Práctica de especialidad",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

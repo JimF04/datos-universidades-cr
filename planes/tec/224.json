@@ -1,0 +1,151 @@
+{
+ "id": "224",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Administración de Empresas",
+ "codigo": "224",
+ "nombre": "Plan 224 · LICENCIATURA AE ENFASIS MERCADEO (BIMESTRAL) 2001...",
+ "grado": "Licenciatura",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "LA5413",
+     "nombre": "Sistemas de información de mercadeo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "LA5414",
+     "nombre": "Programa promocional i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "LA5301",
+     "nombre": "Políticas económicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "LA5000",
+     "nombre": "Optativa i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "LA5415",
+     "nombre": "Programa promocional ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "LA5416",
+     "nombre": "Mercadeo gerencial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "LA5417",
+     "nombre": "Mercadeo de exportación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "LA5001",
+     "nombre": "Optativa ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "LA6011",
+     "nombre": "Seminario gerencial énfasis mercadeo (modalidad bimestral)",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "LA5000"
+      ],
+      [
+       "LA5001"
+      ],
+      [
+       "LA5301"
+      ],
+      [
+       "LA5415"
+      ],
+      [
+       "LA5416"
+      ],
+      [
+       "LA5417"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

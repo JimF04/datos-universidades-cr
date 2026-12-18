@@ -1,0 +1,267 @@
+{
+ "id": "550",
+ "universidad": "TEC",
+ "carrera": "Maestría en Ingeniería Vial",
+ "codigo": "550",
+ "nombre": "Plan 550 · MAESTRIA EN INGENIERIA VIAL -MODALIDAD PROFESIONAL-",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "IV1101",
+     "nombre": "Diseño vial urbano",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV1201",
+     "nombre": "Geotecnia aplicada a obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV1301",
+     "nombre": "Planificación y gestión vial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "IV2102",
+     "nombre": "Diseño hidráulico en carreteras y obras viales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV2202",
+     "nombre": "Materiales avanzados, laboratorio y modelación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV2302",
+     "nombre": "Ingeniería económica aplicada a obras viales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "IV3103",
+     "nombre": "Electiva i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IV2102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IV3303",
+     "nombre": "Sistemas de información geográfica aplicada a obras viales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV2302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV3401",
+     "nombre": "Taller de proyecto en ingeniería vial i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV2202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "IV4203",
+     "nombre": "Rehabilitación y mantenimiento de carreteras",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV2202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV4304",
+     "nombre": "Evaluación y administración de obras viales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV3303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV4402",
+     "nombre": "Taller de proyecto en ingeniería vial ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "IV5204",
+     "nombre": "Construcción, rehabilitación y mantenimiento de puentes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV4203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV5305",
+     "nombre": "Electiva ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IV4304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IV5403",
+     "nombre": "Taller de proyecto en ingeniería vial iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV4402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "IV6404",
+     "nombre": "Informe final de proyecto",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "IV1101"
+      ],
+      [
+       "IV1201"
+      ],
+      [
+       "IV1301"
+      ],
+      [
+       "IV2102"
+      ],
+      [
+       "IV2202"
+      ],
+      [
+       "IV2302"
+      ],
+      [
+       "IV3103"
+      ],
+      [
+       "IV3303"
+      ],
+      [
+       "IV3401"
+      ],
+      [
+       "IV4203"
+      ],
+      [
+       "IV4304"
+      ],
+      [
+       "IV4402"
+      ],
+      [
+       "IV5204"
+      ],
+      [
+       "IV5305"
+      ],
+      [
+       "IV5403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

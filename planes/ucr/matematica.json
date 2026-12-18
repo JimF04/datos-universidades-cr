@@ -1,0 +1,1577 @@
+{
+ "id": "matematica",
+ "universidad": "UCR",
+ "carrera": "Matemática",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Basicas/Matematica/210401-2.pdf",
+ "pdf": "matematica.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Basicas/Matematica/210401-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0150",
+     "nombre": "Principios de matemática",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0370",
+     "nombre": "Principios de geometría",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0150"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0250",
+     "nombre": "Cálculo en una variable i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0150"
+      ],
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0360",
+     "nombre": "Álgebra lineal i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0250"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa de otra disciplina",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CI0112",
+     "nombre": "Programación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0110",
+       "MA0250",
+       "CA0251"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0350",
+     "nombre": "Cálculo en una variable ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0250"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0450",
+     "nombre": "Cálculo en varias variables",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0460",
+     "nombre": "Álgebra lineal ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0360"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa de otra disciplina",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "MA0455",
+     "nombre": "Ecuaciones diferenciales ordinarias",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0450"
+      ],
+      [
+       "MA0460"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0505",
+     "nombre": "Análisis i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0460"
+      ],
+      [
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0561",
+     "nombre": "Grupos y anillos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0460"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa de otra disciplina",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "MA0605",
+     "nombre": "Análisis ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0505"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0660",
+     "nombre": "Teoría de galois",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0561"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativos de seminario",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0501",
+     "nombre": "Análisis numérico i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0112",
+       "CI1101"
+      ],
+      [
+       "MA0450"
+      ],
+      [
+       "CA0721"
+      ],
+      [
+       "MA0455",
+       "CA0305"
+      ],
+      [
+       "MA0460",
+       "CA0821"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "MA0702",
+     "nombre": "Variable compleja i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0505"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0704",
+     "nombre": "Topología general i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0505"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque de optativos específicos de matemáticas",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa de otra disciplina",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque de optativos específicos de matemáticas",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0870",
+     "nombre": "Geometría diferencial",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0605"
+      ],
+      [
+       "MA0704"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "MA0801",
+     "nombre": "Análisis numérico ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0703",
+     "nombre": "Integración",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0605"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "MA0706",
+     "nombre": "Análisis funcional",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativos de seminario",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque de optativos específicos de matemáticas bloque de computación e informática",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos de otras carreras",
+   "cursos": [
+    {
+     "sigla": "CI0113",
+     "nombre": "Programación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1203",
+     "nombre": "Introducción a la organización de computadoras",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI1101"
+      ],
+      [
+       "CI1104",
+       "MA0250"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0111",
+     "nombre": "Estructuras discretas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0150",
+       "MA0291"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1202",
+     "nombre": "Introducción a los sistemas computacionales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI1201"
+      ],
+      [
+       "CI1203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1303",
+     "nombre": "Estructuras de datos y análisis de algoritmos bloque de economía",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI1201"
+      ],
+      [
+       "CI1204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1100",
+     "nombre": "Introducción a la economía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2100",
+     "nombre": "Teoría microeconómica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EC1100"
+      ],
+      [
+       "MA1001",
+       "CA0151"
+      ],
+      [
+       "MA0213",
+       "MA0250"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2200",
+     "nombre": "Teoría microeconómica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EC2100",
+       "XE0160"
+      ],
+      [
+       "MA1023",
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3200",
+     "nombre": "Teoría macroeconómica i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EC2100",
+       "XE0160"
+      ],
+      [
+       "MA1023"
+      ],
+      [
+       "MA0450",
+       "CA0351"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3201",
+     "nombre": "Teoría macroeconómica ii bloque de física",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EC2200",
+       "XE0161"
+      ],
+      [
+       "EC3200"
+      ],
+      [
+       "XE0164"
+      ],
+      [
+       "MA1005",
+       "MA0455"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1210"
+      ],
+      [
+       "MA0250",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1210"
+      ],
+      [
+       "MA0250",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210",
+      "FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002"
+      ],
+      [
+       "MA2210",
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0210",
+       "FS0227"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002",
+       "MA2210",
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0410",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA1003",
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [
+      "FS0411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0411",
+     "nombre": "Laboratorio de física general iii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0310",
+       "FS0327"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA1003",
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [
+      "FS0410",
+      "FS0427"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bloque de química",
+   "cursos": [
+    {
+     "sigla": "QU0102",
+     "nombre": "Química general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0103",
+     "nombre": "Laboratorio de química general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0200",
+     "nombre": "Química analítica cuantitativa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0102",
+       "QU0114"
+      ],
+      [
+       "QU0103",
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0201",
+     "nombre": "Laboratorio de química analítica cuantitativa i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU0102",
+       "QU0114"
+      ],
+      [
+       "QU0103",
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0200"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0210",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0102",
+       "QU0114"
+      ],
+      [
+       "QU0103",
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0211",
+     "nombre": "Laboratorio de fundamentos de química orgánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0102",
+       "QU0114"
+      ],
+      [
+       "QU0103",
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0210"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos de seminario",
+   "cursos": [
+    {
+     "sigla": "MA0600",
+     "nombre": "Seminario de matemática",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0505"
+      ],
+      [
+       "MA0561"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0700",
+     "nombre": "Seminario",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0455"
+      ],
+      [
+       "MA0505"
+      ],
+      [
+       "MA0561"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0800",
+     "nombre": "Seminario",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0455"
+      ],
+      [
+       "MA0505"
+      ],
+      [
+       "MA0561"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0900",
+     "nombre": "Seminario",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0455"
+      ],
+      [
+       "MA0505"
+      ],
+      [
+       "MA0561"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos específicos de matemáticas",
+   "cursos": [
+    {
+     "sigla": "MA0406",
+     "nombre": "Investigación de operaciones i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0505"
+      ],
+      [
+       "MA0460"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0506",
+     "nombre": "Teoría de números",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0660"
+      ],
+      [
+       "MA0702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0509",
+     "nombre": "Tópicos de teoría de galois",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0660"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0510",
+     "nombre": "Investigación de operaciones ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0406"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0512",
+     "nombre": "Teoría de conjuntos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0450"
+      ],
+      [
+       "MA0460"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0609",
+     "nombre": "Tópicos en la teoría de números",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0506"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0707",
+     "nombre": "Introducción a la geometría diferencial",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0450"
+      ],
+      [
+       "MA0460"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0708",
+     "nombre": "Tópicos de teoría de grupos i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0561"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0709",
+     "nombre": "Geometría algebráica i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0561"
+      ],
+      [
+       "MA0704"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0710",
+     "nombre": "Tópicos de álgebra superior",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0561"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0711",
+     "nombre": "Lógica",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0450"
+      ],
+      [
+       "MA0460"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0713",
+     "nombre": "Teoría de aproximación i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0605"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0714",
+     "nombre": "Programación lineal i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0505"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0718",
+     "nombre": "Grupos de lie",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0704"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0719",
+     "nombre": "Seminario de probabilidades",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0812"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0721",
+     "nombre": "Matemáticas del medio continuo",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0450"
+      ],
+      [
+       "MA0460"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0755",
+     "nombre": "Ecuaciones diferenciales derivadas parciales",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0460"
+      ],
+      [
+       "MA0605"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0799",
+     "nombre": "Álgebra conmutativa",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0561"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0802",
+     "nombre": "Variable compleja ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0803",
+     "nombre": "Integración ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0804",
+     "nombre": "Topología algebraica",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0704"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0805",
+     "nombre": "Tópicos de teoría de conjuntos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0512"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0806",
+     "nombre": "Análisis funcional ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0706"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0807",
+     "nombre": "Geometría diferencial ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0870"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0808",
+     "nombre": "Tópicos de teoría de grupos ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0708"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0809",
+     "nombre": "Geometría algebraica ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0709"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0810",
+     "nombre": "Álgebra homológica",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0860"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0811",
+     "nombre": "Tópicos de lógica",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0711"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0812",
+     "nombre": "Probabilidades ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0720",
+       "MA0840"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0813",
+     "nombre": "Teoría de aproximación ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0713"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0814",
+     "nombre": "Programación lineal ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0714"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0816",
+     "nombre": "Topología general ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0704"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0817",
+     "nombre": "Estadística matemática i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0720",
+       "MA0840"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0818",
+     "nombre": "Programación dinámica",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0714"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0819",
+     "nombre": "Teoría de juegos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0817"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0820",
+     "nombre": "Teoría de modelos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0711"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0821",
+     "nombre": "Teoría matemática del equilibrio económico",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0704"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0822",
+     "nombre": "Optimización discreta",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0714"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0823",
+     "nombre": "Matemáticas demográficas",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0817"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0840",
+     "nombre": "Probabilidad",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0505"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0860",
+     "nombre": "Teoría de módulos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0561"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0901",
+     "nombre": "Análisis numérico iii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0902",
+     "nombre": "Distribuciones",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0605"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0905",
+     "nombre": "Tópicos en topología",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0816"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0917",
+     "nombre": "Estadística matemática ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0817"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0918",
+     "nombre": "Procesos estocásticos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0817"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "3a62130842e6"
+}

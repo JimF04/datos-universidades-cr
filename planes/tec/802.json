@@ -1,0 +1,137 @@
+{
+ "id": "802",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Ingeniería en Electrónica",
+ "codigo": "802",
+ "nombre": "Plan 802 · LIC. EN INGENIERIA EN ELECTRONICA",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CA5125",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5701",
+     "nombre": "Modelos de sistemas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "EL5303",
+     "nombre": "Arquitectura de computadoras",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5402",
+     "nombre": "Análisis de sistemas lineales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5601",
+     "nombre": "Formulación de proyectos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "EL5304",
+     "nombre": "Interfases y comunicación de computadoras",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5403",
+     "nombre": "Control clásico y moderno",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5405",
+     "nombre": "Laboratorio control clásico moderno",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5606",
+     "nombre": "Proyecto de graduación",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "EL5305",
+     "nombre": "Diseño sistemas con microprocesadores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5309",
+     "nombre": "Laboratorio sistemas con microprocesadores",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5504",
+     "nombre": "Comunicaciones digitales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5508",
+     "nombre": "Laboratorio de comunicaciones digitales",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

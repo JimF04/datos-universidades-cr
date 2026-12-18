@@ -1,0 +1,252 @@
+{
+ "id": "601",
+ "universidad": "TEC",
+ "carrera": "Dibujo de Arquitectura e Ingeniería",
+ "codigo": "601",
+ "nombre": "Plan 601 · DIBUJO Y ARQUITECTURA JORNADA NOCTURNA 1978-1994",
+ "grado": "Asociado",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA1101",
+     "nombre": "Dibujo lineal",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA1301",
+     "nombre": "Dibujo arquitectónico ya",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA1302",
+     "nombre": "Fundamentos de obras civiles",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1109",
+     "nombre": "Matemática para técnicos i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "DA1201",
+     "nombre": "Historia del arte",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA2301",
+     "nombre": "Dibujo arquitectónico ib",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DA1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA2304",
+     "nombre": "Geometría descriptiva",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "DA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "DA2303",
+     "nombre": "Dibujo arquitectónico ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "DA2301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA2305",
+     "nombre": "Mecanismos y aparatos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "DA2303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA3306",
+     "nombre": "Maquetas i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "DA2303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA3308",
+     "nombre": "Perspectiva y sombra",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "DA2304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CS2404",
+     "nombre": "Seminario de problemática urbana",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA3307",
+     "nombre": "Dibujo arquitectónico iii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "DA2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA3309",
+     "nombre": "Dibujo de ingeniería i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "DA1302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA4310",
+     "nombre": "Maquetas ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DA3306"
+      ]
+     ],
+     "correquisitos": [
+      "DA3307"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "DA4000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA4201",
+     "nombre": "Color y decoración",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA4311",
+     "nombre": "Fundamentos de presupuestos",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "DA3307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA4312",
+     "nombre": "Dibujo de ingeniería ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "DA3309"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA4313",
+     "nombre": "Instalaciones",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "DA2305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

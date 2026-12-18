@@ -1,0 +1,459 @@
+{
+ "id": "13629-1",
+ "universidad": "UNA",
+ "carrera": "Arte y Comunicación Visual",
+ "nombre": "Bachillerato y Licenciatura en Arte y Comunicación Visual",
+ "codigo": "BA-ARTCOV 2012-10 / LI-ARTCOV 2012-10",
+ "grado": "Bachillerato y Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13629",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13629/BACH.%20Y%20LIC.%20ARTE%20Y%20COMUNICACIO%cc%81N%20VISUAL.pdf?sequence=3&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ACA409",
+     "nombre": "Dibujo 1",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA410",
+     "nombre": "Introducción a la Historia del Arte",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo Anual",
+   "cursos": [
+    {
+     "sigla": "ACA411",
+     "nombre": "Investigación",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA411",
+     "nombre": "Módulo Integrador 1, Métodos de Diseño e Investigación (A)",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ACA419",
+     "nombre": "Dibujo 2",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA420",
+     "nombre": "Historia del Arte de la Antigüedad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ACA429",
+     "nombre": "Dibujo 3",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA430",
+     "nombre": "Historia del Arte del Medievo, Renacimiento y Barroco",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA425",
+     "nombre": "Énfasis en Cerámica 1",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo Anual",
+   "cursos": [
+    {
+     "sigla": "ACA421",
+     "nombre": "Investigación (A)",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA421",
+     "nombre": "Módulo Integrador 2, Métodos de Diseño e Investigación (A)",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ACA439",
+     "nombre": "Dibujo 4",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA440",
+     "nombre": "impresionismo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA435",
+     "nombre": "Énfasis en Cerámica 2",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ACA449",
+     "nombre": "Dibujo 5",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA450",
+     "nombre": "Historia del Arte Occidental Siglo XX 1900-1950",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA445",
+     "nombre": "Énfasis en Cerámica 3",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo Anual",
+   "cursos": [
+    {
+     "sigla": "ACA431",
+     "nombre": "Investigación (A)",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA431",
+     "nombre": "Módulo Integrador 3, Métodos de Diseño e Investigación (A)",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ACA459",
+     "nombre": "Dibujo 6",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA460",
+     "nombre": "Historia del Arte Occidental Siglo XX 1960-2000",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ACA470",
+     "nombre": "Historia del Arte Latinoamericano 1",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA465",
+     "nombre": "Énfasis en Cerámica 5",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA472",
+     "nombre": "Práctica Profesional Supervisada",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA469",
+     "nombre": "Estrategias de Comunicación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo Anual",
+   "cursos": [
+    {
+     "sigla": "ACA441",
+     "nombre": "Investigación (A)",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA441",
+     "nombre": "Módulo Integrador 4, Métodos de Diseño e Investigación (A)",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ACA481",
+     "nombre": "Historia del Arte Latinoamericano 2",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA476",
+     "nombre": "Énfasis en Cerámica 6",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo IV BACHILLERATO",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel V, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ACA501",
+     "nombre": "Historia del Arte Costarricense",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA506",
+     "nombre": "Teoría del Arte 1",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel V, ciclo Anual",
+   "cursos": [
+    {
+     "sigla": "ACA500",
+     "nombre": "Taller de la Creatividad Artística Aporte Técnico y Conceptual en el Énfasis de Diseño Gráfico Aporte Técnico y Conceptual en el Énfasis de Diseño Ambiental",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA511",
+     "nombre": "Aporte Técnico y Conceptual en el Énfasis de Cerámica Aporte Técnico y Conceptual en el Énfasis de Grabado Aporte Técnico y Conceptual en el Énfasis de Escultura",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA500",
+     "nombre": "Taller de la Creatividad Artística BACHILLERATO Y LICENCIATURA EN ARTE Y BA-ARTCOV 2012-10 / LI-ARTCOV Aporte Técnico y Conceptual en el Énfasis de Diseño Gráfico Aporte Técnico y Conceptual en el Énfasis de Diseño Ambiental",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA511",
+     "nombre": "Aporte Técnico y Conceptual en el Énfasis de Cerámica Aporte Técnico y Conceptual en el Énfasis de Grabado Aporte Técnico y Conceptual en el Énfasis de Escultura",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel V, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ACA505",
+     "nombre": "Historia del Arte Costarricense 2",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ACA507",
+     "nombre": "Teoría del Arte 2 LICENCIATURA",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "ebac1840a036"
+}

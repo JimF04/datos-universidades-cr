@@ -1,0 +1,530 @@
+{
+ "id": "13620",
+ "universidad": "UNA",
+ "carrera": "Comercio y Negocios Internacionales",
+ "nombre": "Bachillerato en Comercio y Negocios Internacionales",
+ "codigo": "BA-CONEIN 2026-10",
+ "grado": "Bachillerato y Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13620",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13620/BACH%20COMERC%20Y%20NEGOC%20INTERNACIONALES.pdf?sequence=4&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MAT001",
+     "nombre": "Matemática General",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ECY422",
+     "nombre": "Introducción a la Economía Global",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK400",
+     "nombre": "Fundamentos del Comercio y los Negocios Internacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MAT021",
+     "nombre": "Matemática para Economía y Negocios",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LIX410",
+     "nombre": "Inglés Integrado I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK401",
+     "nombre": "Introducción al Derecho Internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "RIK402",
+     "nombre": "Microeconomía para Comercio y Negocios Internacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK403",
+     "nombre": "Derecho del Comercio Internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK404",
+     "nombre": "Sistema multilateral del comercio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK405",
+     "nombre": "Estadística aplicada al Comercio y Negocios Internacionales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LIX411",
+     "nombre": "Inglés Integrado II RIK406 Análisis macroeconómico para Comercio y Negocios Internacionales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo II",
+   "cursos": [
+    {
+     "sigla": "RIK407",
+     "nombre": "Clasificación arancelaria de mercancías",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK408",
+     "nombre": "Gestión y desarrollo de negocios Internacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK409",
+     "nombre": "Contabilidad General",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK410",
+     "nombre": "Métodos y técnicas de investigación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "DIS Optativo disciplinar (área Comercio Internacional)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo I",
+   "cursos": [
+    {
+     "sigla": "RIK411",
+     "nombre": "Teoría del Comercio Internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK412",
+     "nombre": "Derecho Aduanero",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK413",
+     "nombre": "Política Comercial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK414",
+     "nombre": "Gestión de la cadena de suministros",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK415",
+     "nombre": "Análisis financiero para CNI",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo libre",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo II",
+   "cursos": [
+    {
+     "sigla": "RIK416",
+     "nombre": "Finanzas Internacionales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK417",
+     "nombre": "Propiedad intelectual e innovación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK418",
+     "nombre": "Acceso a mercados",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK419",
+     "nombre": "Formulación y gestión de proyectos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "DIS Optativo disciplinar (área tecnología y analítica)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo I",
+   "cursos": [
+    {
+     "sigla": "RIK420",
+     "nombre": "Contratos Internacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK421",
+     "nombre": "Comercio de servicios e inversión",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK422",
+     "nombre": "Mercadeo Internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK423",
+     "nombre": "Negociación Internacional RIK424 Analítica de datos para Comercio y Negocio Internacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "DIS Optativo disciplinar (área Comercio Internacional)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo II",
+   "cursos": [
+    {
+     "sigla": "RIK425",
+     "nombre": "Geoestrategia y competitividad global",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK426",
+     "nombre": "Solución de controversias comerciales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK427",
+     "nombre": "Negocios Internacionales y sostenibilidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK428",
+     "nombre": "Sistema de información para investigación de mercados",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIK429",
+     "nombre": "Práctica Profesional Supervisada",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "licenciatura-en-comercio-y-negocios-internacionales-con-enfasis-en",
+   "nombre": "Licenciatura en Comercio y Negocios Internacionales con Énfasis En:",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "Nivel V, ciclo I",
+     "cursos": [
+      {
+       "sigla": "RIG500",
+       "nombre": "Gerencia Estratégica: Un enfoque práctico desde el emprendedurismo",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIG501",
+       "nombre": "Evaluación y factibilidad financiera de proyectos",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIG502",
+       "nombre": "Seminario de Investigación I",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIG510",
+       "nombre": "Estrategias para competir en mercados internacionales",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIG511",
+       "nombre": "Manejo estratégico de las relaciones con el cliente",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIG520",
+       "nombre": "Sistemas de Gestión Integral de la Calidad",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIG521",
+       "nombre": "Buenas prácticas, normas, certificaciones y sellos en los negocios internacionales",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel VI, ciclo II",
+     "cursos": [
+      {
+       "sigla": "RIG503",
+       "nombre": "Casos y Controversias del Derecho Mercantil Internacional",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIG504",
+       "nombre": "Seminario de Investigación II",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo ÉNFASIS EN MERCADEO INTERNACIONAL",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "RIG512",
+       "nombre": "Conducta del consumidor en el mercado",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIG513",
+       "nombre": "Técnicas del Mercadeo de Servicios ÉNFASIS EN CALIDAD Y BUENAS PRÁCTICAS",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIG522",
+       "nombre": "Auditoría y control para la mejora continua",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIG523",
+       "nombre": "Taller: calidad integral y buenas prácticas en Pymes",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13620",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13620/LIC%20COMERC%20Y%20NEGOC%20INTERNACIONALES.pdf?sequence=2&isAllowed=y"
+  }
+ ],
+ "enfasisPorDefecto": {},
+ "huella": "769db2a857f2"
+}

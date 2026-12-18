@@ -1,0 +1,912 @@
+{
+ "id": "imagenologia-diagnostica-y-terapeutica",
+ "universidad": "UCR",
+ "carrera": "Imagenología Diagnóstica y Terapéutica",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Salud/Imagenologia/510421-1.pdf",
+ "pdf": "imagenologia-diagnostica-y-terapeutica.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Salud/Imagenologia/510421-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1210",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0114",
+     "nombre": "Química general intensiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0115"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0115",
+     "nombre": "Laboratorio de química general intensiva",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0101",
+     "nombre": "Fundamentos de imagenología",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "B0106",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "B0107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0107",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "B0106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0208",
+     "nombre": "Física para ciencias médicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1210",
+       "MA0225",
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [
+      "FS0204"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0204",
+     "nombre": "Laboratorio de física para ciencias de la vida",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FS0203",
+      "FS0208"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MN0105",
+     "nombre": "Anatomía humana",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL1117",
+     "nombre": "Terminologías médicas",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0204",
+     "nombre": "Anatomía radiológica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MN0105"
+      ]
+     ],
+     "correquisitos": [
+      "IG0203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0203",
+     "nombre": "Fisiología para imagenología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MN0105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0214",
+     "nombre": "Posiciones y proyecciones radiológicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0101"
+      ]
+     ],
+     "correquisitos": [
+      "IG0227",
+      "IG0201",
+      "IG0204",
+      "IG0202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0225",
+     "nombre": "Protección radiológica básica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "B0106"
+      ],
+      [
+       "B0107"
+      ]
+     ],
+     "correquisitos": [
+      "IG0227",
+      "IG0201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0227",
+     "nombre": "Radiofísica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0204"
+      ],
+      [
+       "FS0208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5128",
+     "nombre": "Ética profesional para tecnologías en salud",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0205",
+     "nombre": "Anatomía radiológica seccional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0204",
+       "IG0202"
+      ]
+     ],
+     "correquisitos": [
+      "IG0401",
+      "IG0215",
+      "IG0406"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0209",
+     "nombre": "La imagenología en los sistemas de atención en salud",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "IG0215",
+      "IG0406"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0215",
+     "nombre": "Práctica introductoria en radiodiagnóstico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IG0204",
+       "IG0202"
+      ],
+      [
+       "IG0214"
+      ],
+      [
+       "IG0225",
+       "IG0402"
+      ],
+      [
+       "FL1117"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0231",
+     "nombre": "Sistemas digitales en imagenología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0227",
+       "IG0201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0401",
+     "nombre": "Fisiopatología para imagenología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "IG0210",
+     "nombre": "Métodos de investigación en imagenología i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0216",
+     "nombre": "Práctica básica en radiodiagnóstico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IG0215",
+       "IG0406"
+      ]
+     ],
+     "correquisitos": [
+      "IG0234",
+      "IG0603"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0222",
+     "nombre": "Principios teóricos de resonancia magnética",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0227",
+       "IG0201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0223",
+     "nombre": "Procedimientos complementarios de atención en salud",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IG0215",
+       "IG0406"
+      ]
+     ],
+     "correquisitos": [
+      "IG0216",
+      "IG0506"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0234",
+     "nombre": "Tomografía computarizada",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0214",
+       "IG0404"
+      ],
+      [
+       "IG0205"
+      ],
+      [
+       "IG0503"
+      ]
+     ],
+     "correquisitos": [
+      "IG0216",
+      "IG0506"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0236",
+     "nombre": "Ciencias del comportamiento",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "F5128"
+      ],
+      [
+       "IG0215",
+       "IG0406"
+      ]
+     ],
+     "correquisitos": [
+      "IG0216",
+      "IG0506"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0507",
+     "nombre": "Fisiopatología aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "IG0211",
+     "nombre": "Métodos de investigación en imagenología ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0210",
+       "ST0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0212",
+     "nombre": "Medicina nuclear e imagen molecular i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0507"
+      ],
+      [
+       "IG0216",
+       "IG0506"
+      ]
+     ],
+     "correquisitos": [
+      "IG0238",
+      "IG0602"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0217",
+     "nombre": "Práctica avanzada en radiodiagnóstico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IG0234",
+       "IG0603"
+      ],
+      [
+       "IG0216"
+      ],
+      [
+       "IG0506"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0230",
+     "nombre": "Resonancia magnética",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0222"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0235",
+     "nombre": "Ultrasonido",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0238",
+     "nombre": "Aplicaciones radiofarmacéuticas en imagenología i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "IG0212",
+      "IG0701"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG1011",
+     "nombre": "Introducción a la epidemiología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0210",
+       "ST0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "IG0213",
+     "nombre": "Medicina nuclear e imagen molecular ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0212",
+       "IG0701"
+      ]
+     ],
+     "correquisitos": [
+      "IG1003",
+      "IG0908"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0218",
+     "nombre": "Práctica en medicina nuclear y resonancia magnética i",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "IG0230",
+       "IG0605"
+      ],
+      [
+       "IG0217"
+      ],
+      [
+       "IG0604"
+      ],
+      [
+       "IG0212",
+       "IG0701"
+      ]
+     ],
+     "correquisitos": [
+      "IG0213",
+      "IG0907"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0233",
+     "nombre": "Técnicas de investigación cuantitativa en imagenología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0211",
+       "ST0102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0908",
+     "nombre": "Física para medicina nuclear",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0212",
+       "IG0701"
+      ]
+     ],
+     "correquisitos": [
+      "IG0213",
+      "IG0907"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG1003",
+     "nombre": "Aplicaciones radiofarmacéuticas en imagenología ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0238",
+       "IG0602"
+      ],
+      [
+       "IG0212"
+      ],
+      [
+       "IG0701"
+      ]
+     ],
+     "correquisitos": [
+      "IG0213",
+      "IG0907"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "IG0207",
+     "nombre": "Imagenología para radioterapia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "IG0804"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0219",
+     "nombre": "Práctica en medicina nuclear y resonancia magnética ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "IG0218",
+       "IG0703"
+      ]
+     ],
+     "correquisitos": [
+      "IG0804"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0224",
+     "nombre": "Procedimientos en radiología intervencionista",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0217",
+       "IG0604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0232",
+     "nombre": "Técnicas de investigación cualitativa en imagenología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0233"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0804",
+     "nombre": "Oncología clínica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0507"
+      ]
+     ],
+     "correquisitos": [
+      "IG0219",
+      "IG0802",
+      "IG0207",
+      "IG0801"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "IG0220",
+     "nombre": "Práctica en radioterapia i",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "IG0804"
+      ],
+      [
+       "IG0207",
+       "IG0801"
+      ],
+      [
+       "IG0219",
+       "IG0802"
+      ]
+     ],
+     "correquisitos": [
+      "IG0237",
+      "IG0301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0226",
+     "nombre": "Protección radiológica avanzada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0225",
+       "IG0402"
+      ]
+     ],
+     "correquisitos": [
+      "IG0220",
+      "IG0900"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0228",
+     "nombre": "Radioterapia i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0207",
+       "IG0801"
+      ]
+     ],
+     "correquisitos": [
+      "IG0220",
+      "IG0900"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0237",
+     "nombre": "Radiofísica para radioterapia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IG0207",
+       "IG0801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0239",
+     "nombre": "Taller de investigación en imagenología i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IG0232",
+       "IG0805"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "IG0206",
+     "nombre": "Gestión de la calidad en imagenología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0220",
+       "IG0900"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0208",
+     "nombre": "Laboratorio de dosimetría clínica en radioterapia",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0237",
+       "IG0301"
+      ]
+     ],
+     "correquisitos": [
+      "IG0229",
+      "IG1008"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0221",
+     "nombre": "Práctica en radioterapia ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "IG0220",
+       "IG0900"
+      ]
+     ],
+     "correquisitos": [
+      "IG0229",
+      "IG1008"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0229",
+     "nombre": "Radioterapia ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IG0228"
+      ]
+     ],
+     "correquisitos": [
+      "IG0221",
+      "IG1007"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IG0240",
+     "nombre": "Taller de investigación en imagenología ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IG0239",
+       "IG0904"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "62f7dc1c9d8d"
+}

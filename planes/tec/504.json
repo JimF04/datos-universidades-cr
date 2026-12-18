@@ -1,0 +1,149 @@
+{
+ "id": "504",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Ingeniería en Construcción",
+ "codigo": "504",
+ "nombre": "Plan 504 · LIC. EN INGENIERIA EN CONSTRUCCION 1988",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AE5121",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CL1301",
+     "nombre": "Carreteras iii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CL1401",
+     "nombre": "Estructuras de mampostería",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CL1102",
+     "nombre": "Programación de proyectos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CL1402",
+     "nombre": "Construcción de estructuras de concreto",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CL1403",
+     "nombre": "Estructuras temporales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CL2103",
+     "nombre": "Costos de construcción ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE5121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CL2104",
+     "nombre": "Taller iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CL2404",
+     "nombre": "Estructuras de concreto",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CL1402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CI5104",
+     "nombre": "Seminario de tesis",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CL2000",
+     "nombre": "Proyectos de graduación",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CL2105",
+     "nombre": "Administración de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CL1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CL2106",
+     "nombre": "Taller iv",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

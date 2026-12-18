@@ -1,0 +1,507 @@
+{
+ "id": "13602-1",
+ "universidad": "UNA",
+ "carrera": "Pedagogía para Primer y Segundo Ciclo de la Educación General Básica",
+ "nombre": "Bachillerato en Pedagogía con Énfasis en",
+ "codigo": "DI-PEDAGP 2020-10 / BA-PEDAGP 2021-10",
+ "grado": "Bachillerato",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13602",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13602/DIPLO.%20BACH.%20Y%20LIC.%20PEDAGOGI%cc%81A%20I%20Y%20II%20CICLOS.pdf?sequence=3&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "DBP200",
+     "nombre": "Introducción a la Pedagogía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP201",
+     "nombre": "Educación Costarricense",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP202",
+     "nombre": "Desarrollo Integral en la Edad Escolar",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP203",
+     "nombre": "Introducción a la Investigación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "DBP204",
+     "nombre": "Literatura Infantil en I y II Ciclos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP205",
+     "nombre": "Pedagogía y Diversidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP206",
+     "nombre": "Modelos Pedagógicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP207",
+     "nombre": "Mediación Pedagógica del Español I para la Educación General Básica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "DBP208",
+     "nombre": "Cognición y Mediación pedagógica I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP209",
+     "nombre": "Enfoques Contemporáneos de Lectura Escritura",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP210",
+     "nombre": "Mediación Pedagógica de los Estudios Sociales I para la Educación General Básica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP211",
+     "nombre": "Interacciones en el espacio pedagógico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo II",
+   "cursos": [
+    {
+     "sigla": "DBP212",
+     "nombre": "Lectura y Escritura",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP213",
+     "nombre": "Mediación Pedagógica de las Ciencias I para la Educación General Básica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP214",
+     "nombre": "Mediación Pedagógica de las Matemáticas para la Educación general Básica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP215",
+     "nombre": "Evaluación de los Procesos de Aprendizaje",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP216",
+     "nombre": "Afectividad, sexualidad y Calidad de Vida",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo I",
+   "cursos": [
+    {
+     "sigla": "DBP400",
+     "nombre": "Mediación Pedagógica del español II pa/ EGB",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP401",
+     "nombre": "Mediación Pedagógica de los Estudios Sociales II para la EGB",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP402",
+     "nombre": "Planificación de los procesos pedagógicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP403",
+     "nombre": "Cognición y mediación pedagógica II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP404",
+     "nombre": "Teoría pedagógica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo I disciplinar",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo II",
+   "cursos": [
+    {
+     "sigla": "DBP405",
+     "nombre": "Mediación Pedagógica de las matemáticas II para la EGB",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP406",
+     "nombre": "Mediación Pedagógica de las ciencias II pa/ EGB",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP407",
+     "nombre": "Expresión creativa en la mediación pedagógica Tecnologías del aprendizaje y el",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP408",
+     "nombre": "conocimiento (TAC) como recurso pedagógico en el ambiente aula-escuela",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP409",
+     "nombre": "Mediación pedagógica y desarrollo integral de la persona",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo II disciplinar",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo I",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo III disciplinar",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "DBP410",
+     "nombre": "Experiencias de mediación pedagógica en contextos situados",
+     "creditos": 8,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP411",
+     "nombre": "Inclusión social y educativa de la diversidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP412",
+     "nombre": "Materiales y recursos educativos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo II",
+   "cursos": [
+    {
+     "sigla": "DBP413",
+     "nombre": "Investigación en el aula",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP414",
+     "nombre": "Sistema de experiencias educativas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP415",
+     "nombre": "Introducción a la educación social",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP416",
+     "nombre": "Currículo, perspectivas y debates contemporáneos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP417",
+     "nombre": "Políticas y legislación sobre las personas menores de edad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo IV libre",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel V, ciclo I",
+   "cursos": [
+    {
+     "sigla": "DBP500",
+     "nombre": "Planificación para la educación social",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP501",
+     "nombre": "Mediación pedagógica para la educación social",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP502",
+     "nombre": "Atención pedagógica a poblaciones diversas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP503",
+     "nombre": "Metodología de la investigación social I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo V",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel V, ciclo II",
+   "cursos": [
+    {
+     "sigla": "DBP504",
+     "nombre": "Pensamiento pedagógico iberoamericano",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP505",
+     "nombre": "Formación interdisciplinaria en educación social",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP506",
+     "nombre": "Instituciones y ONG para la educación social",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP507",
+     "nombre": "Metodología de la investigación social II",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP508",
+     "nombre": "Políticas sociales y educativas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBP509",
+     "nombre": "Trabajos Finales de Graduación",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "37c37083868d"
+}

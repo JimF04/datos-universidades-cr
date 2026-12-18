@@ -1,0 +1,1621 @@
+{
+ "id": "computacion-con-varios-enfasis",
+ "universidad": "UCR",
+ "carrera": "Computación con varios énfasis",
+ "nombre": "Plan 01",
+ "codigo": "420705-01",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://www.cea.ucr.ac.cr/images/planes/Ingenieria/Computacion_e_Informatica/420705-01.pdf",
+ "pdf": "computacion-con-varios-enfasis.pdf",
+ "pdfOficial": "https://www.cea.ucr.ac.cr/images/planes/Ingenieria/Computacion_e_Informatica/420705-01.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0291",
+     "nombre": "Introducción a la matemática para computación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0110",
+     "nombre": "Introducción a la computación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0293",
+     "nombre": "Cálculo para computación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0291"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0111",
+     "nombre": "Estructuras discretas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0291",
+       "MA0150"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0112",
+     "nombre": "Programación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0110",
+       "MA0250",
+       "CA0251"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0294",
+     "nombre": "Cálculo para computación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0293"
+      ]
+     ],
+     "correquisitos": [
+      "MA0292"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0292",
+     "nombre": "Álgebra lineal para computación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0291"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0113",
+     "nombre": "Programación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0114",
+     "nombre": "Fundamentos de arquitectura",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0111"
+      ],
+      [
+       "CI0112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "CI0115",
+     "nombre": "Probabilidad y estadística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0294"
+      ],
+      [
+       "CI0111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0116",
+     "nombre": "Análisis de algoritmos y estructuras de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0111"
+      ],
+      [
+       "CI0113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0117",
+     "nombre": "Programacion paralela y concurrente",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0292"
+      ],
+      [
+       "CI0113"
+      ],
+      [
+       "CI0114"
+      ]
+     ],
+     "correquisitos": [
+      "CI0116"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0118",
+     "nombre": "Lenguaje ensamblador",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0114"
+      ]
+     ],
+     "correquisitos": [
+      "CI0119"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0119",
+     "nombre": "Proyecto integrador de arquitectura y ensamblador",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0114"
+      ]
+     ],
+     "correquisitos": [
+      "CI0118"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "CI0121",
+     "nombre": "Redes de comunicación de datos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI0115"
+      ],
+      [
+       "CI0116"
+      ],
+      [
+       "CI0118"
+      ]
+     ],
+     "correquisitos": [
+      "CI0123"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0122",
+     "nombre": "Sistemas operativos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI0116"
+      ],
+      [
+       "CI0117"
+      ],
+      [
+       "CI0118"
+      ]
+     ],
+     "correquisitos": [
+      "CI0123"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0123",
+     "nombre": "Proyecto integrador de sistemas operativos y redes de comunicación de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0116"
+      ],
+      [
+       "CI0118"
+      ]
+     ],
+     "correquisitos": [
+      "CI0121",
+      "CI0122"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "CI0126",
+     "nombre": "Ingeniería del software",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0123"
+      ]
+     ],
+     "correquisitos": [
+      "CI0128"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0127",
+     "nombre": "Base de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0123"
+      ]
+     ],
+     "correquisitos": [
+      "CI0128"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0128",
+     "nombre": "Proyecto integrador de ingeniería de software y bases de datos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI0123"
+      ]
+     ],
+     "correquisitos": [
+      "CI0126",
+      "CI0127"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0133",
+     "nombre": "Computación y sociedad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0123"
+      ],
+      [
+       "CI0128"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "ciencias-de-la-computacion",
+   "nombre": "Énfasis en ciencias de la computación",
+   "grupo": "principal",
+   "grado": "Bachillerato",
+   "niveles": [
+    {
+     "nombre": "V ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0124",
+       "nombre": "Computabilidad y complejidad",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0116"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0130",
+       "nombre": "Métodos de modelado y optimización",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0115"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VI ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0129",
+       "nombre": "Inteligencia artificial",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0115"
+        ],
+        [
+         "CI0124"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VII ciclo",
+     "cursos": [
+      {
+       "sigla": "MA1005",
+       "nombre": "Ecuaciones diferenciales",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "MA1002+MA1004"
+        ],
+        [
+         "MA1004+MA1023"
+        ],
+        [
+         "MA0292+MA0294"
+        ],
+        [
+         "MA0232"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0120",
+       "nombre": "Arquitectura de computadoras",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0114"
+        ],
+        [
+         "CI0118"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0131",
+       "nombre": "Diseño de experimentos",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0115"
+        ],
+        [
+         "CI0130"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativos del énfasis en ciencias de la computación",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "VIII ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0134",
+       "nombre": "Investigación en ciencias de la computación",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0130"
+        ],
+        [
+         "CI0131"
+        ],
+        [
+         "CI0132",
+         "CI0124"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0146",
+       "nombre": "Compiladores",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0120"
+        ],
+        [
+         "CI0124"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MA1006",
+       "nombre": "Introducción al análisis numérico",
+       "creditos": 0,
+       "requisitos": [
+        [
+         "MA1005"
+        ],
+        [
+         "CI0202",
+         "CI0112"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativos del énfasis en ciencias de la computación",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [
+    {
+     "nombre": "Optativos del énfasis en ciencias de la computación",
+     "cursos": [
+      {
+       "sigla": "CI0141",
+       "nombre": "Bases de datos avanzadas",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0143",
+       "nombre": "Seguridad de sistemas computacionales",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ],
+        [
+         "CI0126"
+        ],
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0147",
+       "nombre": "Procesamiento de sonido",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0129"
+        ],
+        [
+         "CI0130"
+        ],
+        [
+         "MA1005"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0148",
+       "nombre": "Aprendizaje automático",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0123"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0149",
+       "nombre": "Comunicación científica",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "LM1030"
+        ],
+        [
+         "MA0292"
+        ],
+        [
+         "MA0293"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0150",
+       "nombre": "Modelado y simulación basada en agentes",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0115"
+        ],
+        [
+         "CI0116"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0151",
+       "nombre": "Graficación y visualización",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "MA0292"
+        ],
+        [
+         "MA0293"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0154",
+       "nombre": "Programación de servicios web",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0117"
+        ],
+        [
+         "CI0126"
+        ],
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0155",
+       "nombre": "Sistemas empotrados de tiempo real",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0126"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0157",
+       "nombre": "Redes programables",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0160",
+       "nombre": "Robótica",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0161",
+       "nombre": "Desarrollo de aplicaciones para dispositivos móviles",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0117"
+        ],
+        [
+         "CI0126"
+        ],
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0162",
+       "nombre": "Creación de videojuegos",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0126"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0163",
+       "nombre": "Análisis de grandes volúmenes de datos",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-de-software",
+   "nombre": "Énfasis en ingeniería de software",
+   "grupo": "principal",
+   "grado": "Bachillerato",
+   "niveles": [
+    {
+     "nombre": "V ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0135",
+       "nombre": "Interacción humano-computador",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0113"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0136",
+       "nombre": "Diseño de software",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0117"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VI ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0137",
+       "nombre": "Desarrollo de aplicaciones web",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0135"
+        ],
+        [
+         "CI0136"
+        ]
+       ],
+       "correquisitos": [
+        "CI0126"
+       ],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VII ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0139",
+       "nombre": "Administración de proyectos",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0126"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0140",
+       "nombre": "Calidad de software",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0126"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0141",
+       "nombre": "Bases de datos avanzadas",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0143",
+       "nombre": "Seguridad de sistemas computacionales",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ],
+        [
+         "CI0126"
+        ],
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VIII ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0142",
+       "nombre": "Pruebas de software",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0140"
+        ]
+       ],
+       "correquisitos": [
+        "CI0156",
+        "CI0164"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0156",
+       "nombre": "Práctica supervisada",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0128"
+        ],
+        [
+         "CI0139"
+        ],
+        [
+         "CI0143"
+        ]
+       ],
+       "correquisitos": [
+        "CI0142"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativos del énfasis en ingeniería de software",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [
+    {
+     "nombre": "Optativas del énfasis en ingeniería de software",
+     "cursos": [
+      {
+       "sigla": "CI0124",
+       "nombre": "Computabilidad y complejidad",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0116"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0131",
+       "nombre": "Diseño de experimentos",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0115"
+        ],
+        [
+         "CI0130"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0148",
+       "nombre": "Aprendizaje automático",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0123"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0149",
+       "nombre": "Comunicación científica",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "LM1030"
+        ],
+        [
+         "MA0292"
+        ],
+        [
+         "MA0293"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0150",
+       "nombre": "Modelado y simulación basada en agentes",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0115"
+        ],
+        [
+         "CI0116"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0154",
+       "nombre": "Programación de servicios web",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0117"
+        ],
+        [
+         "CI0126"
+        ],
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0155",
+       "nombre": "Sistemas empotrados de tiempo real",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0126"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0157",
+       "nombre": "Redes programables",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0160",
+       "nombre": "Robótica",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0161",
+       "nombre": "Desarrollo de aplicaciones para dispositivos móviles",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0117"
+        ],
+        [
+         "CI0126"
+        ],
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0162",
+       "nombre": "Creación de videojuegos",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0126"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0163",
+       "nombre": "Análisis de grandes volúmenes de datos",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-de-tecnologias-de-la-informacion",
+   "nombre": "Énfasis en ingeniería de tecnologías de la información",
+   "grupo": "principal",
+   "grado": "Bachillerato",
+   "niveles": [
+    {
+     "nombre": "V ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0124",
+       "nombre": "Computabilidad y complejidad",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0116"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0130",
+       "nombre": "Métodos de modelado y optimización",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0115"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VI ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0125",
+       "nombre": "Desempeño y experimentación",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ]
+       ],
+       "correquisitos": [
+        "CI0126",
+        "CI0127",
+        "CI0128"
+       ],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VII ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0138",
+       "nombre": "Integración de infraestructura de ti",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0114"
+        ],
+        [
+         "CI0123"
+        ],
+        [
+         "CI0125"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0141",
+       "nombre": "Bases de datos avanzadas",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0143",
+       "nombre": "Seguridad de sistemas computacionales",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0126"
+        ],
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ],
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativos del énfasis en ingeniería de tecnologías de la información",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "VIII ciclo",
+     "cursos": [
+      {
+       "sigla": "CI0144",
+       "nombre": "Diseño y operación de servicios de infraestructura",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0124"
+        ],
+        [
+         "CI0138"
+        ],
+        [
+         "CI0143"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0145",
+       "nombre": "Administración y planificación de ti",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0125"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativos del énfasis en ingeniería de tecnologías de la información",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [
+    {
+     "nombre": "Optativas del énfasis en ingeniería de tecnologías de la información",
+     "cursos": [
+      {
+       "sigla": "CI0148",
+       "nombre": "Aprendizaje automático",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0123"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0150",
+       "nombre": "Modelado y simulación basada en agentes",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0115"
+        ],
+        [
+         "CI0116"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0154",
+       "nombre": "Programación de servicios web",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0117"
+        ],
+        [
+         "CI0126"
+        ],
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0155",
+       "nombre": "Sistemas empotrados de tiempo real",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0126"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0157",
+       "nombre": "Redes programables",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0158",
+       "nombre": "Infraestructuras de llave pública",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0126"
+        ],
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ],
+        [
+         "CI0143"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0159",
+       "nombre": "Computación en la nube",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0160",
+       "nombre": "Robótica",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0121"
+        ],
+        [
+         "CI0122"
+        ],
+        [
+         "CI0123"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0161",
+       "nombre": "Desarrollo de aplicaciones para dispositivos móviles",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0117"
+        ],
+        [
+         "CI0126"
+        ],
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "CI0163",
+       "nombre": "Análisis de grandes volúmenes de datos",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "CI0127"
+        ],
+        [
+         "CI0128"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "enfasisPorDefecto": {
+  "principal": "ciencias-de-la-computacion"
+ },
+ "huella": "2b8eeb24e6de"
+}

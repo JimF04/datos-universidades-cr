@@ -1,0 +1,179 @@
+{
+ "id": "460",
+ "universidad": "TEC",
+ "carrera": "Maestría en Computación",
+ "codigo": "460",
+ "nombre": "Plan 460 · MAESTRIA EN COMPUTACION CON ENFASIS EN CIENCIAS DE LA COMPUTACION- ACADEMICA",
+ "grado": "Maestría",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "MC6001",
+     "nombre": "Coloquios",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6002",
+     "nombre": "Comunicación científica",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MC6003",
+     "nombre": "Teoría de autómatas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6004",
+     "nombre": "Sistemas operativos avanzados",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6005",
+     "nombre": "Especificación y diseño de software",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6101",
+     "nombre": "Inteligencia artificial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "MC6006",
+     "nombre": "Redes de computadores avanzadas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6003"
+      ],
+      [
+       "MC6004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6007",
+     "nombre": "Bases de datos avanzadas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6102",
+     "nombre": "Análisis de algoritmos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6701",
+     "nombre": "Seminario de investigación i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MC7702",
+     "nombre": "Seminario de investigación ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "MC6701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7703",
+     "nombre": "Tópico selecto de investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8890",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MC8891",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "MC7704",
+     "nombre": "Tesis de graduación",
+     "creditos": 12,
+     "requisitos": [
+      [
+       "MC7702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

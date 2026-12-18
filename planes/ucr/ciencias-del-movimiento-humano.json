@@ -1,0 +1,1384 @@
+{
+ "id": "ciencias-del-movimiento-humano",
+ "universidad": "UCR",
+ "carrera": "Ciencias del Movimiento Humano",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Movimiento_Humano/320508-2.pdf",
+ "pdf": "ciencias-del-movimiento-humano.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Movimiento_Humano/320508-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MN0105",
+     "nombre": "Anatomía humana",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EF0165",
+     "nombre": "Introducción a las ciencias del movimiento humano y la recreación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0166",
+     "nombre": "Didáctica del movimiento, habilidades, ritmos y expresión corporal",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0167",
+     "nombre": "Desarrollo, aprendizaje y control motor",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0548",
+     "nombre": "Introducción a la pedagogía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0110",
+     "nombre": "Química general y biológica i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EF0168",
+     "nombre": "Bases metabólicas para la actividad física y el deporte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0169",
+     "nombre": "Didáctica aplicada a las ciencias del movimiento humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0167",
+       "EF0004"
+      ],
+      [
+       "EF0005"
+      ],
+      [
+       "EF0166",
+       "EF7012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0056",
+     "nombre": "Análisis biomecánico del movimiento y sus aplicaciones en el deporte",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MN0105",
+       "MN0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF7045",
+     "nombre": "Primeros auxilios, reanimación cardiopulmonar e higiene",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MN0105",
+       "MN0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "EF0170",
+     "nombre": "Investigación en ciencias del movimiento humano i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0165"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0172",
+     "nombre": "Kinesiología aplicada, diseño y programación del entrenamiento muscular",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0056",
+       "EF7067"
+      ],
+      [
+       "MN0105",
+       "MN0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0173",
+     "nombre": "Educación acuática y pedagogía de la natación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "MF0140",
+     "nombre": "Elementos de fisiología humana",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MN0105",
+       "MN0205"
+      ],
+      [
+       "QU0110",
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Pedagogía y entrenamiento del deporte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0171",
+     "nombre": "Didáctica específica de la educación física i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0175",
+     "nombre": "Investigación en ciencias del movimiento humano ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EF0170",
+       "EF0021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0174",
+     "nombre": "Sistemas de preparación fisica y planificación del entrenamiento deportivo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0126",
+       "EF0182"
+      ],
+      [
+       "EF0183",
+       "EF0184",
+       "EF0185"
+      ],
+      [
+       "EF0186",
+       "EF0187",
+       "EF0188"
+      ],
+      [
+       "EF0190",
+       "EF0193"
+      ],
+      [
+       "EF0168"
+      ],
+      [
+       "EF0172"
+      ],
+      [
+       "MF0140"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0176",
+     "nombre": "Prescripción del ejercicio en la salud y enfermedad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0126",
+       "EF0182"
+      ],
+      [
+       "EF0183",
+       "EF0184",
+       "EF0185"
+      ],
+      [
+       "EF0186",
+       "EF0187",
+       "EF0188"
+      ],
+      [
+       "EF0190",
+       "EF0193"
+      ],
+      [
+       "EF0168"
+      ],
+      [
+       "EF0172"
+      ],
+      [
+       "MF0140"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "MF0160",
+     "nombre": "Fisiología del ejercicio",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MF0140",
+       "MF0103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "EF0177",
+     "nombre": "Didáctica específica de la educación física ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0171"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0058",
+     "nombre": "Recreación y campamento",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "FD5051",
+     "nombre": "Principios de currículum",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0548",
+       "EA0340"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque optativo de área",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Pedagogía, entrenamiento del deporte y actividades afines",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "EF0055",
+     "nombre": "Movimiento humano y procesos psicosociológicos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0175"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0179",
+     "nombre": "Deporte, recreación y educación física adaptada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EF0169"
+      ],
+      [
+       "EF0058"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0178",
+     "nombre": "Movimiento humano y adultez mayor",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0176"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque optativ0 de área",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Pedagogía, entrenamiento del deporte y actividades afines",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF7083",
+     "nombre": "Fundamentos administrativos aplicados al deporte y la recreación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0165"
+      ],
+      [
+       "EF0177",
+       "EF0136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0180",
+     "nombre": "Práctica profesional en ciencias del movimiento humano i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EF0197"
+      ],
+      [
+       "EF0198",
+       "EF0199"
+      ],
+      [
+       "EF0051",
+       "EF0052"
+      ],
+      [
+       "EF0053"
+      ],
+      [
+       "EF0142"
+      ],
+      [
+       "EF0143"
+      ],
+      [
+       "EF0144"
+      ],
+      [
+       "EF0145"
+      ],
+      [
+       "EF0055",
+       "EF0139"
+      ],
+      [
+       "EF0174"
+      ],
+      [
+       "EF0176"
+      ],
+      [
+       "EF0177"
+      ],
+      [
+       "EF0178"
+      ],
+      [
+       "EF0179"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Pedagogía, entrenamiento del deporte y actividades afines",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "EF0181",
+     "nombre": "Práctica profesional en ciencias del movimiento humano ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EF0180"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0138",
+     "nombre": "Bases nutricionales para la actividad física y el deporte",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0168",
+       "EF0005"
+      ],
+      [
+       "MF0160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Pedagogía, entrenamiento del deporte y actividades afines",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "EF0041",
+     "nombre": "Taller de investigación en ciencias del movimiento humano i: recursos para la creación de un marco referencial y metodológico en las cimohu",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "EF0180",
+       "EF0137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0042",
+     "nombre": "Juegos y deportes alternativos al aire libre",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0180",
+       "EF0137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0043",
+     "nombre": "Fundamentos de investigación social en las ciencias del movimiento humano",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0180",
+       "EF0137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0044",
+     "nombre": "Innovación y emprendimiento en las ciencias del movimiento humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0180",
+       "EF0137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "EF0045",
+     "nombre": "Taller de investigación en ciencias del movimiento humano ii: recursos para la creación de un reporte final de investigación",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "EF0041"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0046",
+     "nombre": "Juegos y deportes alternativos bajo techo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0180",
+       "EF0137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0047",
+     "nombre": "Organización de eventos deportivos y recreativos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0180",
+       "EF0137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0048",
+     "nombre": "Tecnologías aplicadas en las ciencias del movimiento humano",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EF0180",
+       "EF0137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0049",
+     "nombre": "Actualidad en la preparación deportiva, el entrenamiento y la prescripción del ejercicio",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EF0180",
+       "EF0137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos bloque pedagogía y entrenamiento del deporte",
+   "cursos": [
+    {
+     "sigla": "EF0182",
+     "nombre": "Pedagogía y entrenamiento de la gimnasia",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0183",
+     "nombre": "Pedagogía y entrenamiento del atletismo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0184",
+     "nombre": "Pedagogía y entrenamiento del voleibol",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0185",
+     "nombre": "Pedagogía y entrenamiento del baloncesto",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0186",
+     "nombre": "Pedagogía y entrenamiento del fútbol",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0187",
+     "nombre": "Pedagogía y entrenamiento del balonmano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0188",
+     "nombre": "Pedagogía y entrenamiento del sóftbol y béisbol",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0190",
+     "nombre": "Pedagogía y entrenamiento de los deportes de raqueta",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0193",
+     "nombre": "Pedagogía y entrenamiento de los deportes de combate",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos bloque pedagogía, entrenamiento del deporte y actividades afines",
+   "cursos": [
+    {
+     "sigla": "EF0182",
+     "nombre": "Pedagogía y entrenamiento de la gimnasia",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0183",
+     "nombre": "Pedagogía y entrenamiento del atletismo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0184",
+     "nombre": "Pedagogía y entrenamiento del voleibol",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0185",
+     "nombre": "Pedagogía y entrenamiento del baloncesto",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0186",
+     "nombre": "Pedagogía y entrenamiento del futbol",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0187",
+     "nombre": "Pedagogía y entrenamiento del balonmano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0188",
+     "nombre": "Pedagogía y entrenamiento del sóftbol y béisbol",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0189",
+     "nombre": "Bailes nacionales e internacionales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0107",
+     "nombre": "Entrenamiento personal",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0172",
+       "EF0164"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0190",
+     "nombre": "Pedagogía y entrenamiento de los deportes de raqueta",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0191",
+     "nombre": "Nuevas tendencias del fitness y clases grupales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0192",
+     "nombre": "Actividad física en el medio natural",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0193",
+     "nombre": "Pedagogía y entrenamiento de los deportes de combate",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0194",
+     "nombre": "Tecnología y preparación físico táctica en el voleibol",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0184"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0195",
+     "nombre": "Tecnología y preparación físico táctica en el baloncesto",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0185"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0196",
+     "nombre": "Tecnología y preparación físico táctica en el fútbol",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0186"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0116",
+     "nombre": "Investigación i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0175",
+       "EF0022"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0117",
+     "nombre": "Investigación ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0118",
+     "nombre": "Investigación iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0117"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0140",
+     "nombre": "Fundamentos de medio natural para ciencias del movimiento humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF7045"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0054",
+     "nombre": "Campamento avanzado",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF7045"
+      ],
+      [
+       "EF0058"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0057",
+     "nombre": "Entrenamiento de la natación y salvamento acuático",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0173"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Acuático",
+   "cursos": [
+    {
+     "sigla": "EF0197",
+     "nombre": "Eucación física, apoyos educativos y psicomotricidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0170",
+       "EF0021"
+      ],
+      [
+       "EF7045"
+      ],
+      [
+       "EF0171"
+      ],
+      [
+       "MF0160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0198",
+     "nombre": "Educación física en los sistemas educativos formales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0197"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0199",
+     "nombre": "Entrenamiento de las cualidades físicas y motrices para el rendimiento deportivo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0170",
+       "EF0021"
+      ],
+      [
+       "MF0160"
+      ],
+      [
+       "EF7045"
+      ],
+      [
+       "EF0174"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0051",
+     "nombre": "Periodización y entrenamiento técnico-táctico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0170",
+       "EF0021"
+      ],
+      [
+       "MF0160"
+      ],
+      [
+       "EF7045"
+      ],
+      [
+       "EF0174"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0052",
+     "nombre": "Prescripción clínica del ejercicio físico i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0170",
+       "EF0021"
+      ],
+      [
+       "EF7045"
+      ],
+      [
+       "EF0176"
+      ],
+      [
+       "MF0160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0053",
+     "nombre": "Prescripción clínica del ejercicio físico ii área de medio natural",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EF0052"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Área de ejercicio físico, bienestar y salud",
+   "cursos": [
+    {
+     "sigla": "EF0142",
+     "nombre": "Deporte de orientación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF7045"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0143",
+     "nombre": "Deportes de aventura en el medio acuático",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF0173",
+       "EF0133"
+      ],
+      [
+       "EF7045"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0144",
+     "nombre": "Senderismo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF7045"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EF0145",
+     "nombre": "Deportes de aventura en el medio terrestre",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EF7045"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "huella": "ec1dd8a98c3d"
+}

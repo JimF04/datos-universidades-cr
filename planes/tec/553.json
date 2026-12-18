@@ -1,0 +1,226 @@
+{
+ "id": "553",
+ "universidad": "TEC",
+ "carrera": "Maestría en Ingeniería Vial",
+ "codigo": "553",
+ "nombre": "Plan 553 · MAESTRIA EN INGENIERIA VIAL -MODALIDAD ACADEMICA- MODALIDAD BIMESTRAL",
+ "grado": "Maestría",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "IV1101",
+     "nombre": "Diseño vial urbano",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "IV1301",
+     "nombre": "Planificación y gestión vial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "IV1201",
+     "nombre": "Geotecnia aplicada a obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "IV2102",
+     "nombre": "Diseño hidráulico en carreteras y obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "IV2202",
+     "nombre": "Materiales avanzados, laboratorio y modelación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "IV2401",
+     "nombre": "Seminario de investigación en ingeniería vial i",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "IV3103",
+     "nombre": "Electiva i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IV3303",
+     "nombre": "Sistemas de información geográfica aplicada a obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "IV3402",
+     "nombre": "Seminario de investigación en ingeniería vial ii",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "IV4203",
+     "nombre": "Rehabilitación y mantenimiento de carreteras",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 10",
+   "cursos": [
+    {
+     "sigla": "IV4304",
+     "nombre": "Evaluación y administración de obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 11",
+   "cursos": [
+    {
+     "sigla": "IV4403",
+     "nombre": "Seminario de investigación en ingeniería vial iii",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 12",
+   "cursos": [
+    {
+     "sigla": "IV5204",
+     "nombre": "Construcción, rehabilitación y mantenimiento de puentes",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 13",
+   "cursos": [
+    {
+     "sigla": "IV5305",
+     "nombre": "Electiva ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IV5404",
+     "nombre": "Seminario de investigación en ingeniería vial iv",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 14",
+   "cursos": [
+    {
+     "sigla": "IV6407",
+     "nombre": "Tesis en ingeniería vial i",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 15",
+   "cursos": [
+    {
+     "sigla": "IV6408",
+     "nombre": "Tesis en ingeniería vial ii",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,522 @@
+{
+ "id": "13592",
+ "universidad": "UNA",
+ "carrera": "Ingeniería en Topografía y Catastro",
+ "nombre": "Bachillerato en Topografía y Catastro",
+ "codigo": "BA-TOPOGR 2019-10",
+ "grado": "Bachillerato y Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13592",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13592/BACH.%20TOPOGRAFI%cc%81A%20Y%20CATASTRO.pdf?sequence=6&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "TGF400",
+     "nombre": "Cálculo Topográfico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF401",
+     "nombre": "Dibujo Topográfico Asistido por Computadora",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF402",
+     "nombre": "Geología para Ingeniería",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MAT001",
+     "nombre": "Matemática General",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "FIY423",
+     "nombre": "Física I para Topografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FIY423L",
+     "nombre": "Laboratorio para Física I para Topografía",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MAT002",
+     "nombre": "Cálculo I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF403",
+     "nombre": "Topografía I (curso colegiado)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "TGF404",
+     "nombre": "Programación para Ingeniería",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FIY424",
+     "nombre": "Física II para Topografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FIY424L",
+     "nombre": "Laboratorio para Física II para Topografía",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MAT007",
+     "nombre": "Cálculo II",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF405",
+     "nombre": "Topografía II (curso colegiado)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo II",
+   "cursos": [
+    {
+     "sigla": "TGF406",
+     "nombre": "Sistemas de Información Geográfica I",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF407",
+     "nombre": "Legislación Catastral",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF408",
+     "nombre": "Sistemas Satelitales de Navegación Global (curso colegiado)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MAT005",
+     "nombre": "Álgebra Lineal",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MAT006",
+     "nombre": "Estadística y Probabilidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo I",
+   "cursos": [
+    {
+     "sigla": "TGF409",
+     "nombre": "Sistemas de Información Geográfica II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF410",
+     "nombre": "Catastro I (curso colegiado)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF411",
+     "nombre": "Cartografía I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF412",
+     "nombre": "Topografía de Vías I (curso colegiado)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF413",
+     "nombre": "Hidrología",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo I Libre",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo II",
+   "cursos": [
+    {
+     "sigla": "TGF414",
+     "nombre": "Fotogrametría I (curso colegiado)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF415",
+     "nombre": "Catastro II (curso colegiado)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF416",
+     "nombre": "Ajuste I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF417",
+     "nombre": "Topografía de Vías II (curso colegiado)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo II Disciplinar",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo I",
+   "cursos": [
+    {
+     "sigla": "TGF418",
+     "nombre": "Fotogrametría II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF419",
+     "nombre": "Sistemas de Información Territorial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF420",
+     "nombre": "Ajuste II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF421",
+     "nombre": "Topografía de Obras Civiles",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF422",
+     "nombre": "Avalúos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo III Disciplinar",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo II",
+   "cursos": [
+    {
+     "sigla": "TGF423",
+     "nombre": "Diseño de Urbanizaciones",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF424",
+     "nombre": "Geodesia Geométrica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF425",
+     "nombre": "Práctica Profesional Supervisada",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TGF426",
+     "nombre": "Métodos y Técnicas de Investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo IV Disciplinar BACHILLERATO",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "licenciatura-en-topografia-y-geodesia",
+   "nombre": "Licenciatura en Topografía y Geodesia",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "Nivel V, ciclo I",
+     "cursos": [
+      {
+       "sigla": "TGF500",
+       "nombre": "Diseño Geodésico I (curso colegiado)",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "TGF501",
+       "nombre": "Ajuste III",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "TGF502",
+       "nombre": "Geodesia Física",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "TGF503",
+       "nombre": "Cartografía Matemática",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "TGF504",
+       "nombre": "Proyecto de Graduación",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel V, ciclo II",
+     "cursos": [
+      {
+       "sigla": "TGF505",
+       "nombre": "Diseño Geodésico II (curso colegiado)",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "TGF506",
+       "nombre": "Geofísica",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "TGF507",
+       "nombre": "Geodesia Satelital",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "TGF508",
+       "nombre": "Teledetección",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo V disciplinar LICENCIATURA",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13592",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13592/LICENCIATURA%20EN%20TOP.%20Y%20GEODESIA.pdf?sequence=4&isAllowed=y"
+  }
+ ],
+ "enfasisPorDefecto": {},
+ "huella": "e721efb490dd"
+}

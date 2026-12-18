@@ -1,0 +1,717 @@
+{
+ "id": "educacion-especial",
+ "universidad": "UCR",
+ "carrera": "Educación Especial",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Educacion_Especial/320317-1.pdf",
+ "pdf": "educacion-especial.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Educacion_Especial/320317-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "OE2059",
+     "nombre": "Bases neurobiológicas del desarrollo humano i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2062",
+     "nombre": "Uso de las tic en la educación inclusiva",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "OE0174",
+     "nombre": "Fundamentos de la educación especial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0177",
+     "nombre": "Desarrollo y aprendizaje i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2063",
+     "nombre": "Corrientes pedagógicas y educación inclusiva",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "OE0202",
+     "nombre": "Investigación en educación especial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Cursos optativos de otras carreras",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0180",
+     "nombre": "Desarrollo y aprendizaje ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE0177"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0184",
+     "nombre": "Evaluación para el planeamiento curricular",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0206",
+     "nombre": "Didácticas de matemática para educación especial i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "OE2063",
+       "OE0181"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2064",
+     "nombre": "Educación para la diversidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE0174"
+      ],
+      [
+       "OE0177"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2065",
+     "nombre": "Didácticas de la lectura",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "OE2063"
+      ]
+     ],
+     "correquisitos": [
+      "OE0180"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2069",
+     "nombre": "Técnicas para el manejo de la conducta en el aula i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "OE2063"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0186",
+     "nombre": "Estrategias metodológicas específicas i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE2064",
+       "OE0178"
+      ],
+      [
+       "OE2063",
+       "OE0181"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0189",
+     "nombre": "Estrategias metodológicas específicas ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE2064",
+       "OE0178"
+      ],
+      [
+       "OE2069",
+       "OE0204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0207",
+     "nombre": "Didácticas de matemática para educación especial ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "OE0206",
+       "OE0174"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2066",
+     "nombre": "Didácticas de la escritura",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "OE2065"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2067",
+     "nombre": "Programación educativa para la diversidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE0184"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2070",
+     "nombre": "Técnicas para el manejo de la conducta en el aula ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE2069"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Cursos optativos propios",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Cursos optativos de otras carreras",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "OE0179",
+     "nombre": "Taller de autoconocimiento y desarrollo personal",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "OE0183"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0183",
+     "nombre": "Asistencia supervisada i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "OE0186"
+      ],
+      [
+       "OE0189"
+      ],
+      [
+       "OE0207"
+      ],
+      [
+       "OE2067",
+       "OE0134"
+      ],
+      [
+       "OE2070",
+       "OE0215"
+      ]
+     ],
+     "correquisitos": [
+      "OE0190",
+      "OE0194"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0190",
+     "nombre": "Estrategias metodológicas específicas iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE0207"
+      ],
+      [
+       "OE2066",
+       "OE0185"
+      ]
+     ],
+     "correquisitos": [
+      "OE0183"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0194",
+     "nombre": "Estrategias metodológicas específicas iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE2066",
+       "OE0185"
+      ]
+     ],
+     "correquisitos": [
+      "OE0183",
+      "OE2072",
+      "OE0192"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2072",
+     "nombre": "Taller de lengua de señas costarricense",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2073",
+     "nombre": "Mediación pedagógica inclusiva para adolescentes y personas adultas jóvenes",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "OE0188",
+     "nombre": "Asistencia supervisada ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "OE0183"
+      ],
+      [
+       "OE0190"
+      ],
+      [
+       "OE0194"
+      ]
+     ],
+     "correquisitos": [
+      "OE0195"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0195",
+     "nombre": "Estrategias metodológicas específicas v",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "OE0188",
+      "OE0196"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0196",
+     "nombre": "Seminario de comunicación aumentativa y alternativa",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "OE0195"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0198",
+     "nombre": "Gestión de la disciplina",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2060",
+     "nombre": "Bases neurobiológicas del desarrollo humano ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE2059"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2071",
+     "nombre": "Técnicas específicas en la mediación pedagógica para la población con discapacidad visual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "OE0108",
+     "nombre": "Taller de diseño de la práctica docente",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE0183"
+      ],
+      [
+       "OE0188"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "OE0199",
+     "nombre": "Relaciones humanas",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "OE0106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2068",
+     "nombre": "Atención pedagógica para el desarrollo integral de la primera infancia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE0188"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0106",
+     "nombre": "Práctica supervisada i",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "OE0108"
+      ]
+     ],
+     "correquisitos": [
+      "OE0199"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "XI ciclo",
+   "cursos": [
+    {
+     "sigla": "OE0173",
+     "nombre": "Trabajo colaborativo desde y para la diversidad",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "OE0199"
+      ]
+     ],
+     "correquisitos": [
+      "OE0107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2061",
+     "nombre": "Neuropedagogía y diagnósticos funcionales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE2060"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0107",
+     "nombre": "Práctica supervisada ii",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "OE0106"
+      ]
+     ],
+     "correquisitos": [
+      "OE0173"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos propios",
+   "cursos": [
+    {
+     "sigla": "OE2074",
+     "nombre": "Abordaje pedagógico para las personas adultas en situación de discapacidad",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE2075",
+     "nombre": "Abordaje pedagógico para el estudiantado con alta dotación, talentos y creatividad",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "OE2063",
+       "OE0181",
+       "OE4043"
+      ],
+      [
+       "OE0177",
+       "OE2004",
+       "PS0147"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Situación de discapacidad",
+   "cursos": [
+    {
+     "sigla": "FD0131",
+     "nombre": "La escuela unidocente",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5032",
+     "nombre": "Educación sexual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5043",
+     "nombre": "Educación ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0221",
+     "nombre": "Pedagogía en derechos humanos y su aplicación en ecociudadanía",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE1606",
+     "nombre": "Pedagogía intercultural",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FD0548",
+       "FD0181",
+       "OE2001"
+      ],
+      [
+       "OE0174"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE1607",
+     "nombre": "Trabajo en equipo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE1608",
+     "nombre": "Desarrollo personal y relaciones humanas",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "dd26e5afe94d"
+}

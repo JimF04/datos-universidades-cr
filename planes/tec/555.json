@@ -1,0 +1,191 @@
+{
+ "id": "555",
+ "universidad": "TEC",
+ "carrera": "Maestría en Ingeniería Vial",
+ "codigo": "555",
+ "nombre": "Plan 555 · MAESTRIA EN INGENIERIA VIAL-MODALIDD ACADEMICA-MODALIDAD TRIMESTRAL",
+ "grado": "Maestría",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "IV1102",
+     "nombre": "Diseño vial urbano",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV1302",
+     "nombre": "Planificación y gestión vial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "IV1201",
+     "nombre": "Geotecnia aplicada a obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV2102",
+     "nombre": "Diseño hidráulico en carreteras y obras viales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "IV2202",
+     "nombre": "Materiales avanzados, laboratorio y modelación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV2401",
+     "nombre": "Seminario de investigación en ingeniería vial i",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "IV3303",
+     "nombre": "Sistemas de información geográfica aplicada a obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV5100",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "IV3402",
+     "nombre": "Seminario de investigación en ingeniería vial ii",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV4203",
+     "nombre": "Rehabilitación y mantenimiento de carreteras",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 6",
+   "cursos": [
+    {
+     "sigla": "IV4304",
+     "nombre": "Evaluación y administración de obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV4403",
+     "nombre": "Seminario de investigación en ingeniería vial iii",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 7",
+   "cursos": [
+    {
+     "sigla": "IV5204",
+     "nombre": "Construcción, rehabilitación y mantenimiento de puentes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV4203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV6100",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 8",
+   "cursos": [
+    {
+     "sigla": "IV5404",
+     "nombre": "Seminario de investigación en ingeniería vial iv",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV6406",
+     "nombre": "Tesis en ingeniería vial",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

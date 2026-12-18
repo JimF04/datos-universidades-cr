@@ -1,0 +1,179 @@
+{
+ "id": "908",
+ "universidad": "TEC",
+ "carrera": "Maestría en Ciencias Forestales",
+ "codigo": "908",
+ "nombre": "Plan 908 · MAESTRIA EN CIENCIAS FORESTALES, MOD. ACADÉMICA",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "FM6001",
+     "nombre": "Tópicos de investigación en administración y economía forestal",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM6101",
+     "nombre": "Métodos estadísticos i",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM6103",
+     "nombre": "Manejo de información forestal",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "FM6101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM6107",
+     "nombre": "Seminario de productividad y calidad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "FM6103"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "FM6002",
+     "nombre": "Tópicos de investigación en manejo de recursos naturales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM6003",
+     "nombre": "Tópico de investigación en industrias forestales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM6105",
+     "nombre": "Métodos estadísticos ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "FM6101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM7000",
+     "nombre": "Seminario de graduación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "FM6004",
+     "nombre": "Tópico de investigación en manejo de plantaciones forestales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM6005",
+     "nombre": "Tópico de investigación en bosques naturales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM6106",
+     "nombre": "Métodos estadísticos iii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "FM6105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM7001",
+     "nombre": "Seminario de graduación ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FM7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "FM7002",
+     "nombre": "Tesis i",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "FM7003",
+     "nombre": "Tesis ii",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "FM7004",
+     "nombre": "Tesis iii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

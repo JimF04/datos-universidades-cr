@@ -1,0 +1,807 @@
+{
+ "id": "salud-ambiental",
+ "universidad": "UCR",
+ "carrera": "Salud Ambiental",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Salud/Salud_Ambiental/510408-1.pdf",
+ "pdf": "salud-ambiental.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Salud/Salud_Ambiental/510408-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "B0106",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "B0107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0107",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "B0106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0139",
+     "nombre": "Introducción a la salud ambiental",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "SL0819",
+     "nombre": "Ciencias aplicadas a la salud ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1210",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB0200",
+     "nombre": "Fundamentos de microbiología para salud ambiental",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "B0106"
+      ],
+      [
+       "B0107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP0205",
+     "nombre": "Fundamentos de parasitología para salud ambiental",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "B0106"
+      ],
+      [
+       "B0107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SL0301",
+     "nombre": "Ecología humana para salud ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "B0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0303",
+     "nombre": "Sistemas de atención en salud y ambiente",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0306",
+     "nombre": "Elementos de ingeniería ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [
+      "SL0811"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0807",
+     "nombre": "Métodos de investigación en salud ambiental i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0810",
+     "nombre": "Fundamentos de ecotoxicología y contaminación ambiental",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MB0200"
+      ],
+      [
+       "SL0819",
+       "SL0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0811",
+     "nombre": "Gestión integrada del recurso hídrico y cambio climático",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "SL0306"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0302",
+     "nombre": "Gestión organizacional y emprendimiento para salud ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0402",
+     "nombre": "Legislación para salud ambiental i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "SL0404",
+      "SL0405"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0403",
+     "nombre": "Sistemas de gestión de alimentos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MB0200"
+      ],
+      [
+       "MP0205"
+      ]
+     ],
+     "correquisitos": [
+      "SL0405"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0404",
+     "nombre": "Salud ambiental en espacios habitacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "SL0402"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0405",
+     "nombre": "Gestión regulatoria de las actividades, bienes y servicios de interés sanitario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "SL0402"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0808",
+     "nombre": "Métodos de investigación en salud ambiental ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "SL0807",
+       "ST0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0501",
+     "nombre": "Contaminación atmosférica y sónica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0819",
+       "SL0101"
+      ]
+     ],
+     "correquisitos": [
+      "SL0801"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0502",
+     "nombre": "Elementos de hidrología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0306"
+      ],
+      [
+       "SL0811",
+       "SL0304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0503",
+     "nombre": "Salud y seguridad laboral",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0402"
+      ]
+     ],
+     "correquisitos": [
+      "SL0801"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0504",
+     "nombre": "Sistemas de gestión de alimentos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0801",
+     "nombre": "Legislación para salud ambiental ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "SL0402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0814",
+     "nombre": "Introducción a la epidemiología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "SL0808",
+       "ST0102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "SL0704",
+     "nombre": "Proceso de planificación del territorio en salud ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0502"
+      ]
+     ],
+     "correquisitos": [
+      "SL1001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0804",
+     "nombre": "Educación en salud ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0302"
+      ]
+     ],
+     "correquisitos": [
+      "SL0809"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0809",
+     "nombre": "Métodos de investigación en salud ambiental iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0808",
+       "ST0102"
+      ]
+     ],
+     "correquisitos": [
+      "SL0804"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0812",
+     "nombre": "Gestión y tratamiento integral de aguas residuales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0502"
+      ]
+     ],
+     "correquisitos": [
+      "SL0813"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0813",
+     "nombre": "Gestión integral de los residuos sólidos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0306"
+      ],
+      [
+       "SL0801"
+      ]
+     ],
+     "correquisitos": [
+      "SL0812"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL1001",
+     "nombre": "Sistemas de información geográfica para salud ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "SL0704"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "SL0603",
+     "nombre": "Práctica de intervención en salud ambiental i",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "SL0804"
+      ],
+      [
+       "SL0503"
+      ],
+      [
+       "SL0813"
+      ]
+     ],
+     "correquisitos": [
+      "SL0802"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0702",
+     "nombre": "Participación comunitaria en la gestión de la salud ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0804"
+      ]
+     ],
+     "correquisitos": [
+      "SL0603"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0703",
+     "nombre": "Epidemiología ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0814",
+       "ST0103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0705",
+     "nombre": "Evaluación y estudio de impactos ambientales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0802",
+     "nombre": "Formulación, evaluación y gestión de proyectos de salud ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "F5128",
+     "nombre": "Ética profesional para tecnologías en salud",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0602",
+     "nombre": "Práctica de intervención en salud ambiental ii",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "SL0603"
+      ]
+     ],
+     "correquisitos": [
+      "SL0803",
+      "SL0805"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0803",
+     "nombre": "Salud ambiental en la gestión del riesgo de desastres",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0805",
+     "nombre": "Epidemiología analítica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "SL0806",
+     "nombre": "Gestión de sustancias tóxicas en la salud ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0901",
+     "nombre": "Gestión local de la salud ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0903",
+     "nombre": "Conservación y gestión de recursos naturales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0904",
+     "nombre": "Controles y normas de calidad internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0905",
+     "nombre": "Taller para el diseño de propuestas de salud ambiental i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "SL0809",
+       "SL0701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "SL0902",
+     "nombre": "Protección radiológica avanzada",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL1002",
+     "nombre": "Sistemas de gestión ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SL0904"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL1003",
+     "nombre": "Fuentes de energía renovables y no convencionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL1004",
+     "nombre": "Taller para el diseño de propuestas de salud ambiental ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "SL0905"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "SL0304",
+     "nombre": "la persona docente consejera le aprobará la matrícula de SL-0306 solo si matricula además SL-0811.",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0701",
+     "nombre": "la persona docente consejera le aprobará la matrícula de SL-0804 solo si matricula además SL-0809. CURSOS OPTATIVOS",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Cursos optativos",
+   "cursos": [
+    {
+     "sigla": "SL0815",
+     "nombre": "Introducción a la psicología ambiental",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0816",
+     "nombre": "Fundamentos de economía ecológica para la salud ambiental",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0817",
+     "nombre": "Comunicación estratégica aplicada a proyectos de salud ambiental",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SL0818",
+     "nombre": "Ciudades sostenibles, inclusivas e inteligentes",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "561b98c12386"
+}

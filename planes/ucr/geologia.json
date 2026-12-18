@@ -1,0 +1,1206 @@
+{
+ "id": "geologia",
+ "universidad": "UCR",
+ "carrera": "Geología",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Basicas/Geologia/210301-2.pdf",
+ "pdf": "geologia.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Basicas/Geologia/210301-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "G0214",
+     "nombre": "Geología general",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101",
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1210",
+       "MA0250"
+      ],
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1210",
+       "MA0250"
+      ],
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210",
+      "FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1002",
+     "nombre": "CÁLCULO II o",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2210",
+     "nombre": "Ecuaciones diferenciales aplicadas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0225",
+       "MA0230"
+      ],
+      [
+       "MA1001",
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0102",
+     "nombre": "Química general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0103",
+     "nombre": "Laboratorio de química general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0102"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002",
+       "MA2210",
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0210",
+       "FS0227"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002",
+       "MA2210",
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0224",
+     "nombre": "Mineralogía general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ],
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "G0214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G3003",
+     "nombre": "Dibujo geológico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G0214"
+      ],
+      [
+       "FS0210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4101",
+     "nombre": "Geología numérica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1002",
+       "MA2210"
+      ],
+      [
+       "G0214"
+      ],
+      [
+       "FS0210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "G0034",
+     "nombre": "Mineralogía óptica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G0224"
+      ],
+      [
+       "FS0310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0316",
+     "nombre": "Geomorfología",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G3003"
+      ],
+      [
+       "G4101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0419",
+     "nombre": "Paleontología general",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G0224"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "G0032",
+     "nombre": "Geotecnia introductiva",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G0316"
+      ],
+      [
+       "FS0310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4112",
+     "nombre": "Hidrogeología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G0316"
+      ],
+      [
+       "FS0310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4115",
+     "nombre": "Petrografía de rocas ígneas y metamórficas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G0034"
+      ],
+      [
+       "FS0310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4214",
+     "nombre": "Geología de campo i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G0034"
+      ],
+      [
+       "G0316"
+      ],
+      [
+       "G0419"
+      ],
+      [
+       "FS0310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "G0018",
+     "nombre": "Geoquímica introductiva",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G4115"
+      ],
+      [
+       "G4214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0411",
+     "nombre": "Yacimientos minerales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G4214"
+      ],
+      [
+       "G4115"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4110",
+     "nombre": "Geología estructural",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G4214"
+      ],
+      [
+       "G0032"
+      ]
+     ],
+     "correquisitos": [
+      "G4121"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4121",
+     "nombre": "Percepción remota",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G4214"
+      ]
+     ],
+     "correquisitos": [
+      "G4110"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4222",
+     "nombre": "Petrografía de rocas sedimentarias",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G4115"
+      ],
+      [
+       "G4214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "G4116",
+     "nombre": "Práctica geológica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G4115"
+      ],
+      [
+       "G4214"
+      ],
+      [
+       "G4112"
+      ],
+      [
+       "G0032"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "G4113",
+     "nombre": "Estratigrafía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G4222"
+      ],
+      [
+       "G4110"
+      ]
+     ],
+     "correquisitos": [
+      "G5120",
+      "G5116",
+      "G4120"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4120",
+     "nombre": "Sedimentología",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G4222"
+      ],
+      [
+       "G4110"
+      ]
+     ],
+     "correquisitos": [
+      "G4113"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5102",
+     "nombre": "Geología ambiental i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G4112"
+      ],
+      [
+       "G0018"
+      ],
+      [
+       "G0411"
+      ]
+     ],
+     "correquisitos": [
+      "G4120",
+      "G5120",
+      "G5116"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5116",
+     "nombre": "Geología de campo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G4121"
+      ],
+      [
+       "G4110"
+      ],
+      [
+       "G0411"
+      ]
+     ],
+     "correquisitos": [
+      "G4113"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5120",
+     "nombre": "Vulcanología",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G4110"
+      ],
+      [
+       "G0018"
+      ],
+      [
+       "G0411"
+      ]
+     ],
+     "correquisitos": [
+      "G4113"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "G0024",
+     "nombre": "Geofísica introductiva",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G4110"
+      ],
+      [
+       "G4113"
+      ],
+      [
+       "G5120"
+      ]
+     ],
+     "correquisitos": [
+      "G4118"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4118",
+     "nombre": "Geología histórica y tectónica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G4120"
+      ],
+      [
+       "G4113"
+      ],
+      [
+       "G5116"
+      ]
+     ],
+     "correquisitos": [
+      "G0024"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5216",
+     "nombre": "Campaña geológica",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "G5116"
+      ],
+      [
+       "G5120"
+      ],
+      [
+       "G4120"
+      ],
+      [
+       "G5102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4213",
+     "nombre": "Mecánica de rocas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G5216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5129",
+     "nombre": "Geología ambiental ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G5216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5130",
+     "nombre": "Proyectos geológicos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G5216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa nivel bachillerato",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "G5126",
+     "nombre": "Manejo de recursos minerales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G5216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5127",
+     "nombre": "Manejo de recursos hídricos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G5216"
+      ],
+      [
+       "G4112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5128",
+     "nombre": "Cuencas sedimentarias e hidrocarburos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "G5216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Nivel bachillerato",
+   "cursos": [
+    {
+     "sigla": "B0106",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "B0107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0107",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "B0106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Principios de informática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0205",
+       "MA0225",
+       "MA0230"
+      ],
+      [
+       "MA1001",
+       "MA1210",
+       "MA1101"
+      ],
+      [
+       "CA0151",
+       "MA0155"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0047",
+     "nombre": "Sistemas de información geográfica aplicados a la geología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G3003"
+      ]
+     ],
+     "correquisitos": [
+      "G0316"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0200",
+     "nombre": "Química analítica cuantitativa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ],
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0201",
+     "nombre": "Laboratorio de química analítica cuantitativa i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ],
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0200"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0210",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ],
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0211",
+     "nombre": "Laboratorio de fundamentos de química orgánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ],
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XE0156",
+     "nombre": "Introducción a la economía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0215",
+     "nombre": "Estadística para biociencias nivel licenciatura",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0125",
+       "MA0225",
+       "MA1001"
+      ],
+      [
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel licenciatura",
+   "cursos": [
+    {
+     "sigla": "G0016",
+     "nombre": "Geoquímica aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G0018"
+      ],
+      [
+       "G0411"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0025",
+     "nombre": "Sismología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G0024"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0038",
+     "nombre": "Micropaleontología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G0419"
+      ]
+     ],
+     "correquisitos": [
+      "G4113"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0040",
+     "nombre": "Geotermia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G5120"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0048",
+     "nombre": "Manejo de recursos no metálicos (recursos materiales)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G4120"
+      ],
+      [
+       "G5102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0049",
+     "nombre": "Neotectónica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G5216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0124",
+     "nombre": "Geofísica aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G0024"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G4220",
+     "nombre": "Técnicas de perforación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G4112"
+      ],
+      [
+       "G0024"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5124",
+     "nombre": "Seminario de geología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G5216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5131",
+     "nombre": "Temas actuales de la geología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G5216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G5219",
+     "nombre": "Economía minera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G0411"
+      ]
+     ],
+     "correquisitos": [
+      "G5126"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0217",
+     "nombre": "Probabilidades e inferencia estadística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0325",
+       "MA0303"
+      ],
+      [
+       "MA1004",
+       "MA1005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "c2f390d9208d"
+}

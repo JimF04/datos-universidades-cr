@@ -1,0 +1,885 @@
+{
+ "id": "educacion-primaria",
+ "universidad": "UCR",
+ "carrera": "Educación Primaria",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://www.cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Primaria/320242-2.pdf",
+ "pdf": "educacion-primaria.pdf",
+ "pdfOficial": "https://www.cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Primaria/320242-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i habilidades comunicativas para el profesorado en educación primaria",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0182",
+     "nombre": "Introducción a la educación primaria",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0158",
+     "nombre": "Fundamentos de la educación i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0139",
+     "nombre": "Pedagogía y tecnología i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0159",
+     "nombre": "Fundamentos de la educación ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0158"
+      ],
+      [
+       "FD0182"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0156",
+     "nombre": "Pedagogía y tecnología ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0139"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0160",
+     "nombre": "Artes del lenguaje en la educación primaria",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo del bachillerato",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0256",
+     "nombre": "Curriculum en el contexto escolar",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0159"
+      ],
+      [
+       "FD0182"
+      ]
+     ],
+     "correquisitos": [
+      "FD0257"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0400",
+     "nombre": "Estudios sociales en la educación primaria i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0401",
+     "nombre": "Matemática en la educación primaria i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0402",
+     "nombre": "Ciencias en la educación primaria i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0257",
+     "nombre": "Metodología en la educación primaria i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0159"
+      ],
+      [
+       "FD0182"
+      ]
+     ],
+     "correquisitos": [
+      "FD0256"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0258",
+     "nombre": "Metodología en la educación primaria ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0257"
+      ],
+      [
+       "FD0159"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0514",
+     "nombre": "Estudios sociales en la educación primaria ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0515",
+     "nombre": "Matemática en la educación primaria ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0516",
+     "nombre": "Ciencias en la educación primaria ii procesos de desarrollo y aprendizaje escolar: aproximaciones desde la neurociencia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0163",
+     "nombre": "Didáctica de la lengua en el ámbito escolar i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FD0160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Idioma intensivo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0123",
+     "nombre": "Artes aplicadas a la educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD1026",
+     "nombre": "Literatura infantil en la escuela primaria",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0169",
+     "nombre": "Didáctica de la lengua en el ámbito escolar ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0163"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0369",
+     "nombre": "Atención a la diversidad en la etapa escolar i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "OE0209"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0209",
+     "nombre": "Atención a la diversidad en la etapa escolar ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "OE0369"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "OE1029",
+     "nombre": "Evaluación en la escuela primaria",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0517",
+     "nombre": "Expresión creadora",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0181",
+     "nombre": "Didáctica de la lengua en el ámbito escolar iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0169"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0188",
+     "nombre": "Investigación educativa en el ámbito escolar i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0514"
+      ],
+      [
+       "FD0516"
+      ],
+      [
+       "FD0258"
+      ]
+     ],
+     "correquisitos": [
+      "FD0181",
+      "FD0259"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0259",
+     "nombre": "Matemática en la educación primaria iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0401"
+      ],
+      [
+       "FD0515"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Idioma intensivo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii tendencias actuales en la enseñanza de los estudios sociales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0189",
+     "nombre": "Investigación educativa en el ámbito escolar ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FD0188"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD1054",
+     "nombre": "Ciencias en la educación primaria iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0516"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0255",
+     "nombre": "Seminario práctica docente",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "FD1046"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5131",
+     "nombre": "Ética profesional docente",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EA0464",
+     "nombre": "Principios de la gestión educativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0157",
+     "nombre": "Educación rural y escuela unidocente",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0258"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0178",
+     "nombre": "Taller de investigación i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EA0371",
+     "nombre": "Sociología educativa seminario de investigación en las teorías del conocimiento en la etapa escolar seminario: realidad educativa en el contexto nacional e internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de la licenciatura",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0260",
+     "nombre": "Educación intercultural",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0179",
+     "nombre": "Taller de investigación ii introducción a la mediación docente en la educación de personas jóvenes y adultas la enseñanza de la comprensión internacional y los derechos humanos",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "FD0178"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0361",
+     "nombre": "Orientación para el desarrollo personal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de la licenciatura",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos del bloque optativo de idioma intensivo",
+   "cursos": [
+    {
+     "sigla": "LM2030",
+     "nombre": "Comprensión de lectura en francés i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3030",
+     "nombre": "Alemán intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4030",
+     "nombre": "Italiano intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5030",
+     "nombre": "Portugués intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM6030",
+     "nombre": "Chino intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7030",
+     "nombre": "Japonés intensivo i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1032",
+     "nombre": "Estrategias de lectura en inglés ii (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM1030",
+       "LM1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2032",
+     "nombre": "Comprensión de lectura en francés ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM2004",
+       "LM2030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3032",
+     "nombre": "Alemán intensivo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM3030",
+       "LM3002"
+      ],
+      [
+       "LM4001",
+       "LM4030"
+      ],
+      [
+       "LM4002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4032",
+     "nombre": "Italiano intensivo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM4030"
+      ],
+      [
+       "LM5001",
+       "LM5030"
+      ],
+      [
+       "LM5002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5032",
+     "nombre": "Portugués intensivo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM5030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM6032",
+     "nombre": "Chino intensivo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM6002",
+       "LM6030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7032",
+     "nombre": "Japonés intensivo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM7030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos del bachillerato",
+   "cursos": [
+    {
+     "sigla": "GF0103",
+     "nombre": "Geografía mundial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0103",
+     "nombre": "Principios de tecnología de alimentos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PS0001",
+     "nombre": "Psicologia general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5032",
+     "nombre": "Educación sexual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5043",
+     "nombre": "Educación ambiental la comunicación y los procesos de enseñanza- aprendizaje",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5525",
+     "nombre": "Etica y educación sexual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0101",
+     "nombre": "Fundamentos de astronomía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0107",
+     "nombre": "Fenómenos atmosféricos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos de la licenciatura",
+   "cursos": [
+    {
+     "sigla": "FD0350",
+     "nombre": "Seminario: tema libre",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5013",
+     "nombre": "La narración oral en el contexto del aula programación educativa para las necesidades educativas especiales estrategias pedagógicas para la enseñanza y el aprendizaje",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE0184",
+       "OE0174",
+       "OE1029"
+      ],
+      [
+       "EF0135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0191",
+     "nombre": "Apoyos técnicos en el área visual",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0192",
+     "nombre": "Seminario de comunicación lesco",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE1606",
+     "nombre": "Pedagogía intercultural",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "OE2001",
+       "FD0181",
+       "OE0174"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE1607",
+     "nombre": "Trabajo en equipo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE1608",
+     "nombre": "Desarrollo personal y relaciones humanas",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0204",
+     "nombre": "Técnicas para el manejo de conducta en el aula i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE0181",
+       "FD0152",
+       "FD0257"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "914b8d5c8906"
+}

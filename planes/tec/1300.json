@@ -1,0 +1,610 @@
+{
+ "id": "1300",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Electromecánica",
+ "codigo": "1300",
+ "nombre": "Plan 1300 · INGENIERIA EN MANTENIMIENTO INDUSTRIAL",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1101",
+     "nombre": "Taller básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1110",
+     "nombre": "Dibujo técnico i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MI2102",
+     "nombre": "Máquinas herramientas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MI1101"
+      ]
+     ],
+     "correquisitos": [
+      "MI2111"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2111",
+     "nombre": "Metrología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI1110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3112",
+     "nombre": "Dibujo técnico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI1110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3120",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3200",
+     "nombre": "Laboratorio de electricidad i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [
+      "MI3201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3201",
+     "nombre": "Electricidad i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MI3200"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MI4121",
+     "nombre": "Dinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI3120"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4122",
+     "nombre": "Metalurgia",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4123",
+     "nombre": "Resistencia de materiales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3120"
+      ]
+     ],
+     "correquisitos": [
+      "MI4122"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4200",
+     "nombre": "Laboratorio de electricidad ii",
+     "creditos": 0,
+     "requisitos": [
+      [
+       "MI3200"
+      ],
+      [
+       "MI3201"
+      ]
+     ],
+     "correquisitos": [
+      "MI4202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4202",
+     "nombre": "Electricidad ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MI3200"
+      ],
+      [
+       "MI3201"
+      ]
+     ],
+     "correquisitos": [
+      "MI4200"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2601",
+     "nombre": "Fundamentos de seguridad e higiene ocupacional",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AE5111",
+     "nombre": "Contabilidad y finanzas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI5124",
+     "nombre": "Elementos de máquinas y mecanismos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI3112"
+      ],
+      [
+       "MI4123"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI5130",
+     "nombre": "Termodinámica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI5131",
+     "nombre": "Máquinas hidráulicas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MI5132"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI5132",
+     "nombre": "Laboratorio de máquinas hidráulicas",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [
+      "MI5131"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI5203",
+     "nombre": "Máquinas eléctricas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI4200"
+      ],
+      [
+       "MI4202"
+      ]
+     ],
+     "correquisitos": [
+      "MI5204"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI5204",
+     "nombre": "Laboratorio de máquinas eléctricas",
+     "creditos": 0,
+     "requisitos": [
+      [
+       "MI4200"
+      ],
+      [
+       "MI4202"
+      ]
+     ],
+     "correquisitos": [
+      "MI5203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5620",
+     "nombre": "Administración de materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SO2601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4218",
+     "nombre": "Administración de personal",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI6000",
+     "nombre": "Laboratorio de control eléctrico",
+     "creditos": 0,
+     "requisitos": [
+      [
+       "MI5203"
+      ],
+      [
+       "MI5204"
+      ]
+     ],
+     "correquisitos": [
+      "MI6204"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI6137",
+     "nombre": "Laboratorio de equipos auxiliares i",
+     "creditos": 0,
+     "requisitos": [
+      [
+       "MI5131"
+      ],
+      [
+       "MI5132"
+      ]
+     ],
+     "correquisitos": [
+      "MI6138"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI6138",
+     "nombre": "Equipos auxiliares i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI5131"
+      ],
+      [
+       "MI5132"
+      ]
+     ],
+     "correquisitos": [
+      "MI6137"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI6204",
+     "nombre": "Control eléctrico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI5203"
+      ],
+      [
+       "MI5204"
+      ]
+     ],
+     "correquisitos": [
+      "MI6000"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI6304",
+     "nombre": "Práctica de programación del mantenimiento i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [
+      "MI6305"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI6305",
+     "nombre": "Programación de mantenimiento i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "PI5620"
+      ]
+     ],
+     "correquisitos": [
+      "AE4218",
+      "MI6304"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI8100",
+     "nombre": "Laboratorio de máquinas térmicas",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [
+      "MI8134"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI8133",
+     "nombre": "Equipos auxiliares ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI5124"
+      ],
+      [
+       "MI5131"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI8134",
+     "nombre": "Máquinas térmicas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI5130"
+      ]
+     ],
+     "correquisitos": [
+      "MI8100"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI8135",
+     "nombre": "Refrigeración y aire acondicionado",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI5130"
+      ]
+     ],
+     "correquisitos": [
+      "MI8136"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI8136",
+     "nombre": "Laboratorio de refrigeración y aire acondicionado",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [
+      "MI8135"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI8205",
+     "nombre": "Instalaciones eléctricas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI6204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI8303",
+     "nombre": "Programación de mantenimiento ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI6304"
+      ],
+      [
+       "MI6305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "MI7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AE4208"
+      ],
+      [
+       "AE4218"
+      ],
+      [
+       "CS3401"
+      ],
+      [
+       "MI6000"
+      ],
+      [
+       "MI6137"
+      ],
+      [
+       "MI6138"
+      ],
+      [
+       "MI6204"
+      ],
+      [
+       "MI6304"
+      ],
+      [
+       "MI6305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

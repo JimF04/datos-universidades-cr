@@ -1,0 +1,803 @@
+{
+ "id": "304",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Agronomía",
+ "codigo": "304",
+ "nombre": "Plan 304 · BACHILLERATO UNIVERSITARIO 1989 -2004",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AG2501",
+     "nombre": "Práctica de campo i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3302",
+     "nombre": "Computación para agronomía",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1101",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1102",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AG2502",
+     "nombre": "Práctica de campo ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AG2501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1201",
+     "nombre": "Botánica general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [
+      "BI1202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1202",
+     "nombre": "Laboratorio botánica general",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [
+      "BI1201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1105",
+     "nombre": "Comunicación ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1104",
+     "nombre": "Laboratorio de química básica ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1107",
+     "nombre": "Química básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AG2101",
+     "nombre": "Anatomía y fisiología animal para agronomía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG2201",
+     "nombre": "Fisiología vegetal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1201"
+      ],
+      [
+       "BI1202"
+      ]
+     ],
+     "correquisitos": [
+      "QU2407"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG2203",
+     "nombre": "Edafología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG2207",
+     "nombre": "Patología vegetal",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "AG2201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3409",
+     "nombre": "Fundamentos de ecología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "BI1201"
+      ],
+      [
+       "BI1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2402",
+     "nombre": "Laboratorio fundamentos química orgánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "QU2407"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2407",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "QU2402"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AG2102",
+     "nombre": "Nutrición animal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2101"
+      ],
+      [
+       "QU2407"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG2206",
+     "nombre": "Fertilizantes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG2208",
+     "nombre": "Entomología económica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AG2207"
+      ],
+      [
+       "BI3409"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG2303",
+     "nombre": "Estadística para agronomía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3106",
+     "nombre": "Sanidad animal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2301",
+     "nombre": "Genética",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [
+      "AG2303",
+      "BI2302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2302",
+     "nombre": "Laboratorio de genética",
+     "creditos": 0,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [
+      "AG2303",
+      "BI2301"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AG2001",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2101"
+      ],
+      [
+       "AG2303"
+      ],
+      [
+       "AG3302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "AG2002",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2303"
+      ],
+      [
+       "BI2301"
+      ],
+      [
+       "BI2302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "AG3107",
+     "nombre": "Reproducción animal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2101"
+      ],
+      [
+       "AG2303"
+      ],
+      [
+       "AG3106"
+      ],
+      [
+       "AG3302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3109",
+     "nombre": "Agrostología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2102"
+      ],
+      [
+       "AG2206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3305",
+     "nombre": "Administración de empresas agropecuarias",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG5110",
+     "nombre": "Avicultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2102"
+      ]
+     ],
+     "correquisitos": [
+      "AG3107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3102",
+     "nombre": "Sociología rural",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AG2403",
+     "nombre": "Tractores y taller",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3108",
+     "nombre": "Bovinos de leche",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG3107"
+      ],
+      [
+       "AG3109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3206",
+     "nombre": "Agroquímicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2201"
+      ],
+      [
+       "QU2407"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3210",
+     "nombre": "Malezas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AG3206"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3216",
+     "nombre": "Cultivos perennes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2206"
+      ],
+      [
+       "AG2208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS1502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AG3215",
+     "nombre": "Fruticultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3403",
+     "nombre": "Mecanización agrícola",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG4108",
+     "nombre": "Porcinos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2102"
+      ],
+      [
+       "AG3106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG4110",
+     "nombre": "Bovinos de carne",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG3108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG4212",
+     "nombre": "Olericultura",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AG3215"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG4213",
+     "nombre": "Granos básicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG3216"
+      ]
+     ],
+     "correquisitos": [
+      "AG3403"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AG4504",
+     "nombre": "Práctica de especialidad",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AG2303"
+      ],
+      [
+       "AG2403"
+      ],
+      [
+       "AG3108"
+      ],
+      [
+       "AG3206"
+      ],
+      [
+       "AG3210"
+      ],
+      [
+       "AG3216"
+      ],
+      [
+       "CS4402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

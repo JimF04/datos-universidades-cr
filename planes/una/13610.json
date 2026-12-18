@@ -1,0 +1,562 @@
+{
+ "id": "13610",
+ "universidad": "UNA",
+ "carrera": "Relaciones Internacionales",
+ "nombre": "Bachillerato en Relaciones Internacionales",
+ "codigo": "BA-RELINT 201310",
+ "grado": "Bachillerato y Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13610",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13610/Bach%20en%20Relaciones%20Internacionales.pdf?sequence=1&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "RIH400",
+     "nombre": "Historia de las Relaciones Internacionales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH401",
+     "nombre": "Teoría Social y Relaciones Internacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH402",
+     "nombre": "Centroamérica Contemporánea",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "RIH403",
+     "nombre": "Teoría y Enfoques de las Relaciones Internac",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ECY415",
+     "nombre": "Estadística General",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "RIH414",
+     "nombre": "Introducción al Derecho Internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH404",
+     "nombre": "Teoría del Estado y Sistemas Políticos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ECY416",
+     "nombre": "A Economía General",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH405",
+     "nombre": "Informática y Técnicas de Investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo II",
+   "cursos": [
+    {
+     "sigla": "RIH406",
+     "nombre": "Sistema Político y Política Exterior de Costa Rica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH407",
+     "nombre": "Seminario de Investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH409",
+     "nombre": "Paz y Seguridad Internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH408",
+     "nombre": "Economía Internacional y Desarrollo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH410",
+     "nombre": "Administración Internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo I",
+   "cursos": [
+    {
+     "sigla": "RIH411",
+     "nombre": "Cooperación para el Desarrollo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH412",
+     "nombre": "Análisis de la Comunicación Internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "RIH413",
+     "nombre": "Negociaciones Internacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH415",
+     "nombre": "Comercio Internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH416",
+     "nombre": "Organismos Internacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo II",
+   "cursos": [
+    {
+     "sigla": "RIH417",
+     "nombre": "Integración Regional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH418",
+     "nombre": "Gestión del Conflicto y la Negociación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH419",
+     "nombre": "Derecho Diplomático y Consular",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH420",
+     "nombre": "Formulación y Gestión de Proyectos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "RIH421",
+     "nombre": "Políticas Ambientales Internacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo I",
+   "cursos": [
+    {
+     "sigla": "RIH422",
+     "nombre": "Derechos Humanos y Derecho Humanitario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH423",
+     "nombre": "Evaluación de Proyectos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH424",
+     "nombre": "Resolución Alternativa de Conflictos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "RIH425",
+     "nombre": "Geopolítica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH426",
+     "nombre": "Responsabilidad Social",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo II",
+   "cursos": [
+    {
+     "sigla": "RIH427",
+     "nombre": "Análisis Prospectivo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH428",
+     "nombre": "Finanzas Internacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RIH429",
+     "nombre": "Emprendedurismo e Innovación Internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "RIH430",
+     "nombre": "Práctica Profesional Supervisada",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "licenciatura-en-relaciones-internacionales-con-enfasis-en",
+   "nombre": "Licenciatura en Relaciones Internacionales con Énfasis En:",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "Nivel V, ciclo I",
+     "cursos": [
+      {
+       "sigla": "RIH500",
+       "nombre": "Estructura económica mundial",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH501",
+       "nombre": "Seminario tópicos de actualidad internacional",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH502",
+       "nombre": "Seminario de trabajo final de graduación I",
+       "creditos": 5,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "RIH510",
+       "nombre": "Regiones y regionalismo",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH520",
+       "nombre": "Taller de planificación por resultados",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH530",
+       "nombre": "Política comercial externa",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel V, ciclo II",
+     "cursos": [
+      {
+       "sigla": "RIH503",
+       "nombre": "Seminario de trabajo final de graduación II",
+       "creditos": 5,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH504",
+       "nombre": "Seminario Centroamérica en el escenario Internac ÉNFASIS EN POLÍTICA INTERNACIONAL",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH511",
+       "nombre": "Seminario estudios regionales comparados: América Latina y Estados Unidos",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH512",
+       "nombre": "Seminario estudios regionales comparados: Euroasia",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH513",
+       "nombre": "Seminario estudios regionales comparados: Regiones emergentes ÉNFASIS EN LA GESTIÓN DE LA COOPERACIÓN INTERNACIONAL",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH521",
+       "nombre": "Taller de planificación por resultados II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH523",
+       "nombre": "Cooperación descentralizada",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH522",
+       "nombre": "Gestión de la cooperación internacional en Costa Rica ÉNFASIS EN POLÍTICA COMERCIAL",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH531",
+       "nombre": "Negociaciones comerciales internacionales",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH532",
+       "nombre": "Sistema multilateral del comercio",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "RIH533",
+       "nombre": "Taller de promoción de exportaciones e inversiones ÉNFASIS",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13610",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13610/Lic%20en%20Relaciones%20Internacionales.pdf?sequence=2&isAllowed=y"
+  }
+ ],
+ "enfasisPorDefecto": {},
+ "huella": "7d5886b26261"
+}

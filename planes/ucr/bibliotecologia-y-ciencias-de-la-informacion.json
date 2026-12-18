@@ -1,0 +1,570 @@
+{
+ "id": "bibliotecologia-y-ciencias-de-la-informacion",
+ "universidad": "UCR",
+ "carrera": "Bibliotecología y Ciencias de la Información",
+ "nombre": "Plan 1 · Énfasis en ciencias de la información",
+ "codigo": "",
+ "grado": "Bachillerato",
+ "enfasis": "Énfasis en ciencias de la información",
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Bibliotecologia/Ciencias_de_la_Informaci%C3%B3n/320401-3.pdf",
+ "pdf": "bibliotecologia-y-ciencias-de-la-informacion.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Bibliotecologia/Ciencias_de_la_Informaci%C3%B3n/320401-3.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "BI1001",
+     "nombre": "Técnicas de investigación bibliográfica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1002",
+     "nombre": "Fundamentos de las ciencias bibliotecológicas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1001"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "BI1006",
+     "nombre": "Métodos cuantitativos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2006",
+     "nombre": "Servicios de información automatizados",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otras",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "BI2010",
+     "nombre": "Laboratorio de catalogación i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI1001"
+      ]
+     ],
+     "correquisitos": [
+      "BI2002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1032",
+     "nombre": "Estrategias de lectura en inglés ii (para",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM1030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2001",
+     "nombre": "Referencia i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2002",
+     "nombre": "Catalogación i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI2006"
+      ]
+     ],
+     "correquisitos": [
+      "BI2010"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2008",
+     "nombre": "Métodos cuantitativos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI1006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "BI2011",
+     "nombre": "Laboratorio de catalogación ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI2002"
+      ],
+      [
+       "BI2010"
+      ]
+     ],
+     "correquisitos": [
+      "BI2003"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2003",
+     "nombre": "Catalogación ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI2002"
+      ],
+      [
+       "BI2010"
+      ]
+     ],
+     "correquisitos": [
+      "BI2007",
+      "BI2011"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2004",
+     "nombre": "Referencia ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI2001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2007",
+     "nombre": "Estructura de bases de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI2006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2009",
+     "nombre": "Métodos cuantitativos iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI2008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "BI3011",
+     "nombre": "Laboratorio de indización",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI2003"
+      ],
+      [
+       "BI2011"
+      ]
+     ],
+     "correquisitos": [
+      "BI3001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3001",
+     "nombre": "Indización",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI2003"
+      ],
+      [
+       "BI2011"
+      ],
+      [
+       "BI2007"
+      ]
+     ],
+     "correquisitos": [
+      "BI3011"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3002",
+     "nombre": "Bibliografología",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI2003"
+      ],
+      [
+       "BI2004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3003",
+     "nombre": "Administración de unidades de información i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI2008"
+      ],
+      [
+       "BI2009",
+       "BI1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3009",
+     "nombre": "Estudios métricos de la información i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI2009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "BI3012",
+     "nombre": "Laboratorio de clasificación",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI3001"
+      ],
+      [
+       "BI3011"
+      ]
+     ],
+     "correquisitos": [
+      "BI3007"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3006",
+     "nombre": "Administración de unidades de información ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI3003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3007",
+     "nombre": "Clasificación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI3001"
+      ],
+      [
+       "BI3011"
+      ]
+     ],
+     "correquisitos": [
+      "BI3012"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3008",
+     "nombre": "Bibliografía nacional y latinoamericana",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3010",
+     "nombre": "Estudios métricos de la información ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI3009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "BI1005",
+     "nombre": "Estudio y formación de usuarios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI3010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI4006",
+     "nombre": "Centros de información especializados",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI3006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI4008",
+     "nombre": "Redes y sistemas de información",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI3006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI4014",
+     "nombre": "Automatización de unidades de información",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI3006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "BI4010",
+     "nombre": "Análisis y diseño de sistemas de información",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI4008"
+      ],
+      [
+       "BI4014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI4011",
+     "nombre": "Seminario taller en ciencias de la información",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI4006"
+      ],
+      [
+       "BI4008"
+      ],
+      [
+       "BI4014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI4012",
+     "nombre": "Mercadeo de la información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI4006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3005",
+     "nombre": "Desarrollo de colecciones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BI3007"
+      ],
+      [
+       "BI1005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI4003",
+     "nombre": "Bibliotecología y comunicación social",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI3006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "13deba284763"
+}

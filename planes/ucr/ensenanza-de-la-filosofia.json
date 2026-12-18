@@ -1,0 +1,1357 @@
+{
+ "id": "ensenanza-de-la-filosofia",
+ "universidad": "UCR",
+ "carrera": "Enseñanza de la Filosofía",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://www.cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Formacion_Docente/Ense%C3%B1anza_de_la_Filosofia/320233-1.pdf",
+ "pdf": "ensenanza-de-la-filosofia.pdf",
+ "pdfOficial": "https://www.cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Formacion_Docente/Ense%C3%B1anza_de_la_Filosofia/320233-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "F1008",
+     "nombre": "Filosofía clásica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0548",
+     "nombre": "Introducción a la pedagogía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "OE1103",
+     "nombre": "Procesos de desarrollo en la adolescencia y la vida adulta",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0548"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo filosofía clásica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "F2054",
+     "nombre": "Introducción a la lógica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2454",
+     "nombre": "Introducción a la epistemología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5504",
+     "nombre": "Introducción a la ética",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0152",
+     "nombre": "Fundamentos de didáctica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0548"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5051",
+     "nombre": "Principios de currículum",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0548",
+       "EA0340"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "EA0350",
+     "nombre": "Taller de materiales didácticos y medios audiovisuales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0152"
+      ],
+      [
+       "FD5051"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6015",
+     "nombre": "Introducción a la antropología filosófica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F7154",
+     "nombre": "Introducción al pensamiento político",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0342",
+     "nombre": "Evaluación de los aprendizajes en el contexto educativo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0152"
+      ],
+      [
+       "FD5051"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "F1012",
+     "nombre": "Filosofía medieval",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "F1008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0528",
+     "nombre": "Metodología de la enseñanza de la filosofía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EA0350"
+      ],
+      [
+       "OE0342"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo ciclo introductorio de ética",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo ciclo introductorio de metafísica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "F1009",
+     "nombre": "Filosofía moderna",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "F1012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0538",
+     "nombre": "Experiencia docente en filosofía",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "FD0528"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo ciclo introductorio de lógica y epistemología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo ciclo introductorio de filosofía social y política",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "F1010",
+     "nombre": "Filosofía contemporánea",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "F1009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0545",
+     "nombre": "Investigación para el mejoramiento del aprendizaje",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0535",
+       "FD0536"
+      ],
+      [
+       "FD0002",
+       "FD0538",
+       "FD0539"
+      ],
+      [
+       "FD0540",
+       "FD0541",
+       "FD0542",
+       "FD0543"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0559",
+     "nombre": "Seminario de enseñanza de la filosofía",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FD0538"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de filosofía moderna",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo ciclo introductorio de ética",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo ciclo introductorio de filosofía social y política",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0544",
+     "nombre": "Teoría de la educación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0534",
+       "FD0535",
+       "FD0536"
+      ],
+      [
+       "FD0026",
+       "FD0538",
+       "FD0539",
+       "FD0540"
+      ],
+      [
+       "FD0541",
+       "FD0542",
+       "FD0543",
+       "FD0547"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE1012",
+     "nombre": "Principios de psicopedagogía en la adolescencia y la vida adulta",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0152",
+       "FD0023"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Filosofía contemporánea",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo ciclo introductorio de filosofía social y política",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo ciclo introductorio de metafísica optativo ciclo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Y política",
+   "cursos": [
+    {
+     "sigla": "F0015",
+     "nombre": "Percepción y conceptos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2004",
+     "nombre": "Ideas biológicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2012",
+     "nombre": "Seminario de epistemología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2019",
+     "nombre": "Seminario: teorías y revoluciones científicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2020",
+     "nombre": "Seminario filosofía de la tecnología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2021",
+     "nombre": "Filosofía de la tecnología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2022",
+     "nombre": "Filosofía de la mente",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2024",
+     "nombre": "Filosofía de la naturaleza",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2026",
+     "nombre": "Lógica informal y argumentación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2034",
+     "nombre": "Lógica simbólica básica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2044",
+     "nombre": "Seminario sobre filosofía analítica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2334",
+     "nombre": "Filosofía de la ciencia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2604",
+     "nombre": "Historia de la ciencia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4754",
+     "nombre": "Filosofía del lenguaje optativo ciclo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "F4007",
+     "nombre": "Filosofía de lo cotidiano",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4011",
+     "nombre": "Sartre: filósofo y artista",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F0017",
+     "nombre": "Seminario teorías de la justicia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F0040",
+     "nombre": "Seminario sobre biopolítica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4018",
+     "nombre": "Origen y comienzo del filosofar en iberoamérica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4020",
+     "nombre": "Introducción al pensamiento social",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4023",
+     "nombre": "Seminario modernidad e identidad en américa latina",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4444",
+     "nombre": "Filosofía del arte i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4454",
+     "nombre": "Filosofía de la educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4824",
+     "nombre": "Filosofía de la historia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F7001",
+     "nombre": "Filosofía del estado",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F7004",
+     "nombre": "Seminario filosofía política optativo ciclo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "En américa latina",
+   "cursos": [
+    {
+     "sigla": "F7022",
+     "nombre": "Teoría crítica de la democracia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F7010",
+     "nombre": "Pensamiento político reaccionario: ss.xviii-xx",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F7924",
+     "nombre": "Fundamentos de filosofía política optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "F1020",
+     "nombre": "Seminario sobre filosofía y derechos humanos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5002",
+     "nombre": "Seminario: la libertad en kant",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5003",
+     "nombre": "Introducción a la bioética",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5104",
+     "nombre": "Seminario de ética y metafísica de kierkegaard",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5110",
+     "nombre": "Seminario de ética y ciencia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5115",
+     "nombre": "Historia de la ética i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5116",
+     "nombre": "Historia de la ética ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5130",
+     "nombre": "Seminario: la moral en albert camus",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5200",
+     "nombre": "Seminario: la ética de spinoza",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5201",
+     "nombre": "Ética y medio ambiente",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5206",
+     "nombre": "Seminario temas feministas: una aproximación filosófica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5524",
+     "nombre": "Ética social",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5904",
+     "nombre": "Seminario de ética optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Aproximación filosófica",
+   "cursos": [
+    {
+     "sigla": "F6101",
+     "nombre": "Metafísica moderna",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6003",
+     "nombre": "Filosofía de la religión",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6005",
+     "nombre": "Seminario sobre la metafísica de aristóteles",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6007",
+     "nombre": "Seminario sobre nietzsche",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6010",
+     "nombre": "Seminario sobre el concepto de substancia en el empirismo inglés y en kant",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6018",
+     "nombre": "Metafísica general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6020",
+     "nombre": "Seminario de metafísica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6021",
+     "nombre": "Seminario de antropología filosófica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6023",
+     "nombre": "Seminario sobre el tiempo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6026",
+     "nombre": "Seminario sobre platón: significación ontológica de la“participación”",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6200",
+     "nombre": "Legado del existencialismo: kierkegaard",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6544",
+     "nombre": "Historia de las ideas estéticas i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6505",
+     "nombre": "Seminario: la teoría estética de th. w. adorno",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6524",
+     "nombre": "Seminario sobre \"la fenomenología del espíritu\" de hegel",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Optativo de filosofía clásica",
+   "cursos": [
+    {
+     "sigla": "F1007",
+     "nombre": "Introducción a la investigación del pensamiento grecolatino",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F3015",
+     "nombre": "Panorama del pensamiento clásico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F3021",
+     "nombre": "Seminario sobre el epicureísmo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F3054",
+     "nombre": "Seminario: problemas del pensamiento presocrático",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F3114",
+     "nombre": "Seminario sobre autores griegos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F3314",
+     "nombre": "Seminario sobre heráclito",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F7002",
+     "nombre": "Seminario sobre “la república” de platón",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F8502",
+     "nombre": "Logos y fuego en heráclito optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Optativo de filosofía moderna",
+   "cursos": [
+    {
+     "sigla": "F3010",
+     "nombre": "Filosofía renacentista",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F3194",
+     "nombre": "Seminario sobre kant y el kantismo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F3322",
+     "nombre": "Seminario historia del pensamiento: descartes",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6006",
+     "nombre": "Spinoza y racionalismo cartesiano",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6022",
+     "nombre": "Seminario sobre el idealismo alemán",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6054",
+     "nombre": "Seminario sobre kant: crítica de la razón pura",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6155",
+     "nombre": "Seminario sobre la religión en kant",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6214",
+     "nombre": "Seminario sobre kant",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6204",
+     "nombre": "Seminario: empirismo inglés optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Optativo de filosofía contemporánea",
+   "cursos": [
+    {
+     "sigla": "F0016",
+     "nombre": "Seminario sobre john rawls",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F0021",
+     "nombre": "Seminario sobre walter benjamin",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F0024",
+     "nombre": "Problemas de la filosofía fenomenológica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F0025",
+     "nombre": "Problemas de la hermenéutica filosófica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F0026",
+     "nombre": "Seminario sobre husserl",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F0028",
+     "nombre": "Filosofía del cuerpo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F0032",
+     "nombre": "Seminario sobre michael foucault",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F0033",
+     "nombre": "Seminario sobre el pensamiento de judith butler",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F0034",
+     "nombre": "Seminario sobre filosofía y sexualidad optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "F0036",
+     "nombre": "Seminario de filosofía contemporánea",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "F1010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2003",
+     "nombre": "Problemas filosóficos de la ciencia contemporánea",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2011",
+     "nombre": "Problemas filosóficos de las ciencias sociales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2015",
+     "nombre": "Tecnología y desarrollo: una visión filosófica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6025",
+     "nombre": "Seminario sobre jacques derrida: metafísica y escritura",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6027",
+     "nombre": "Seminario sobre filosofía y literatura",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F3008",
+     "nombre": "Historia del pensamiento costarricense",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4012",
+     "nombre": "Seminario sobre paulo freire",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6001",
+     "nombre": "El problema de dios en la filosofía contemporánea",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6134",
+     "nombre": "Introducción al pensamiento de marx",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6504",
+     "nombre": "Seminario sobre heidegger",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F7008",
+     "nombre": "Seminario sobre marxismo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F7012",
+     "nombre": "Panorama del socialismo contemporáneo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F7054",
+     "nombre": "Seminario sobre el pensamiento político latinoamericano",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Optativo de educación",
+   "cursos": [
+    {
+     "sigla": "FD5011",
+     "nombre": "La comunicación y los procesos de enseñanza-aprendizaje",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5031",
+     "nombre": "Educación vial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5032",
+     "nombre": "Educación sexual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5035",
+     "nombre": "Educación de adultos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5043",
+     "nombre": "Educación ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0343",
+     "nombre": "Higiene mental en educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0356",
+     "nombre": "La voz hablada en educación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "1e7dd74fc0dd"
+}

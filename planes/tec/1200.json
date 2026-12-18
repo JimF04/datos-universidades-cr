@@ -1,0 +1,432 @@
+{
+ "id": "1200",
+ "universidad": "TEC",
+ "carrera": "Ciencia e Ing. de Los Materiales",
+ "codigo": "1200",
+ "nombre": "Plan 1200 · INGENIERIA EN METALURGIA",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1101",
+     "nombre": "Taller básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1110",
+     "nombre": "Dibujo técnico i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MI2102",
+     "nombre": "Máquinas herramientas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MI1101"
+      ]
+     ],
+     "correquisitos": [
+      "MI2111"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2111",
+     "nombre": "Metrología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI1110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "ME3301",
+     "nombre": "Termodinámica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3112",
+     "nombre": "Dibujo técnico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI1110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CA9120",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME4301",
+     "nombre": "Termodinámica metalúrgica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME3301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3120",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4510",
+     "nombre": "Electrotecnia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME5111",
+     "nombre": "Transferencia de calor",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ME3301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME5201",
+     "nombre": "Metalurgia extractiva",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME4301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME5302",
+     "nombre": "Metalurgia física",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME4301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4123",
+     "nombre": "Resistencia de materiales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3120"
+      ]
+     ],
+     "correquisitos": [
+      "ME5302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI4502",
+     "nombre": "Análisis estadístico i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA9120"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME6112",
+     "nombre": "Hornos industriales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME5111"
+      ],
+      [
+       "MI4510"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME6402",
+     "nombre": "Moldeo y fundición",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME5201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME6411",
+     "nombre": "Procesos de fabricación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI4123"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME6421",
+     "nombre": "Tecnología de las aleaciones metálicas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME5302"
+      ],
+      [
+       "MI4123"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "ME7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AE4208"
+      ],
+      [
+       "CS3401"
+      ],
+      [
+       "ME6112"
+      ],
+      [
+       "ME6402"
+      ],
+      [
+       "ME6411"
+      ],
+      [
+       "ME6421"
+      ],
+      [
+       "PI4502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME8113",
+     "nombre": "Equipos auxiliares de planta",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME8211",
+     "nombre": "Siderurgia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME8321",
+     "nombre": "Análisis y medidas instrumentales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ME7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME8412",
+     "nombre": "Procesos de fabricación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME8431",
+     "nombre": "Corrosión y protección de los metales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,801 @@
+{
+ "id": "906",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Forestal",
+ "codigo": "906",
+ "nombre": "Plan 906 · INGENIERIA FORESTAL",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "BI1101",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1102",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO1103",
+     "nombre": "Introducción a la ingeniería forestal",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FO1104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO1104",
+     "nombre": "Laboratorio introducción a la ingeniería forestal",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "FO1103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "BI1201",
+     "nombre": "Botánica general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [
+      "BI1202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1202",
+     "nombre": "Laboratorio botánica general",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [
+      "BI1201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FO1105",
+     "nombre": "Hidroclimatología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO1103"
+      ],
+      [
+       "FO1104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1104",
+     "nombre": "Laboratorio de química básica ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1107",
+     "nombre": "Química básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2107",
+     "nombre": "Suelos forestales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "FO2110",
+      "FO2111"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2108",
+     "nombre": "Laboratorio de suelos forestales",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "FO2110",
+      "FO2111"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2109",
+     "nombre": "Dendrología tropical",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1201"
+      ],
+      [
+       "BI1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2110",
+     "nombre": "Semillas y viveros",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FO1103"
+      ],
+      [
+       "FO1104"
+      ]
+     ],
+     "correquisitos": [
+      "FO2107",
+      "FO2108"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2111",
+     "nombre": "Laboratorio de semillas y viveros",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FO2107",
+      "FO2108"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2201",
+     "nombre": "Levantamiento forestal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO1103"
+      ],
+      [
+       "FO1104"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2301",
+     "nombre": "Identificación y anatomía de madera",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "BI1201"
+      ],
+      [
+       "BI1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "FO2112",
+     "nombre": "Silvicultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO2110"
+      ],
+      [
+       "FO2111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2113",
+     "nombre": "Análisis estadístico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2114",
+     "nombre": "Ecología forestal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO2109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2202",
+     "nombre": "Mediciones forestales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO2201"
+      ]
+     ],
+     "correquisitos": [
+      "FO2113"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO2302",
+     "nombre": "Tecnología de la madera i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FO2301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CS3102",
+     "nombre": "Sociología rural",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3109",
+     "nombre": "Manejo de plantaciones forestales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO2112"
+      ],
+      [
+       "FO2202"
+      ]
+     ],
+     "correquisitos": [
+      "FO3110",
+      "FO3111"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3110",
+     "nombre": "Protección forestal i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "FO3109"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3111",
+     "nombre": "Laboratorio de protección forestal i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FO3109"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3113",
+     "nombre": "Inventarios forestales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO2113"
+      ],
+      [
+       "FO2202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3116",
+     "nombre": "Técnicas de administración forestal",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "FO3109"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3303",
+     "nombre": "Tecnología de la madera ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FO2302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3304",
+     "nombre": "Laboratorio tecnología de la madera ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FO2302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3000",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "FO3119"
+     ],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "FO3117",
+     "nombre": "Protección forestal ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FO3110"
+      ],
+      [
+       "FO3111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3118",
+     "nombre": "Silvicultura bosque natural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO2114"
+      ],
+      [
+       "FO3113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3119",
+     "nombre": "Economía forestal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO3109"
+      ],
+      [
+       "FO3116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3203",
+     "nombre": "Aprovechamiento forestal i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO3113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO4005",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "FO3119"
+     ],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "FO4006",
+     "nombre": "Electiva iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "FO3119"
+     ],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "FO4120",
+     "nombre": "Extensión forestal",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FO3119"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO4121",
+     "nombre": "Política y legislación forestal",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FO3119"
+      ]
+     ],
+     "correquisitos": [
+      "FO4120"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO4122",
+     "nombre": "Manejo forestal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO3118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO4204",
+     "nombre": "Aprovechamiento forestal ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO3203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "FO4000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "FO3117"
+      ],
+      [
+       "FO4005"
+      ],
+      [
+       "FO4006"
+      ],
+      [
+       "FO4120"
+      ],
+      [
+       "FO4121"
+      ],
+      [
+       "FO4122"
+      ],
+      [
+       "FO4204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

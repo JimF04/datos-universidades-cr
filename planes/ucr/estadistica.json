@@ -1,0 +1,936 @@
+{
+ "id": "estadistica",
+ "universidad": "UCR",
+ "carrera": "Estadística",
+ "nombre": "Plan 02",
+ "codigo": "330402-02",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Economicas/Estadistica/330402-2.pdf",
+ "pdf": "estadistica.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Economicas/Estadistica/330402-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0124",
+     "nombre": "Análisis exploratorio de datos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0155",
+     "nombre": "Cálculo diferencial e integral i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS1130",
+     "nombre": "Principios de inferencia estadística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0124",
+       "XS1110"
+      ],
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [
+      "CA0151",
+      "MA0155",
+      "MA1021"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "XS0280",
+     "nombre": "Lógica para programación y demostraciones",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "XS1130"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "MA1023",
+     "nombre": "Cálculo con optimización",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0213"
+      ],
+      [
+       "MA1021",
+       "CA0151",
+       "MA0155"
+      ]
+     ],
+     "correquisitos": [
+      "MA1004",
+      "CA0252"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0122",
+     "nombre": "Modelos probabilísticos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0151",
+       "MA1021"
+      ],
+      [
+       "MA0155"
+      ],
+      [
+       "XS1130"
+      ]
+     ],
+     "correquisitos": [
+      "MA1023"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0129",
+     "nombre": "Programación para estadística i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0124"
+      ],
+      [
+       "XS0280"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS3150",
+     "nombre": "Diseño de experimentos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0252",
+       "MA1004"
+      ],
+      [
+       "XS1130"
+      ]
+     ],
+     "correquisitos": [
+      "XS0122",
+      "XS2310",
+      "XS0129",
+      "XS2210"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "LM3039",
+     "nombre": "Inglés para estadística i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS1130"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0123",
+     "nombre": "Modelos probabilísticos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1023"
+      ],
+      [
+       "XS0122",
+       "XS2310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0130",
+     "nombre": "Programación para estadística ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0129"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS2130",
+     "nombre": "Modelos de regresión aplicados",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0252",
+       "MA1004"
+      ],
+      [
+       "XS0122"
+      ],
+      [
+       "XS2310"
+      ],
+      [
+       "XS0129",
+       "XS2210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS3510",
+     "nombre": "Metodología de la investigación científica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS3150"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "LM3040",
+     "nombre": "Inglés para estadística ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM3039"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0125",
+     "nombre": "Modelos lineales avanzados",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0123",
+       "XS2330"
+      ],
+      [
+       "XS2130"
+      ],
+      [
+       "XS3150"
+      ]
+     ],
+     "correquisitos": [
+      "XS3310"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0133",
+     "nombre": "Introducción a la demografía y bioestadística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS2130"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS3110",
+     "nombre": "Diseños de muestreo probabilístico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0123",
+       "XS2330"
+      ],
+      [
+       "XS0129",
+       "XS2210"
+      ],
+      [
+       "XS3510"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS3310",
+     "nombre": "Teoría estadística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0123",
+       "XS2330"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "LM3041",
+     "nombre": "Inglés para estadística iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM3040"
+      ],
+      [
+       "XS2130"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0126",
+     "nombre": "Minería de datos y análisis multivariado",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0130",
+       "XS2230"
+      ],
+      [
+       "XS0123",
+       "XS2330"
+      ],
+      [
+       "XS2130"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0131",
+     "nombre": "Gestión de bases de datos y análisis de información",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0130",
+       "XS2230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS3130",
+     "nombre": "Diseño y ejecución de encuestas por muestreo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS3110"
+      ]
+     ],
+     "correquisitos": [
+      "XS4050"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS4050",
+     "nombre": "Técnicas de medición para estadística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0130",
+       "XS2230"
+      ],
+      [
+       "XS0123",
+       "XS2330"
+      ],
+      [
+       "XS2130"
+      ]
+     ],
+     "correquisitos": [
+      "XS0126"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3042",
+     "nombre": "Inglés para estadística iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM3041"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "XS0128",
+     "nombre": "Inferencia bayesiana",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0125",
+       "XS3170"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0134",
+     "nombre": "Construcción de indicadores",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0125"
+      ],
+      [
+       "XS0126"
+      ],
+      [
+       "XS0133"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS4410",
+     "nombre": "Práctica profesional i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0125",
+       "XS3170"
+      ]
+     ],
+     "correquisitos": [
+      "XS0134"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "XS4430",
+     "nombre": "Práctica profesional ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0128"
+      ],
+      [
+       "XS0134",
+       "XS4010"
+      ]
+     ],
+     "correquisitos": [
+      "XS0127",
+      "XS0132"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0132",
+     "nombre": "Métodos para ciencia de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0126",
+       "XS4110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0127",
+     "nombre": "Análisis de series temporales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0126"
+      ],
+      [
+       "XS3310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos del bachillerato en estadística",
+   "cursos": [
+    {
+     "sigla": "CC0009",
+     "nombre": "Seminario de comunicación básica para otras carreras",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Principios de informática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0205",
+       "MA0225"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP0215",
+     "nombre": "Teoría del poder",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP1000",
+     "nombre": "Ética y política",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP1212",
+     "nombre": "Política actual costarricense",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0102",
+     "nombre": "Aplicaciones ofimáticas para la toma de decisiones",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0104",
+     "nombre": "Elementos fundamentales de legislación empresarial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0101",
+       "PC0170",
+       "XS3510"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0114",
+     "nombre": "Comunicación intercultural de los negocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0409",
+       "DN0113",
+       "DN0546"
+      ],
+      [
+       "PC0583",
+       "XS3510"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0171",
+     "nombre": "Gestión sostenible de empresas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0405",
+       "PC0409",
+       "XS3510"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0304",
+     "nombre": "Liderazgo gerencial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0106",
+       "DN0203",
+       "XS3510"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0507",
+     "nombre": "Estrategias y tácticas de negociación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0111",
+       "DN0406",
+       "XS3510"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2034",
+     "nombre": "Lógica simbólica básica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2036",
+     "nombre": "Lógica modal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "F2034"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2037",
+     "nombre": "Lógica simbólica avanzada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "F2034"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2334",
+     "nombre": "Filosofía de la ciencia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2454",
+     "nombre": "Introducción a la epistemología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA1001",
+     "nombre": "Historia de las instituciones de costa rica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA0111",
+     "nombre": "Historia de las mujeres de costa rica (siglos xix- xxi)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II0806",
+     "nombre": "Metrología y normalización",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II0602",
+       "XS3150"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0150",
+     "nombre": "Principios de matemática",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0250",
+     "nombre": "Cálculo en una variable i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0001",
+       "MA0125",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0350",
+     "nombre": "Cálculo en una variable ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0250"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0200",
+     "nombre": "Contabilidad básica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DN0101",
+       "PC0170",
+       "XE0156"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0240",
+     "nombre": "Matemática financiera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1021",
+       "XS3510"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PS0001",
+     "nombre": "Psicología general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO1133",
+     "nombre": "Sociología básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO1134",
+     "nombre": "Sociología básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SO1133",
+       "AS1133"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XE0156",
+     "nombre": "Introducción a la economía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "034aedfee01f"
+}

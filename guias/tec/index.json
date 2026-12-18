@@ -1,0 +1,358 @@
+{
+  "universidad": "TEC",
+  "generado": "2026-12-17T17:41:05",
+  "recintos": [
+    {
+      "archivo": "2026_S_1.json",
+      "guia": "Semestre",
+      "ciclo": "I Semestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE",
+        "CENTRO ACADEMICO DE ALAJUELA",
+        "CENTRO ACADEMICO DE LIMON"
+      ],
+      "cursos": 718,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_S_2.json",
+      "guia": "Semestre",
+      "ciclo": "II Semestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE",
+        "CENTRO ACADEMICO DE ALAJUELA",
+        "CENTRO ACADEMICO DE LIMON"
+      ],
+      "cursos": 716,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_V_1.json",
+      "guia": "Verano",
+      "ciclo": "Verano 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE",
+        "CENTRO ACADEMICO DE ALAJUELA",
+        "CENTRO ACADEMICO DE LIMON"
+      ],
+      "cursos": 138,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_B_1.json",
+      "guia": "Bimestre",
+      "ciclo": "I Bimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
+      ],
+      "cursos": 40,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_B_2.json",
+      "guia": "Bimestre",
+      "ciclo": "II Bimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
+      ],
+      "cursos": 44,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_B_3.json",
+      "guia": "Bimestre",
+      "ciclo": "III Bimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
+      ],
+      "cursos": 37,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_B_4.json",
+      "guia": "Bimestre",
+      "ciclo": "IV Bimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
+      ],
+      "cursos": 38,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_B_5.json",
+      "guia": "Bimestre",
+      "ciclo": "V Bimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS"
+      ],
+      "cursos": 37,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_B_6.json",
+      "guia": "Bimestre",
+      "ciclo": "VI Bimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS"
+      ],
+      "cursos": 36,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_B_7.json",
+      "guia": "Bimestre",
+      "ciclo": "VII Bimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS"
+      ],
+      "cursos": 33,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_C_1.json",
+      "guia": "Cuatrimestre",
+      "ciclo": "I Cuatrimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO"
+      ],
+      "cursos": 39,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_C_2.json",
+      "guia": "Cuatrimestre",
+      "ciclo": "II Cuatrimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO"
+      ],
+      "cursos": 39,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_C_3.json",
+      "guia": "Cuatrimestre",
+      "ciclo": "III Cuatrimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO"
+      ],
+      "cursos": 39,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_H_1.json",
+      "guia": "Centros formacion humanistica",
+      "ciclo": "I Centros formacion humanistica 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE",
+        "CENTRO ACADEMICO DE ALAJUELA",
+        "CENTRO ACADEMICO DE LIMON"
+      ],
+      "cursos": 12,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_H_2.json",
+      "guia": "Centros formacion humanistica",
+      "ciclo": "II Centros formacion humanistica 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE",
+        "CENTRO ACADEMICO DE ALAJUELA",
+        "CENTRO ACADEMICO DE LIMON"
+      ],
+      "cursos": 16,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_H_3.json",
+      "guia": "Centros formacion humanistica",
+      "ciclo": "III Centros formacion humanistica 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE",
+        "CENTRO ACADEMICO DE ALAJUELA",
+        "CENTRO ACADEMICO DE LIMON"
+      ],
+      "cursos": 13,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_H_4.json",
+      "guia": "Centros formacion humanistica",
+      "ciclo": "IV Centros formacion humanistica 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE",
+        "CENTRO ACADEMICO DE ALAJUELA",
+        "CENTRO ACADEMICO DE LIMON"
+      ],
+      "cursos": 10,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_H_5.json",
+      "guia": "Centros formacion humanistica",
+      "ciclo": "V Centros formacion humanistica 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE",
+        "CENTRO ACADEMICO DE ALAJUELA",
+        "CENTRO ACADEMICO DE LIMON"
+      ],
+      "cursos": 18,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_H_6.json",
+      "guia": "Centros formacion humanistica",
+      "ciclo": "VI Centros formacion humanistica 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE",
+        "CENTRO ACADEMICO DE ALAJUELA"
+      ],
+      "cursos": 14,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_T_1.json",
+      "guia": "Trimestre",
+      "ciclo": "I Trimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
+      ],
+      "cursos": 13,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_T_2.json",
+      "guia": "Trimestre",
+      "ciclo": "II Trimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
+      ],
+      "cursos": 16,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_T_3.json",
+      "guia": "Trimestre",
+      "ciclo": "III Trimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
+      ],
+      "cursos": 13,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2026_T_4.json",
+      "guia": "Trimestre",
+      "ciclo": "IV Trimestre 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
+      ],
+      "cursos": 13,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2027_S_1.json",
+      "guia": "Semestre",
+      "ciclo": "I Semestre 2027",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE",
+        "CENTRO ACADEMICO DE ALAJUELA",
+        "CENTRO ACADEMICO DE LIMON"
+      ],
+      "cursos": 581,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2027_B_1.json",
+      "guia": "Bimestre",
+      "ciclo": "I Bimestre 2027",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN CARLOS"
+      ],
+      "cursos": 34,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2027_C_1.json",
+      "guia": "Cuatrimestre",
+      "ciclo": "I Cuatrimestre 2027",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO"
+      ],
+      "cursos": 37,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "2027_T_1.json",
+      "guia": "Trimestre",
+      "ciclo": "I Trimestre 2027",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "CAMPUS TECNOLOGICO CENTRAL CARTAGO",
+        "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
+      ],
+      "cursos": 23,
+      "visto": "2026-12-17"
+    }
+  ]
+}

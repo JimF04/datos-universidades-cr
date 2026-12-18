@@ -1,0 +1,1235 @@
+{
+ "id": "historia-del-arte",
+ "universidad": "UCR",
+ "carrera": "Historia del Arte",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Artes/Artes_Plasticas/110202-2.pdf",
+ "pdf": "historia-del-arte.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Artes/Artes_Plasticas/110202-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AP6019",
+     "nombre": "Introducción al arte i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F1014",
+     "nombre": "Introducción a la filosofía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de taller de material",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AP6020",
+     "nombre": "Introducción al arte ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AT1109",
+     "nombre": "Introducción a la antropología",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9027",
+     "nombre": "Teoría del arte i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9007",
+     "nombre": "Mitología en el arte",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "AP9006",
+     "nombre": "Arte antiguo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA1013",
+     "nombre": "Historia antigua",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9021",
+     "nombre": "Arte precolombino",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA2005",
+     "nombre": "Historia antigua de américa (precolombina)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "AP9010",
+     "nombre": "Teoría del arte ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9027"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9009",
+     "nombre": "Arte medieval",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA2003",
+     "nombre": "Historia medieval",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "HA1013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1049",
+     "nombre": "Arte precolombino de costa rica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "HA3014",
+     "nombre": "Historia moderna",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "HA2003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9003",
+     "nombre": "Semiótica del arte",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9012",
+     "nombre": "Arte del renacimiento",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de idioma",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "AP9004",
+     "nombre": "Lectura y análisis de la imagen",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9008",
+     "nombre": "Lectura dirigida i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA3013",
+     "nombre": "Historia colonial de américa latina",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "HA2005",
+       "HA3011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9015",
+     "nombre": "Arte barroco",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1026",
+     "nombre": "Arte latinoamericano i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "AP1050",
+     "nombre": "Iconografía",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP9004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9017",
+     "nombre": "Arte del siglo xix",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9015"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9011",
+     "nombre": "Lectura dirigida ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA4000",
+     "nombre": "Historia contemporánea",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "HA3014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo específico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "AP9019",
+     "nombre": "Arte costarricense",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo específico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "AP9014",
+     "nombre": "Lectura dirigida iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9005",
+     "nombre": "Museología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9020",
+     "nombre": "Historia del arte del siglo xx i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "AP9022",
+     "nombre": "Práctica profesional",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA4008",
+     "nombre": "Historia contemporánea de américa latina",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "HA3013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1027",
+     "nombre": "Arte latinoamericano ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP1026"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9025",
+     "nombre": "Historia del arte del siglo xx ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1047",
+     "nombre": "Los estudios visuales: visualidad y producción cultural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "AP9024",
+     "nombre": "Arte contemporáneo de costa rica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9019",
+       "AP6084"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9026",
+     "nombre": "Crítica del arte",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1048",
+     "nombre": "Mujeres artífices y artistas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2034",
+     "nombre": "Arte y sociedad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9016",
+     "nombre": "Lectura dirigida iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo específico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos de idioma",
+   "cursos": [
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1031",
+     "nombre": "Inglés intensivo i (oral)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2003",
+     "nombre": "Francés básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2004",
+     "nombre": "Francés básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM2003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2030",
+     "nombre": "Comprensión de lectura en francés i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3001",
+     "nombre": "Alemán básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3002",
+     "nombre": "Alemán básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM3001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3030",
+     "nombre": "Alemán intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4001",
+     "nombre": "Italiano básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4002",
+     "nombre": "Italiano básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM4001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5001",
+     "nombre": "Portugués básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5002",
+     "nombre": "Portugués básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM5001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5030",
+     "nombre": "Portugués intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM6030",
+     "nombre": "Chino intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7030",
+     "nombre": "Japonés intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7037",
+     "nombre": "Coreano intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7038",
+     "nombre": "Catalán básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM8001",
+     "nombre": "Ruso básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM8002",
+     "nombre": "Ruso básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM8001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos de optativos de taller de material",
+   "cursos": [
+    {
+     "sigla": "AP6005",
+     "nombre": "Taller en pigmentos",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6006",
+     "nombre": "Taller en madera",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6007",
+     "nombre": "Taller en arcilla",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6008",
+     "nombre": "Taller en textiles y papel",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6015",
+     "nombre": "Taller en vidrio y plástico",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6016",
+     "nombre": "Taller en iluminación",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6017",
+     "nombre": "Taller en metal",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6018",
+     "nombre": "Taller en piedra",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos específicos",
+   "cursos": [
+    {
+     "sigla": "AP1028",
+     "nombre": "Arte oceánico y africano",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1029",
+     "nombre": "Arte chino",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1030",
+     "nombre": "Arte de la india",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1031",
+     "nombre": "Arte bizantino",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1032",
+     "nombre": "Arte hispano – musulmán",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1033",
+     "nombre": "Arte gótico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1034",
+     "nombre": "Arte maya",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1035",
+     "nombre": "El renacimiento nórdico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1036",
+     "nombre": "Arte rococó",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1037",
+     "nombre": "Historia del art noveau y art deco",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1038",
+     "nombre": "Arte contemporáneo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1039",
+     "nombre": "Arte alemán",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1040",
+     "nombre": "Arte norteamericano (estados unidos)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1041",
+     "nombre": "Arte ruso",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1042",
+     "nombre": "Historia de la música aplicada a las artes visuales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1043",
+     "nombre": "Historia del cine",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1044",
+     "nombre": "Historia del cómic",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1045",
+     "nombre": "Historia del libro y de la imagen impresa",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1046",
+     "nombre": "Historia de las artes aplicadas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2020",
+     "nombre": "Arte americano",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2023",
+     "nombre": "Arte budista de asia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2026",
+     "nombre": "Arte japonés",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2028",
+     "nombre": "Arte oriental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2036",
+     "nombre": "Historia de la escultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6075",
+     "nombre": "El origen de la imagen antes de la era del arte",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6080",
+     "nombre": "Del realismo al modernismo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6083",
+     "nombre": "Arte del islam",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9001",
+     "nombre": "Historia del dibujo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9002",
+     "nombre": "Historia de la fotografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9018",
+     "nombre": "Iconografía ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9013",
+       "AP1050"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9028",
+     "nombre": "Historia del diseño",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "d3588bc8e9f4"
+}

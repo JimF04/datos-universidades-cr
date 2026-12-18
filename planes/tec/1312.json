@@ -1,0 +1,974 @@
+{
+ "id": "1312",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Electromecánica",
+ "codigo": "1312",
+ "nombre": "Plan 1312 · INGENIERIA EN MANTENIMIENTO INDUSTRIAL LIC-2008",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CA2125",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2101",
+     "nombre": "Dibujo técnico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1104",
+     "nombre": "Laboratorio de química básica ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1107",
+     "nombre": "Química básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1102",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [
+      "FI1202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1202",
+     "nombre": "Laboratorio física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [
+      "FI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2106",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MI2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3103",
+     "nombre": "Procesos de manufactura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2101"
+      ]
+     ],
+     "correquisitos": [
+      "MI3104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3104",
+     "nombre": "Laboratorio procesos de manufactura",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MI3103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2104",
+     "nombre": "Cálculo superior",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2202",
+     "nombre": "Laboratorio de electricidad i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "MI2205"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2205",
+     "nombre": "Electricidad i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3117",
+     "nombre": "Dinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3124",
+     "nombre": "Dibujo industrial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "MA2105",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3208",
+     "nombre": "Tecnología de materiales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "ME3209"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3209",
+     "nombre": "Laboratorio de tecnología de materiales",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "ME3208"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2204",
+     "nombre": "Laboratorio de electricidad ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "MI2207"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2207",
+     "nombre": "Electricidad ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI2202"
+      ],
+      [
+       "MI2205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3115",
+     "nombre": "Resistencia de materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2106"
+      ],
+      [
+       "MI3124"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3130",
+     "nombre": "Termodinámica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FI2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CM4108",
+     "nombre": "Transferencia de calor",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI3130"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3108",
+     "nombre": "Mecánica de fluidos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA2105"
+      ],
+      [
+       "MI3117"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3111",
+     "nombre": "Laboratorio de mecánica de fluidos",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MI3130"
+      ]
+     ],
+     "correquisitos": [
+      "MI3108"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3206",
+     "nombre": "Laboratorio de máquinas eléctricas",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "MI3210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3210",
+     "nombre": "Máquinas eléctricas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2204"
+      ],
+      [
+       "MI2207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI2609",
+     "nombre": "Probabilidad y estadística",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MA2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM3207",
+     "nombre": "Métodos numéricos para ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI2609"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3116",
+     "nombre": "Turbo máquinas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3108"
+      ],
+      [
+       "MI3111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3119",
+     "nombre": "Laboratorio de turbomáquinas",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MI3111"
+      ]
+     ],
+     "correquisitos": [
+      "MI3116"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3209",
+     "nombre": "Electricidad iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4300",
+     "nombre": "Administración mantenimiento i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3210"
+      ],
+      [
+       "PI2609"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4311",
+     "nombre": "Modelos cuantitativos para la toma de decisiones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1103"
+      ],
+      [
+       "PI2609"
+      ]
+     ],
+     "correquisitos": [
+      "MI4300"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "CS3404",
+     "nombre": "Seminario de ética para la ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4101",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MI4136",
+     "nombre": "Elementos de máquinas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3115"
+      ],
+      [
+       "MI3119"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4209",
+     "nombre": "Control eléctrico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI3209"
+      ],
+      [
+       "MI3210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4210",
+     "nombre": "Laboratorio de control eléctrico",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "MI4209"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4305",
+     "nombre": "Administración de mantenimiento ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI4300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2601",
+     "nombre": "Fundamentos de seguridad e higiene ocupacional",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "AE4208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "AE5121",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI4305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4125",
+     "nombre": "Laboratorio de sistemas de vapor",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "MI4129"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4129",
+     "nombre": "Sistemas de vapor",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CM4108"
+      ],
+      [
+       "MI3116"
+      ],
+      [
+       "MI3119"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4212",
+     "nombre": "Instalaciones eléctricas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI4209"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI5102",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MI6351",
+     "nombre": "Mantenimiento predictivo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI4300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "MI5520",
+     "nombre": "Práctica profesional",
+     "creditos": 12,
+     "requisitos": [
+      [
+       "AE5121"
+      ],
+      [
+       "CI1107"
+      ],
+      [
+       "CI1231"
+      ],
+      [
+       "CM3207"
+      ],
+      [
+       "CM4108"
+      ],
+      [
+       "CS1502"
+      ],
+      [
+       "CS4402"
+      ],
+      [
+       "FH1000"
+      ],
+      [
+       "FI1202"
+      ],
+      [
+       "MA2105"
+      ],
+      [
+       "MI2202"
+      ],
+      [
+       "MI2204"
+      ],
+      [
+       "MI3104"
+      ],
+      [
+       "MI3111"
+      ],
+      [
+       "MI3117"
+      ],
+      [
+       "MI3119"
+      ],
+      [
+       "MI3206"
+      ],
+      [
+       "MI4101"
+      ],
+      [
+       "MI4125"
+      ],
+      [
+       "MI4129"
+      ],
+      [
+       "MI4136"
+      ],
+      [
+       "MI4210"
+      ],
+      [
+       "MI5102"
+      ],
+      [
+       "SE1100"
+      ],
+      [
+       "SE1200"
+      ],
+      [
+       "SE1400"
+      ],
+      [
+       "SO2601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

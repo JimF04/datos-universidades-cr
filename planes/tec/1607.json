@@ -1,0 +1,127 @@
+{
+ "id": "1607",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Enseñanza de la Matemática con Entornos Tecnológicos",
+ "codigo": "1607",
+ "nombre": "Plan 1607 · ENSEÑANZA DE LA MATEMATICA CON ENTORNOS TECNOLOGICOS PLAN LICENCIATURA EGRESADOS",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "EM5001",
+     "nombre": "Historia de las matemáticas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM5002",
+     "nombre": "Didáctica de las matemáticas i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM5003",
+     "nombre": "Taller i: algoritmos y programación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM5004",
+     "nombre": "Introducción al análisis funcional",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "EM5005",
+     "nombre": "Teoría de números",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM5006",
+     "nombre": "Didáctica de las matemáticas ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM5002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM5007",
+     "nombre": "Taller ii: multimedios en matemática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM5003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM5008",
+     "nombre": "Investigación educativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "EM5009",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "EM5001"
+      ],
+      [
+       "EM5004"
+      ],
+      [
+       "EM5005"
+      ],
+      [
+       "EM5006"
+      ],
+      [
+       "EM5007"
+      ],
+      [
+       "EM5008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

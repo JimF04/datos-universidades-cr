@@ -1,0 +1,125 @@
+{
+ "id": "1561",
+ "universidad": "TEC",
+ "carrera": "Educación Técnica",
+ "codigo": "1561",
+ "nombre": "Plan 1561 · LICENCIATURA EN EDUCACION TECNICA",
+ "grado": "Licenciatura",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "LE1107",
+     "nombre": "Introducción al currículo en etfp",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LE1108",
+     "nombre": "Teoría educativa y análisis socio histórico de la etfp",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LE1109",
+     "nombre": "Fundamentos de didáctica en etfp",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "LE1204",
+     "nombre": "Psicología educativa en etfp",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LE1109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LE1205",
+     "nombre": "Planificación didáctica y curricular en etfp",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LE1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LE1206",
+     "nombre": "Metodología de la investigación",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "LE1108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "LE1301",
+     "nombre": "Evaluación de los aprendizajes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LE1205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LE1302",
+     "nombre": "Electiva",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LE1204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "LE1303",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "LE1206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,232 @@
+{
+ "id": "1422",
+ "universidad": "TEC",
+ "carrera": "Maestría Profesional Cadena de Abastecimiento",
+ "codigo": "1422",
+ "nombre": "Plan 1422 · MAESTRIA EN CADENA ABASTECIMIENTO",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "MB1101",
+     "nombre": "Gestión de la cadena de abastecimiento",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB1102",
+     "nombre": "Planificación de producción y de servicios",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB1103",
+     "nombre": "Gestión de costos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "MB1201",
+     "nombre": "Tecnologías de la información en cadena de abastecimiento",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MB1101"
+      ],
+      [
+       "MB1102"
+      ]
+     ],
+     "correquisitos": [
+      "MB1202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB1202",
+     "nombre": "Negociación y legislación comercial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MB1201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB1203",
+     "nombre": "Análisis financiero e indicadores de desempeño",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MB1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "MB1301",
+     "nombre": "Estrategia de la cadena de abastecimiento",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MB1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB1302",
+     "nombre": "Logística de almacenes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MB1203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB1303",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "MB2401",
+     "nombre": "Gestión de abastecimiento y compras",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MB1202"
+      ],
+      [
+       "MB1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB2402",
+     "nombre": "Control de inventarios y modelos de pronósticos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MB1203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB2403",
+     "nombre": "Automatización de almacenes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MB1302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "MB2501",
+     "nombre": "Gestión de transporte y centro de distribución",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MB2401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB2502",
+     "nombre": "Infraestructura de almacenes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MB2403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB2503",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "MB2601",
+     "nombre": "Proyecto de graduación",
+     "creditos": 12,
+     "requisitos": [
+      [
+       "MB1201"
+      ],
+      [
+       "MB2501"
+      ],
+      [
+       "MB2502"
+      ],
+      [
+       "MB2503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

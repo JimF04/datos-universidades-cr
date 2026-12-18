@@ -1,0 +1,1727 @@
+{
+ "id": "economia",
+ "universidad": "UCR",
+ "carrera": "Economía",
+ "nombre": "Plan 02",
+ "codigo": "330302-02",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Economicas/Economia/330302-2.pdf",
+ "pdf": "economia.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Economicas/Economia/330302-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1100",
+     "nombre": "Introducción a la economía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC4101",
+     "nombre": "Datos económicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1023",
+     "nombre": "Cálculo con optimización",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0213",
+       "MA1021",
+       "CA0151",
+       "MA0155"
+      ]
+     ],
+     "correquisitos": [
+      "MA1004",
+      "CA0252"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2100",
+     "nombre": "Teoría microeconómica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0213",
+       "MA0250"
+      ],
+      [
+       "CA0151"
+      ],
+      [
+       "EC1100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "LM0303",
+     "nombre": "Inglés para economía i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1005",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1004",
+       "MA1023"
+      ],
+      [
+       "MA1004"
+      ],
+      [
+       "MA0292"
+      ],
+      [
+       "MA0294",
+       "MA0232"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1030",
+     "nombre": "Introducción a la probabilidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1023",
+       "MA0232"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2200",
+     "nombre": "Teoría microeconómica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XE0160"
+      ],
+      [
+       "MA1023",
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3200",
+     "nombre": "Teoría macroeconómica i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0450",
+       "CA0351"
+      ],
+      [
+       "EC2100",
+       "XE0160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0305",
+     "nombre": "Inglés para economía ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0100",
+     "nombre": "Fundamentos de teoría estadística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0102"
+      ],
+      [
+       "MA1030",
+       "XS0103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0108",
+     "nombre": "Computación para economistas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0213"
+      ],
+      [
+       "MA1004",
+       "MA0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2201",
+     "nombre": "Teoría de juegos e información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2200"
+      ],
+      [
+       "MA1030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3201",
+     "nombre": "Teoría macroeconómica ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XE0161"
+      ],
+      [
+       "EC3200",
+       "XE0164"
+      ],
+      [
+       "MA1005",
+       "MA0455"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "HA1415",
+     "nombre": "Historia económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XE0161"
+      ],
+      [
+       "EC3200",
+       "XE0164"
+      ],
+      [
+       "EC4101",
+       "XE0156"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL0172",
+     "nombre": "Expresión escrita y oral para economía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0309",
+     "nombre": "Inglés para economía iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1301",
+     "nombre": "Seminario de economía contemporánea",
+     "creditos": 0,
+     "requisitos": [
+      [
+       "EC2201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2300",
+     "nombre": "Comercio internacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3300",
+     "nombre": "Crecimiento y ciclos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC3201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC4200",
+     "nombre": "Econometría",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0100"
+      ],
+      [
+       "MA1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "LM0314",
+     "nombre": "Inglés para economía iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0309"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2301",
+     "nombre": "Economía financiera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC4200",
+       "XE0163"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2302",
+     "nombre": "Economía pública",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC4200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3302",
+     "nombre": "Economía monetaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC4300",
+     "nombre": "Microeconometría",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI0108"
+      ],
+      [
+       "EC4200",
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC4301",
+     "nombre": "Macroeconometría",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC3201"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "CI0108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EC1300",
+     "nombre": "Historia del pensamiento económico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "HA1415"
+      ],
+      [
+       "EC3201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1400",
+     "nombre": "Seminario de investigación económica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC3300"
+      ],
+      [
+       "EC4300"
+      ],
+      [
+       "EC4301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3301",
+     "nombre": "Macroeconomía internacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC4200"
+      ],
+      [
+       "EC3300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo extracurricular",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 12,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "EC1401",
+     "nombre": "Seminario de investigación económica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC1400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos para el bachillerato en economía",
+   "cursos": [
+    {
+     "sigla": "EC1001",
+     "nombre": "Economía urbana y regional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1002",
+     "nombre": "Historia económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1003",
+     "nombre": "Epistemología de la economía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1004",
+     "nombre": "Ética y economía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1005",
+     "nombre": "Economía ambiental y de recursos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Escuela de economía",
+   "cursos": [
+    {
+     "sigla": "EC1006",
+     "nombre": "Teoría del desarrollo económico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1007",
+     "nombre": "Historia del pensamiento económico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1008",
+     "nombre": "Debates sobre la economía de mercado",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1009",
+     "nombre": "Economía de la cultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1010",
+     "nombre": "Política social",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1011",
+     "nombre": "Economía de la desigualdad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1012",
+     "nombre": "Evaluación social de proyectos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC1013",
+     "nombre": "Ejercicio práctico de la economía",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EC2300"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2001",
+     "nombre": "Finanzas corporativas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0160"
+      ],
+      [
+       "EC2301",
+       "XE0163"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2002",
+     "nombre": "Valores de renta fija",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2301"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0163"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2003",
+     "nombre": "Derivados financieros",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2301"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0163"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2004",
+     "nombre": "Riesgo y regulación de instituciones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2301"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2005",
+     "nombre": "Estrategia empresarial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2006",
+     "nombre": "Organización industrial y regulación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2007",
+     "nombre": "Economía de la educación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2008",
+     "nombre": "Economía de la salud y de las pensiones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2009",
+     "nombre": "Economía experimental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2010",
+     "nombre": "Economía del comportamiento",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2011",
+     "nombre": "Microeconomía avanzada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2012",
+     "nombre": "Economía laboral",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2013",
+     "nombre": "Economía de la familia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2014",
+     "nombre": "Economía política",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2015",
+     "nombre": "Teoría de contratos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2016",
+     "nombre": "Economía computacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2017",
+     "nombre": "Tópicos de economía del transporte",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC2018",
+     "nombre": "Análisis económico de política pública",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC3300",
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "EC4300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3001",
+     "nombre": "Métodos de macroeconomía dinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3002",
+     "nombre": "Economía post-keynesiana",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3003",
+     "nombre": "Crisis financieras",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2301"
+      ],
+      [
+       "EC3301"
+      ],
+      [
+       "EC4200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3004",
+     "nombre": "Temas de economía internacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3005",
+     "nombre": "Teoría del crecimiento",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3006",
+     "nombre": "Crecimiento económico avanzado",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200",
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC4001",
+     "nombre": "Tópicos avanzados de econometría",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200",
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XE0182",
+     "nombre": "Política empresarial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200",
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XE0183",
+     "nombre": "Economía institucional",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EC2201"
+      ],
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200"
+      ],
+      [
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ],
+      [
+       "XE0271"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XE0459",
+     "nombre": "Tópicos de teoría económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EC3300"
+      ],
+      [
+       "EC4200",
+       "XE0162"
+      ],
+      [
+       "XE0166"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0160",
+     "nombre": "Principios de contabilidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DN0101",
+       "XE0161",
+       "EC2200"
+      ]
+     ],
+     "correquisitos": [
+      "DN0170"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0150",
+     "nombre": "Principios de matemática",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0250",
+     "nombre": "Cálculo en una variable i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0150"
+      ],
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0350",
+     "nombre": "Cálculo en una variable ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0250"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0360",
+     "nombre": "Álgebra lineal i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0250"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0450",
+     "nombre": "Cálculo en varias variables",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0460",
+     "nombre": "Álgebra lineal ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0360"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "d733e90200db"
+}

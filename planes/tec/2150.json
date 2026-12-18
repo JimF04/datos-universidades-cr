@@ -1,0 +1,137 @@
+{
+ "id": "2150",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Ingeniería en Seguridad e Higiene Ambiental",
+ "codigo": "2150",
+ "nombre": "Plan 2150 · LICENCIATURA EN SEGURIDAD LABORAL E HIGIENE AMBIENTAL PARA GRADUADOS",
+ "grado": "Licenciatura",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "AE5113",
+     "nombre": "Contabilidad financiera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO4306",
+     "nombre": "Metrología y normalización en salud y seguridad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO5414",
+     "nombre": "Salud ambiental",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "AE5122",
+     "nombre": "Ingeniería financiera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE5113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI2519",
+     "nombre": "Administración de operaciones",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "SO5511"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO5511",
+     "nombre": "Sistemas integrados de gestión",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "SO4306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "PI1513",
+     "nombre": "Evaluación de proyectos inversión",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE5122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO5512",
+     "nombre": "Valoración y gestión de riesgos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO5513",
+     "nombre": "Gerencia estratégica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "SO5415",
+     "nombre": "Proyecto de graduación",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "PI1513"
+      ],
+      [
+       "SO5512"
+      ],
+      [
+       "SO5513"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

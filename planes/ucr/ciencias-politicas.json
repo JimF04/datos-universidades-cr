@@ -1,0 +1,1400 @@
+{
+ "id": "ciencias-politicas",
+ "universidad": "UCR",
+ "carrera": "Ciencias Políticas",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Sociales/Ciencias_Politicas/340301-5.pdf",
+ "pdf": "ciencias-politicas.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Sociales/Ciencias_Politicas/340301-5.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo de idioma",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "CP1504",
+     "nombre": "El poder desde la ciencia política",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP1501",
+     "nombre": "Epistemología y lógica del pensamiento para ciencia política",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo de idioma",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CP1502",
+     "nombre": "Instituciones públicas y comunidad política en costa rica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP1504"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP1503",
+     "nombre": "Introducción al diseño de investigación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP1501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP2001",
+     "nombre": "Estado y gestión pública",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP1502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP2002",
+     "nombre": "Aspectos políticos de la macroeconomía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP1502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP2003",
+     "nombre": "Aspectos políticos del derecho constitucional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP1502"
+      ],
+      [
+       "CP1503"
+      ]
+     ],
+     "correquisitos": [
+      "CP2001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP2004",
+     "nombre": "Análisis político cuantitativo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP1503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP2005",
+     "nombre": "Ideas políticas y sus alcances i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP1502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP2006",
+     "nombre": "Representación, procesos electorales y partidos políticos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2001"
+      ],
+      [
+       "CP2003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP2007",
+     "nombre": "Análisis político cuantitativo ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP2008",
+     "nombre": "Ideas políticas y sus alcances ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP2009",
+     "nombre": "Teorías y problemas de la política internacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP2010",
+     "nombre": "Políticas públicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2001"
+      ],
+      [
+       "CP2002"
+      ],
+      [
+       "CP2003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo interdisciplinario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CP3001",
+     "nombre": "Investigación con enfoque cualitativo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP3002",
+     "nombre": "Cultura política",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP3003",
+     "nombre": "Economía política global y desarrollo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo interdisciplinario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CP3004",
+     "nombre": "Investigación con enfoque cualitativo ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP3001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP3005",
+     "nombre": "Ideologías políticas en américa latina y costa rica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP3002"
+      ],
+      [
+       "CP3003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP3006",
+     "nombre": "Sistemas políticos y acciones colectivas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP3007",
+     "nombre": "Centroamérica y el caribe en la geopolítica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP3003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP3008",
+     "nombre": "Toma de decisiones y asuntos públicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2010"
+      ],
+      [
+       "CP3003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo interdisciplinario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CP4000",
+     "nombre": "Método comparado",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP3004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP4001",
+     "nombre": "Teoría política contemporánea i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP3005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP4002",
+     "nombre": "Política exterior en las américas y el caribe",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP3007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP4003",
+     "nombre": "Negociación y manejo de conflictos sociopolíticos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP3008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP4004",
+     "nombre": "Estudios de opinión y opinión pública",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP3004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo interdisciplinario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CP4005",
+     "nombre": "Teoría política contemporánea ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP4001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP4006",
+     "nombre": "Comunicación política",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP4004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP4007",
+     "nombre": "Práctica profesional",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "CP4000"
+      ],
+      [
+       "CP4001"
+      ],
+      [
+       "CP4002"
+      ],
+      [
+       "CP4004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP4008",
+     "nombre": "Aspectos políticos del derecho administrativo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP3008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo interdisciplinario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CP5000",
+     "nombre": "Taller de investigación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CP4007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP5001",
+     "nombre": "Seminario de autores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CP4007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP5002",
+     "nombre": "Seminario poder y conocimiento en la ciencia política",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CP4007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo interdisciplinario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CP5003",
+     "nombre": "Taller de investigación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CP5000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP5004",
+     "nombre": "Taller teorías y autores en la investigación politológica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CP5001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP5005",
+     "nombre": "Seminario de asuntos públicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP5002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos interdisciplinarios",
+   "cursos": [
+    {
+     "sigla": "CP6000",
+     "nombre": "Participación y movimientos sociales contemporáneos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6001",
+     "nombre": "Construcción de ciudadanías en costa rica y centroamérica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6002",
+     "nombre": "Tensiones en el reconocimiento y ejercicio de los derechos humanos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6003",
+     "nombre": "El desarrollo a debate",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6004",
+     "nombre": "Desigualdad y exclusión en costa rica y centroamérica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6005",
+     "nombre": "Género y equidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6006",
+     "nombre": "Dinámicas sociales y transnacionalismo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6007",
+     "nombre": "Estado y territorialidad en costa rica y centroamérica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6008",
+     "nombre": "Imaginarios e identidades nacionales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6009",
+     "nombre": "Política ambiental en costa rica y centroamérica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6010",
+     "nombre": "Política, cambio climático y desarrollo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6011",
+     "nombre": "Pensamiento político verde",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6012",
+     "nombre": "Gobernanza: entre lo público y lo privado",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6013",
+     "nombre": "Órganos públicos y organizaciones públicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6014",
+     "nombre": "Economía política de los servicios públicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6015",
+     "nombre": "Procesos parlamentarios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6016",
+     "nombre": "Métodos alternativos de investigación cualitativa",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP6017",
+     "nombre": "Profundización en herramientas de investigación cuantitativa",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ND0006",
+     "nombre": "Disputas territoriales y socio-ambientales en costa rica: el caso de los monocultivos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CP0121",
+     "nombre": "Teorías, temas y tendencias de las ciencias políticas y disciplinas relacionadas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CP2006"
+      ],
+      [
+       "CP2007"
+      ],
+      [
+       "CP2008"
+      ],
+      [
+       "CP2009"
+      ],
+      [
+       "CP2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ND0007",
+     "nombre": "Economía social y solidaria cursos optativos de",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cursos optativos de idioma",
+   "cursos": [
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1032",
+     "nombre": "Estrategias de lectura en inglés ii (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM1030",
+       "LM1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2003",
+     "nombre": "Francés básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2004",
+     "nombre": "Francés básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM2003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2030",
+     "nombre": "Comprensión de lectura en francés i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2032",
+     "nombre": "Comprensión de lectura en francés ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM2004",
+       "LM2030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3001",
+     "nombre": "Alemán básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3002",
+     "nombre": "Alemánb básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM3001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3030",
+     "nombre": "Alemán intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3032",
+     "nombre": "Alemán intensivo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM3030",
+       "LM3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4001",
+     "nombre": "Italiano básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4002",
+     "nombre": "Italiano básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM4001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5001",
+     "nombre": "Portugués básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5002",
+     "nombre": "Portugués básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM5001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5030",
+     "nombre": "Portugués intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5032",
+     "nombre": "Portugués intensivo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM5001",
+       "LM5030"
+      ],
+      [
+       "LM5002",
+       "LM5030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM6030",
+     "nombre": "Chino intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM6032",
+     "nombre": "Chino intensivo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM6002",
+       "LM6030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7030",
+     "nombre": "Japonés intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7032",
+     "nombre": "Japonés intensivo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM7030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7037",
+     "nombre": "Coreano intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7039",
+     "nombre": "Coreano intensivo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM7037"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM8001",
+     "nombre": "Ruso básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM8002",
+     "nombre": "Ruso básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM8001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "be3a51d73790"
+}

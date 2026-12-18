@@ -1,0 +1,157 @@
+{
+ "id": "2000",
+ "universidad": "TEC",
+ "carrera": "Doctorado en Ingeniería",
+ "codigo": "2000",
+ "nombre": "Plan 2000 · DOCTORADO ACADEMICO EN INGENIERIA",
+ "grado": "Doctorado Académico",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AD1001",
+     "nombre": "Investigación doctoral i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD1002",
+     "nombre": "Investigación en ingeniería",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD1003",
+     "nombre": "Desarrollo de proyectos de investigación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AD2001",
+     "nombre": "Investigación doctoral ii",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AD1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AD3001",
+     "nombre": "Investigación doctoral iii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AD2001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD3002",
+     "nombre": "Pasantía",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AD2001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AD4001",
+     "nombre": "Investigación doctoral iv",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AD3001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AD5001",
+     "nombre": "Investigación doctoral v",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AD4001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AD4002",
+     "nombre": "Coloquio de investigación en ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AD3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AD6001",
+     "nombre": "Examen doctoral",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AD1002"
+      ],
+      [
+       "AD1003"
+      ],
+      [
+       "AD5001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

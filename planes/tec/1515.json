@@ -1,0 +1,143 @@
+{
+ "id": "1515",
+ "universidad": "TEC",
+ "carrera": "Educación Técnica",
+ "codigo": "1515",
+ "nombre": "Plan 1515 · AREA INDUSTRIAL CONCENTRACION INDUSTRIA DEL VESTIDO",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "AE1201",
+     "nombre": "Gestión empresarial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1101",
+     "nombre": "Fundamentos de educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "ET1102",
+     "nombre": "Elementos de investigación aplicada",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1103",
+     "nombre": "Aplicación de la computadora a la educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "CI1220",
+     "nombre": "Inglés para educación técnica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1403",
+     "nombre": "Ética profesional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "ET1201",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "ET1202",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "ET1105",
+     "nombre": "Seminario de tecnología educativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1203",
+     "nombre": "Electiva iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 6",
+   "cursos": [
+    {
+     "sigla": "ET1204",
+     "nombre": "Electiva iv",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "ET1501",
+     "nombre": "Práctica de especialidad",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

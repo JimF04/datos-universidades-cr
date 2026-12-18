@@ -1,0 +1,808 @@
+{
+ "id": "ingles",
+ "universidad": "UCR",
+ "carrera": "Inglés",
+ "nombre": "Plan 1",
+ "codigo": "120303",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Letras/Lenguas_Modernas/Ingles/120303-3.pdf",
+ "pdf": "ingles.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Letras/Lenguas_Modernas/Ingles/120303-3.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "LM1001",
+     "nombre": "Inglés integrado i",
+     "creditos": 8,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "LM1002",
+     "nombre": "Inglés integrado",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "LM1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1230",
+     "nombre": "Comunicación oral i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "LM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0352",
+     "nombre": "Gramática inglesa i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1235",
+     "nombre": "Composición inglesa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1246",
+     "nombre": "Comprensión de lectura",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "LM1237",
+     "nombre": "Introducción a la literatura inglesa",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1235"
+      ],
+      [
+       "LM1246"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1240",
+     "nombre": "Comunicación oral ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "LM0352",
+       "LM1234"
+      ]
+     ],
+     "correquisitos": [
+      "LM0353",
+      "LM1244"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0353",
+     "nombre": "Gramática inglesa ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1230"
+      ],
+      [
+       "LM1234"
+      ]
+     ],
+     "correquisitos": [
+      "LM1240",
+      "LM1245"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1245",
+     "nombre": "Composición inglesa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1230"
+      ],
+      [
+       "LM0352",
+       "LM1234"
+      ]
+     ],
+     "correquisitos": [
+      "LM1240",
+      "LM0353"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque optativo ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "LM1352",
+     "nombre": "Retórica inglesa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0353",
+       "LM1244"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0354",
+     "nombre": "Gramática inglesa iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1245"
+      ],
+      [
+       "LM0353"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1222",
+     "nombre": "Introducción al drama",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1237"
+      ],
+      [
+       "LM1245"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1220",
+     "nombre": "Introducción a la narrativa",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1237"
+      ],
+      [
+       "LM1245"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "LM1361",
+     "nombre": "Técnicas de comunicación y pronunciación ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "LM1351"
+      ],
+      [
+       "LM1352"
+      ],
+      [
+       "LM0354"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1362",
+     "nombre": "Retórica inglesa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "I351"
+      ],
+      [
+       "LM1352"
+      ],
+      [
+       "LM0354"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1485",
+     "nombre": "Curso panorámico de literatura británica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1356",
+       "LM1220"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0355",
+     "nombre": "Gramática inglesa iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "I351"
+      ],
+      [
+       "LM1352"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1366",
+     "nombre": "Introducción a la poesía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1351"
+      ],
+      [
+       "I352"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque optativo iv",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "LM1471",
+     "nombre": "Técnicas de comunicación y pronunciación iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1361"
+      ],
+      [
+       "LM1362"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1472",
+     "nombre": "Retórica inglesa iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1356",
+       "LM1243",
+       "LM1220"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1221",
+     "nombre": "Curso panorámico de literatura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1485"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0356",
+     "nombre": "Gramática inglesa v",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0355",
+       "LM1363"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3168",
+     "nombre": "Introducción a la lingüística i (en inglés)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa v",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "LM1481",
+     "nombre": "Comunicación intercultural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1471"
+      ],
+      [
+       "LM1472"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1482",
+     "nombre": "Retórica inglesa iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "I471"
+      ],
+      [
+       "LM1472"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1486",
+     "nombre": "Crítica literaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1471"
+      ],
+      [
+       "LM1472"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0357",
+     "nombre": "Gramática inglesa vi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0356"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0364",
+     "nombre": "Literatura de la commonwealth",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1471"
+      ],
+      [
+       "LM1472"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa vi",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos del bachillerato en inglés",
+   "cursos": [
+    {
+     "sigla": "LM1247",
+     "nombre": "Literatura infantil",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0358",
+     "nombre": "Traducción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2013",
+     "nombre": "Francés i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0365",
+     "nombre": "Lectura dirigida",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1247"
+      ],
+      [
+       "LM1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0359",
+     "nombre": "Traducción ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0358"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2014",
+     "nombre": "Francés ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2013",
+       "LM2031"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1358",
+     "nombre": "Literatura de misterio y suspenso",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1245"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0360",
+     "nombre": "Traducción iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0359"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2015",
+     "nombre": "Francés iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2033",
+       "LM2111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0361",
+     "nombre": "Traducción iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0360"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1368",
+     "nombre": "Literatura y mujer",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0354",
+       "LM1353"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2016",
+     "nombre": "Francés iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2015"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0362",
+     "nombre": "Traduccion v",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0361"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1477",
+     "nombre": "Literatura y cine",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "I361"
+      ],
+      [
+       "LM1368"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2017",
+     "nombre": "Francés v",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2016"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0363",
+     "nombre": "Traducción vi",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0362"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1487",
+     "nombre": "Literatura comparada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1477"
+      ],
+      [
+       "I472"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2207",
+     "nombre": "Civilización francesa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "8d560c5fad27"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "1310",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Ingeniería en Mantenimiento Industrial",
+ "codigo": "1310",
+ "nombre": "Plan 1310 · MIL, EST. ACTIVOS EN MIL ANTES DEL 2002",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AE5121",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MI5405",
+     "nombre": "Electivas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

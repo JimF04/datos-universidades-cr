@@ -1,0 +1,547 @@
+{
+ "id": "1602",
+ "universidad": "TEC",
+ "carrera": "Enseñanza de la Matemática Asistida por Computadora",
+ "codigo": "1602",
+ "nombre": "Plan 1602 · ENSEÑANZA DE LA MATEMÁTICA ASISTIDA POR COMPUTADORA",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1401",
+     "nombre": "Comunicación educativa i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM1401",
+     "nombre": "Introducción a la pedagogía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM1402",
+     "nombre": "Elementos de discapacidad y educación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM1601",
+     "nombre": "Matemática discreta",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC9001",
+     "nombre": "Introducción a la computación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1402",
+     "nombre": "Comunicación educativa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI1401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM1403",
+     "nombre": "Psicología del aprendizaje",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EM1401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM1602",
+     "nombre": "Fundamentos de matemáticas",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM1601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "IC9002",
+     "nombre": "Fundamentos de programación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC9001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2404",
+     "nombre": "Teorías del aprendizaje",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EM1403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2603",
+     "nombre": "Cálculo y análisis i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM1602"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2604",
+     "nombre": "Geometría i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM1601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC9003",
+     "nombre": "Taller de programación visual",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC9002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "EM2405",
+     "nombre": "Metodología de la enseñanza de la matemática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM2404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2406",
+     "nombre": "Planeamiento didáctico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EM2404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2605",
+     "nombre": "Cálculo y análisis ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM2603"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2606",
+     "nombre": "Geometría ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM2604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "EM3407",
+     "nombre": "Psicología del desarrollo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3408",
+     "nombre": "Evaluación del aprendizaje",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EM2406"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3504",
+     "nombre": "Taller de software de aplicaciones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM2405"
+      ],
+      [
+       "IC9002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3607",
+     "nombre": "Álgebra lineal",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM1602"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC9004",
+     "nombre": "Taller de multimedios en la educación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM2406"
+      ],
+      [
+       "IC9003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CS3402",
+     "nombre": "Desarrollo del pensamiento científico y tecnológico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3409",
+     "nombre": "Práctica docente",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "CI1231"
+      ],
+      [
+       "CI1402"
+      ],
+      [
+       "EM1402"
+      ],
+      [
+       "EM2605"
+      ],
+      [
+       "EM2606"
+      ],
+      [
+       "EM3407"
+      ],
+      [
+       "EM3408"
+      ],
+      [
+       "EM3504"
+      ],
+      [
+       "SE1100"
+      ],
+      [
+       "SE1200"
+      ],
+      [
+       "SE1400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3608",
+     "nombre": "Cálculo y análisis iii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM2605"
+      ],
+      [
+       "EM3607"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "EM4609",
+     "nombre": "Álgebra",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM2603"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM4610",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM2605"
+      ],
+      [
+       "EM3607"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM4611",
+     "nombre": "Métodos estadísticos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM3608"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM4506",
+     "nombre": "Taller de software didáctico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM3504"
+      ],
+      [
+       "IC9004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM4612",
+     "nombre": "Métodos numéricos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM4610"
+      ],
+      [
+       "IC9002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

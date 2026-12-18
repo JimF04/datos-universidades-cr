@@ -1,0 +1,215 @@
+{
+ "id": "1460",
+ "universidad": "TEC",
+ "carrera": "Maestria En Calidad",
+ "codigo": "1460",
+ "nombre": "Plan 1460 · MAESTRIA EN CALIDAD (MODALIDAD PROFESIONAL)",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "MQ0003",
+     "nombre": "Metrología",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0004",
+     "nombre": "Control estadístico",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0005",
+     "nombre": "Gestión por procesos y de la innovación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "MQ0006",
+     "nombre": "Servicio al cliente y gestión de servicios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0003"
+      ],
+      [
+       "MQ0005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0007",
+     "nombre": "Ingeniería de calidad y confiabilidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0008",
+     "nombre": "Gestión del talento humano",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "MQ0009",
+     "nombre": "Modelos de gestión de la calidad y normalización",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0010",
+     "nombre": "Diseño de experimentos para la calidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0011",
+     "nombre": "Sistemas de información para la calidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "MQ0012",
+     "nombre": "Administración de proyectos de calidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0013",
+     "nombre": "Gerencia de la calidad y gestión estratégica de negocios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0014",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "MQ0015",
+     "nombre": "Simulación de procesos para la gestión de calidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0016",
+     "nombre": "Seminario de graduación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0017",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "MQ0018",
+     "nombre": "Proyecto de graduación",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "MQ0015"
+      ],
+      [
+       "MQ0016"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

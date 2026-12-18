@@ -1,0 +1,126 @@
+{
+ "id": "1060",
+ "universidad": "TEC",
+ "carrera": "Licenciatura Ingeniería en Biotecnología para Egresados",
+ "codigo": "1060",
+ "nombre": "Plan 1060 · LICENCIATURA EN BIOTECNOLOGIA PARA EGRESADOS",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "BL1101",
+     "nombre": "Diseño de experimentos para biotecnología",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BL1102",
+     "nombre": "Gestión de la calidad en procesos biotecnológicos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BL1103",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CI1108",
+     "nombre": "Destrezas comunicativas del inglés para biotecnología i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AE1205",
+     "nombre": "Habilidades gerenciales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BL1201",
+     "nombre": "Metodologías de investigación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BL1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BL1202",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CI1209",
+     "nombre": "Destrezas comunicativas del inglés para biotecnología ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI1108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "BL2101",
+     "nombre": "Electiva iii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "BL2102",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "BL1101"
+      ],
+      [
+       "BL1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

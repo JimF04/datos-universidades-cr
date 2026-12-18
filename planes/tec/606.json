@@ -1,0 +1,945 @@
+{
+ "id": "606",
+ "universidad": "TEC",
+ "carrera": "Arquitectura y Urbanismo",
+ "codigo": "606",
+ "nombre": "Plan 606 · ARQUITECTURA Y URBANISMO (LIC)",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AU1101",
+     "nombre": "Historia del arte y arquitectura i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU1201",
+     "nombre": "Geometría descriptiva i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "AU1411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU1301",
+     "nombre": "Introducción a la arquitectura i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "AU1411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU1401",
+     "nombre": "Dibujo manual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AU1411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU1411",
+     "nombre": "Laboratorio de arquitectura i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "AU1301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AU1202",
+     "nombre": "Geometría descriptiva ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU1302",
+     "nombre": "Composición arquitectural i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU1301"
+      ]
+     ],
+     "correquisitos": [
+      "AU1412"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU1412",
+     "nombre": "Laboratorio de arquitectura ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AU1411"
+      ]
+     ],
+     "correquisitos": [
+      "AU1302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AU1402",
+     "nombre": "Dibujo computacional",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU2102",
+     "nombre": "Historia de arte y arquitectura ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU2201",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU2303",
+     "nombre": "Composición arquitectural ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU1302"
+      ]
+     ],
+     "correquisitos": [
+      "AU2413"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU2413",
+     "nombre": "Laboratorio arquitectural iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AU1412"
+      ]
+     ],
+     "correquisitos": [
+      "AU2303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AU2103",
+     "nombre": "Historia de arte y arquitectura de costa rica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU2102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU2104",
+     "nombre": "Teoría de la arquitectura i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU2102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU2202",
+     "nombre": "Mecánica del solido",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU2201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU2304",
+     "nombre": "Composición arquitectural iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU2303"
+      ]
+     ],
+     "correquisitos": [
+      "AU2414"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU2414",
+     "nombre": "Laboratorio de arquitectura iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AU1402"
+      ],
+      [
+       "AU2413"
+      ]
+     ],
+     "correquisitos": [
+      "AU2304"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2501",
+     "nombre": "Fundamentos de estética",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AU2110",
+     "nombre": "Historia de arte y arquitectura de costa rica ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU3106",
+     "nombre": "Teoría de la arquitectura ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU3201",
+     "nombre": "Tecnología de la construcción i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU2202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU3305",
+     "nombre": "Composición urbana i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU2304"
+      ]
+     ],
+     "correquisitos": [
+      "AU3415"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU3415",
+     "nombre": "Laboratorio de arquitectura v",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AU2202"
+      ],
+      [
+       "AU2414"
+      ]
+     ],
+     "correquisitos": [
+      "AU3305"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA4210",
+     "nombre": "Probabilidad y estadística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AU3107",
+     "nombre": "Teoría e historia del urbanismo i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU3106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU3202",
+     "nombre": "Tecnología de la construcción ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU3201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU3210",
+     "nombre": "Instalaciones i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU3201"
+      ]
+     ],
+     "correquisitos": [
+      "AU3202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU3406",
+     "nombre": "Composición urbana ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU3305"
+      ]
+     ],
+     "correquisitos": [
+      "AU3416"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU3416",
+     "nombre": "Laboratorio de arquitectura vi",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AU3415"
+      ]
+     ],
+     "correquisitos": [
+      "AU3107",
+      "AU3406"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AU4108",
+     "nombre": "Teoría e historia urbanismo ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU3107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU4109",
+     "nombre": "Estudio e investigación en arquitectura urbanismo i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "AU4417"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU4211",
+     "nombre": "Instalaciones ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU3210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU4221",
+     "nombre": "Sistemas espaciales ambientales y arquitectónicos i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "AU4417"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU4307",
+     "nombre": "Composición urbana iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU3406"
+      ]
+     ],
+     "correquisitos": [
+      "AU4417"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU4417",
+     "nombre": "Laboratorio de arquitectura vii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AU3416"
+      ]
+     ],
+     "correquisitos": [
+      "AU4109",
+      "AU4307"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2404",
+     "nombre": "Seminario de problemática urbana",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AU4110",
+     "nombre": "Estudios e investigación en arquitectura y urbanismo ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU4109"
+      ]
+     ],
+     "correquisitos": [
+      "AU4418"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU4408",
+     "nombre": "Urbanismo ordenamiento territorial i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU4307"
+      ]
+     ],
+     "correquisitos": [
+      "AU4418"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU4418",
+     "nombre": "Laboratorio de arquitectura viii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AU4417"
+      ]
+     ],
+     "correquisitos": [
+      "AU4110",
+      "AU4408"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU4422",
+     "nombre": "Sistemas espaciales ambientales y arquitectónicos ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU4221"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU4533",
+     "nombre": "Práctica de vinculación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AU4417"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU5441",
+     "nombre": "Optativa i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU4211"
+      ],
+      [
+       "AU4417"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "AU5103",
+     "nombre": "Estudio e investigación en arquitectura y urbanismo iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU4110"
+      ]
+     ],
+     "correquisitos": [
+      "AU5419",
+      "AU5423",
+      "CI5108"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU5409",
+     "nombre": "Urbanismo ordenamiento territorial ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU4408"
+      ]
+     ],
+     "correquisitos": [
+      "AU5419"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU5419",
+     "nombre": "Laboratorio de arquitectura ix",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "AU4110"
+      ],
+      [
+       "AU4418"
+      ]
+     ],
+     "correquisitos": [
+      "AU5103",
+      "AU5409"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU5423",
+     "nombre": "Sitios y monumentos del patrimonio histórico, cultural y social ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AU5103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU5442",
+     "nombre": "Optativa ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU5441"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CI5108",
+     "nombre": "Seminario de investigación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU4533"
+      ],
+      [
+       "CI1106"
+      ],
+      [
+       "CI1107"
+      ]
+     ],
+     "correquisitos": [
+      "AU5103"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AU4533"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU5310",
+     "nombre": "Urbanismo ordenamiento territorial iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU5409"
+      ]
+     ],
+     "correquisitos": [
+      "AU5420"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU5408",
+     "nombre": "Proyecto de graduación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU5103"
+      ],
+      [
+       "AU5419"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU5420",
+     "nombre": "Laboratorio de arquitectura x",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AU5419"
+      ]
+     ],
+     "correquisitos": [
+      "AU5310"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU5443",
+     "nombre": "Optativa iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU5442"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

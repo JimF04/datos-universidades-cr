@@ -1,0 +1,209 @@
+{
+ "id": "825",
+ "universidad": "TEC",
+ "carrera": "Maestría en Electrónica",
+ "codigo": "825",
+ "nombre": "Plan 825 · MAESTRIA EN ELECTRONICA - ENFASIS EN PROCESAMIENTO DIGITAL DE SEÑALES",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "MP6104",
+     "nombre": "Procesamiento digital de señales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6157",
+     "nombre": "Técnicas de adquisición y procesamiento de datos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MP6158"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6158",
+     "nombre": "Integración de sistemas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MP6157"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "MP6122",
+     "nombre": "Reconocimiento de patrones",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6159",
+     "nombre": "Interfases de comunicación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6157"
+      ]
+     ],
+     "correquisitos": [
+      "MP6160"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6160",
+     "nombre": "Diseño de alto nivel de sistemas electrónicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6158"
+      ]
+     ],
+     "correquisitos": [
+      "MP6159"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "MP6123",
+     "nombre": "Procesamiento digital de imágenes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6104"
+      ],
+      [
+       "MP6122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6124",
+     "nombre": "Procesamiento adaptativo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6104"
+      ],
+      [
+       "MP6122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6170",
+     "nombre": "Métodos matemáticos para pds",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6159"
+      ],
+      [
+       "MP6160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "MP6154",
+     "nombre": "Procesamiento de sonido",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6124"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6402",
+     "nombre": "Seminario de investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP8050",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "MP6505",
+     "nombre": "Investigación i - sistemas pds",
+     "creditos": 13,
+     "requisitos": [
+      [
+       "MP6402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "MP6605",
+     "nombre": "Investigación ii - énfasis pds",
+     "creditos": 13,
+     "requisitos": [
+      [
+       "MP6505"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

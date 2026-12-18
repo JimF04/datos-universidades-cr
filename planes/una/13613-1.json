@@ -1,0 +1,117 @@
+{
+ "id": "13613-1",
+ "universidad": "UNA",
+ "carrera": "Pedagogía con énfasis en Didáctica",
+ "nombre": "Licenciatura en Pedagogía con Énfasis en Didáctica",
+ "codigo": "LIC-PEDADIC 2010-10",
+ "grado": "Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13613",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13613/LIC.%20EN%20PEDAGOGI%cc%81A%20CON%20E%cc%81NFASIS%20EN%20DIDA%cc%81CTICA.pdf?sequence=1&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "DED500",
+     "nombre": "Retos y perspectivas actuales de la Educación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DED501",
+     "nombre": "Modelos pedagógicos y didácticos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DED502",
+     "nombre": "La investigación y la mediación pedagógica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "DED503",
+     "nombre": "Pedagogía intercultural Diseño y producción de materiales y",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DED506",
+     "nombre": "recursos desde las tecnologías de la información y la comunicación en la educación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DED505",
+     "nombre": "Taller de investigación educativa e innovación I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "DED504",
+     "nombre": "Diseño curricular en la pedagogía y en la didáctica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DED507",
+     "nombre": "Taller de investigación educativa e innovación II",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo II",
+   "cursos": [
+    {
+     "sigla": "DED508",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "7c621fed98d2"
+}

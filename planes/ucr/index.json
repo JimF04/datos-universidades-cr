@@ -1,0 +1,1968 @@
+{
+ "universidad": "UCR",
+ "generado": "2026-11-27T14:17:51",
+ "carreras": [
+  {
+   "id": "administracion-aduanera-y-comercio-exterior",
+   "codigo": "330212",
+   "nombre": "Administración Aduanera y Comercio Exterior",
+   "area": "Ciencias Económicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "administracion-aduanera-y-comercio-exterior",
+     "nombre": "Plan 1",
+     "grado": "Diplomado y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "opcionesEnfasis": [
+      {
+       "id": "comercio-internacional",
+       "nombre": "Énfasis en comercio internacional",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "gestion-aduanera",
+       "nombre": "Énfasis en gestión aduanera",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "logistica-y-cadena-de-abastecimiento",
+       "nombre": "Énfasis en logística y cadena de abastecimiento",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "administracion-aduanera-y-comercio-exterior.json"
+    }
+   ]
+  },
+  {
+   "id": "administracion-publica",
+   "codigo": "330103",
+   "nombre": "Administración Pública",
+   "area": "Ciencias Económicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "administracion-publica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "administracion-publica.json"
+    }
+   ]
+  },
+  {
+   "id": "arquitectura",
+   "codigo": "420601",
+   "nombre": "Arquitectura",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "arquitectura",
+     "nombre": "Plan 2",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "arquitectura.json"
+    }
+   ]
+  },
+  {
+   "id": "artes-teatrales",
+   "codigo": "",
+   "nombre": "Artes Teatrales",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "artes-teatrales",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "artes-teatrales.json"
+    }
+   ]
+  },
+  {
+   "id": "audiologia",
+   "codigo": "510418",
+   "nombre": "Audiologia",
+   "area": "Salud",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "audiologia",
+     "nombre": "Plan 1",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "audiologia.json"
+    }
+   ]
+  },
+  {
+   "id": "bibliotecologia-y-ciencias-de-la-informacion",
+   "codigo": "320401",
+   "nombre": "Bibliotecología y Ciencias de la Información",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "bibliotecologia-y-ciencias-de-la-informacion",
+     "nombre": "Plan 1 · Énfasis en ciencias de la información",
+     "grado": "Bachillerato",
+     "enfasis": "Énfasis en ciencias de la información",
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "bibliotecologia-y-ciencias-de-la-informacion.json"
+    }
+   ]
+  },
+  {
+   "id": "biologia",
+   "codigo": "210101",
+   "nombre": "Biología",
+   "area": "Ciencias Básicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "biologia",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "opcionesEnfasis": [
+      {
+       "id": "biologia-molecular-y-biotecnologia",
+       "nombre": "Énfasis en biología molecular y biotecnología",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "ecologia-y-gestion-de-ambientes-acuaticos",
+       "nombre": "Énfasis en ecología y gestión de ambientes acuáticos",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "genetica-humana",
+       "nombre": "Énfasis en genética humana",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "zoologia",
+       "nombre": "Énfasis en zoología",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "botanica",
+       "nombre": "Énfasis en botánica",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "interpretacion-ambiental",
+       "nombre": "Énfasis en interpretación ambiental",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "biologia.json"
+    }
+   ]
+  },
+  {
+   "id": "ciencias-actuariales",
+   "codigo": "210402",
+   "nombre": "Ciencias Actuariales",
+   "area": "Ciencias Básicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ciencias-actuariales",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ciencias-actuariales.json"
+    }
+   ]
+  },
+  {
+   "id": "ciencias-del-movimiento-humano",
+   "codigo": "320508",
+   "nombre": "Ciencias del Movimiento Humano",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ciencias-del-movimiento-humano",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ciencias-del-movimiento-humano.json"
+    }
+   ]
+  },
+  {
+   "id": "ciencias-politicas",
+   "codigo": "340301",
+   "nombre": "Ciencias Políticas",
+   "area": "Ciencias Sociales",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ciencias-politicas",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ciencias-politicas.json"
+    }
+   ]
+  },
+  {
+   "id": "computacion-con-varios-enfasis",
+   "codigo": "420705",
+   "nombre": "Computación con varios énfasis",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "computacion-con-varios-enfasis",
+     "nombre": "Plan 01",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "opcionesEnfasis": [
+      {
+       "id": "ciencias-de-la-computacion",
+       "nombre": "Énfasis en ciencias de la computación",
+       "grupo": "principal"
+      },
+      {
+       "id": "ingenieria-de-software",
+       "nombre": "Énfasis en ingeniería de software",
+       "grupo": "principal"
+      },
+      {
+       "id": "ingenieria-de-tecnologias-de-la-informacion",
+       "nombre": "Énfasis en ingeniería de tecnologías de la información",
+       "grupo": "principal"
+      }
+     ],
+     "enfasisPorDefecto": {
+      "principal": "ciencias-de-la-computacion"
+     },
+     "archivo": "computacion-con-varios-enfasis.json"
+    }
+   ]
+  },
+  {
+   "id": "comunicacion-audiovisual-y-multimedia",
+   "codigo": "340104",
+   "nombre": "Comunicación Audiovisual y Multimedia",
+   "area": "Ciencias Sociales",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "comunicacion-audiovisual-y-multimedia",
+     "nombre": "Plan 2",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "opcionesEnfasis": [
+      {
+       "id": "comunicacion-audiovisual-y-multimedial",
+       "nombre": "Énfasis en comunicación audiovisual y multimedial",
+       "grupo": "principal"
+      },
+      {
+       "id": "comunicacion-social",
+       "nombre": "Énfasis en comunicación social",
+       "grupo": "principal"
+      },
+      {
+       "id": "comunicacion-estrategica",
+       "nombre": "Énfasis en comunicación estratégica",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "publicidad",
+       "nombre": "Énfasis en publicidad",
+       "grupo": "principal"
+      },
+      {
+       "id": "relaciones-publicas",
+       "nombre": "Énfasis en relaciones públicas",
+       "grupo": "principal"
+      },
+      {
+       "id": "periodismo",
+       "nombre": "Énfasis en periodismo",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-y-produccion-de-contenidos-transmedia",
+       "nombre": "Énfasis en diseño y producción de contenidos transmedia",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {
+      "principal": "comunicacion-audiovisual-y-multimedial"
+     },
+     "archivo": "comunicacion-audiovisual-y-multimedia.json"
+    }
+   ]
+  },
+  {
+   "id": "contaduria-publica",
+   "codigo": "330103",
+   "nombre": "Contaduría Pública",
+   "area": "Ciencias Económicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "contaduria-publica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "contaduria-publica.json"
+    }
+   ]
+  },
+  {
+   "id": "direccion-de-empresas",
+   "codigo": "330102",
+   "nombre": "Dirección de Empresas",
+   "area": "Ciencias Económicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "direccion-de-empresas",
+     "nombre": "Plan 1",
+     "grado": "Otro",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "direccion-de-empresas.json"
+    }
+   ]
+  },
+  {
+   "id": "diseno-ceramico",
+   "codigo": "110213",
+   "nombre": "Diseño Cerámico",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "diseno-ceramico",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "opcionesEnfasis": [
+      {
+       "id": "diseno-ceramico",
+       "nombre": "Diseño cerámico",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-escultorico",
+       "nombre": "Diseño escultórico",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-de-la-estampa",
+       "nombre": "Diseño de la estampa",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-pictorico",
+       "nombre": "Diseño pictórico",
+       "grupo": "principal"
+      }
+     ],
+     "enfasisPorDefecto": {
+      "principal": "diseno-ceramico"
+     },
+     "archivo": "diseno-ceramico.json"
+    }
+   ]
+  },
+  {
+   "id": "diseno-de-la-estampa",
+   "codigo": "110213",
+   "nombre": "Diseño de la Estampa",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "diseno-de-la-estampa",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "opcionesEnfasis": [
+      {
+       "id": "diseno-de-la-estampa",
+       "nombre": "Diseño de la estampa",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-ceramico",
+       "nombre": "Diseño cerámico",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-escultorico",
+       "nombre": "Diseño escultórico",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-pictorico",
+       "nombre": "Diseño pictórico",
+       "grupo": "principal"
+      }
+     ],
+     "enfasisPorDefecto": {
+      "principal": "diseno-de-la-estampa"
+     },
+     "archivo": "diseno-de-la-estampa.json"
+    }
+   ]
+  },
+  {
+   "id": "diseno-escultorico",
+   "codigo": "110213",
+   "nombre": "Diseño Escultórico",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "diseno-escultorico",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "opcionesEnfasis": [
+      {
+       "id": "diseno-escultorico",
+       "nombre": "Diseño escultórico",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-ceramico",
+       "nombre": "Diseño cerámico",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-de-la-estampa",
+       "nombre": "Diseño de la estampa",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-pictorico",
+       "nombre": "Diseño pictórico",
+       "grupo": "principal"
+      }
+     ],
+     "enfasisPorDefecto": {
+      "principal": "diseno-escultorico"
+     },
+     "archivo": "diseno-escultorico.json"
+    }
+   ]
+  },
+  {
+   "id": "diseno-grafico",
+   "codigo": "110214",
+   "nombre": "Diseño Gráfico",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "diseno-grafico",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "diseno-grafico.json"
+    }
+   ]
+  },
+  {
+   "id": "diseno-pictorico",
+   "codigo": "110213",
+   "nombre": "Diseño Pictórico",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "diseno-pictorico",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "opcionesEnfasis": [
+      {
+       "id": "diseno-pictorico",
+       "nombre": "Diseño pictórico",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-ceramico",
+       "nombre": "Diseño cerámico",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-escultorico",
+       "nombre": "Diseño escultórico",
+       "grupo": "principal"
+      },
+      {
+       "id": "diseno-de-la-estampa",
+       "nombre": "Diseño de la estampa",
+       "grupo": "principal"
+      }
+     ],
+     "enfasisPorDefecto": {
+      "principal": "diseno-pictorico"
+     },
+     "archivo": "diseno-pictorico.json"
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "codigo": "330302",
+   "nombre": "Economía",
+   "area": "Ciencias Económicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "economia",
+     "nombre": "Plan 02",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "economia.json"
+    }
+   ]
+  },
+  {
+   "id": "educacion-especial",
+   "codigo": "320317",
+   "nombre": "Educación Especial",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "educacion-especial",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "educacion-especial.json"
+    }
+   ]
+  },
+  {
+   "id": "educacion-matematica",
+   "codigo": "210403",
+   "nombre": "Educación Matemática",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "educacion-matematica",
+     "nombre": "Plan 01",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "educacion-matematica.json"
+    }
+   ]
+  },
+  {
+   "id": "educacion-preescolar",
+   "codigo": "320257",
+   "nombre": "Educación Preescolar",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "educacion-preescolar",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "opcionesEnfasis": [
+      {
+       "id": "gestion-de-proyectos-educativos",
+       "nombre": "Énfasis en gestión de proyectos educativos",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "atencion-a-la-ninez-temprana",
+       "nombre": "Énfasis en atención a la niñez temprana",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "educacion-preescolar.json"
+    }
+   ]
+  },
+  {
+   "id": "educacion-preescolar-con-concentracion-en-ingles-occidente",
+   "codigo": "",
+   "nombre": "Educación Preescolar con concentración en Ingles (Occidente)",
+   "area": "Educación",
+   "sedes": [
+    "Sede de Occidente (Recinto San Ramón)"
+   ],
+   "planes": [
+    {
+     "id": "educacion-preescolar-con-concentracion-en-ingles-occidente",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede de Occidente (Recinto San Ramón)"
+     ],
+     "archivo": "educacion-preescolar-con-concentracion-en-ingles-occidente.json"
+    }
+   ]
+  },
+  {
+   "id": "educacion-primaria",
+   "codigo": "320242",
+   "nombre": "Educación Primaria",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "educacion-primaria",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "educacion-primaria.json"
+    }
+   ]
+  },
+  {
+   "id": "educacion-primaria-con-concentracion-en-ingles-occidente",
+   "codigo": "600134",
+   "nombre": "Educación Primaria con concentración en Inglés (Occidente)",
+   "area": "Educación",
+   "sedes": [
+    "Sede de Occidente (Recinto San Ramón)",
+    "Sede del Atlántico (Recinto Guápiles)",
+    "Sede de Guanacaste (Recinto Liberia)",
+    "Sede del Sur (Recinto Golfito)"
+   ],
+   "planes": [
+    {
+     "id": "educacion-primaria-con-concentracion-en-ingles-occidente",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede de Occidente (Recinto San Ramón)",
+      "Sede del Atlántico (Recinto Guápiles)",
+      "Sede de Guanacaste (Recinto Liberia)",
+      "Sede del Sur (Recinto Golfito)"
+     ],
+     "archivo": "educacion-primaria-con-concentracion-en-ingles-occidente.json"
+    }
+   ]
+  },
+  {
+   "id": "enfermeria",
+   "codigo": "210501",
+   "nombre": "Enfermería",
+   "area": "Salud",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "enfermeria",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "enfermeria.json"
+    }
+   ]
+  },
+  {
+   "id": "ensenanza-de-la-filosofia",
+   "codigo": "320233",
+   "nombre": "Enseñanza de la Filosofía",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ensenanza-de-la-filosofia",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ensenanza-de-la-filosofia.json"
+    }
+   ]
+  },
+  {
+   "id": "ensenanza-de-las-ciencias-naturales",
+   "codigo": "320206",
+   "nombre": "Enseñanza de las Ciencias Naturales",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ensenanza-de-las-ciencias-naturales",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ensenanza-de-las-ciencias-naturales.json"
+    }
+   ]
+  },
+  {
+   "id": "ensenanza-de-los-estudios-sociales-y-educacion-civica",
+   "codigo": "320244",
+   "nombre": "Enseñanza de los Estudios Sociales y Educación Cívica",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ensenanza-de-los-estudios-sociales-y-educacion-civica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ensenanza-de-los-estudios-sociales-y-educacion-civica.json"
+    }
+   ]
+  },
+  {
+   "id": "ensenanza-del-castellano-y-literatura",
+   "codigo": "320251",
+   "nombre": "Enseñanza del Castellano y Literatura",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ensenanza-del-castellano-y-literatura",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ensenanza-del-castellano-y-literatura.json"
+    }
+   ]
+  },
+  {
+   "id": "ensenanza-del-frances",
+   "codigo": "320209",
+   "nombre": "Enseñanza del Francés",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ensenanza-del-frances",
+     "nombre": "Plan 1",
+     "grado": "Profesorado y Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ensenanza-del-frances.json"
+    }
+   ]
+  },
+  {
+   "id": "ensenanza-del-ingles",
+   "codigo": "320208",
+   "nombre": "Enseñanza del Inglés",
+   "area": "Educación",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ensenanza-del-ingles",
+     "nombre": "Plan 1",
+     "grado": "Profesorado y Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ensenanza-del-ingles.json"
+    }
+   ]
+  },
+  {
+   "id": "estadistica",
+   "codigo": "330402",
+   "nombre": "Estadística",
+   "area": "Ciencias Económicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "estadistica",
+     "nombre": "Plan 02",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "estadistica.json"
+    }
+   ]
+  },
+  {
+   "id": "farmacia",
+   "codigo": "520101",
+   "nombre": "Farmacia",
+   "area": "Salud",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "farmacia",
+     "nombre": "Plan 2",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "farmacia.json"
+    }
+   ]
+  },
+  {
+   "id": "filologia-clasica",
+   "codigo": "120102",
+   "nombre": "Filología Clásica",
+   "area": "Letras",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "filologia-clasica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "filologia-clasica.json"
+    }
+   ]
+  },
+  {
+   "id": "filologia-espanola",
+   "codigo": "120101",
+   "nombre": "Filología Española",
+   "area": "Letras",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "filologia-espanola",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "filologia-espanola.json"
+    }
+   ]
+  },
+  {
+   "id": "filosofia",
+   "nombre": "Filosofía",
+   "area": "Letras",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "filosofia",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "filosofia.json"
+    }
+   ]
+  },
+  {
+   "id": "fisica",
+   "codigo": "210201",
+   "nombre": "Física",
+   "area": "Ciencias Básicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "fisica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "fisica.json"
+    }
+   ]
+  },
+  {
+   "id": "frances",
+   "codigo": "120304",
+   "nombre": "Francés",
+   "area": "Letras",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "frances",
+     "nombre": "Plan 1",
+     "grado": "Otro",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "frances.json"
+    }
+   ]
+  },
+  {
+   "id": "geografia",
+   "codigo": "340801",
+   "nombre": "Geografía",
+   "area": "Ciencias Sociales",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "geografia",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "geografia.json"
+    }
+   ]
+  },
+  {
+   "id": "geologia",
+   "codigo": "210301",
+   "nombre": "Geología",
+   "area": "Ciencias Básicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "geologia",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "geologia.json"
+    }
+   ]
+  },
+  {
+   "id": "gestion-de-los-recursos-naturales",
+   "codigo": "600123",
+   "nombre": "Gestión de los Recursos Naturales",
+   "area": "Ciencias Básicas",
+   "sedes": [
+    "Sede de Occidente (Recinto San Ramón)"
+   ],
+   "planes": [
+    {
+     "id": "gestion-de-los-recursos-naturales",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede de Occidente (Recinto San Ramón)"
+     ],
+     "archivo": "gestion-de-los-recursos-naturales.json"
+    }
+   ]
+  },
+  {
+   "id": "gestion-integral-del-recurso-hidrico",
+   "codigo": "600127",
+   "nombre": "Gestión Integral del Recurso Hídrico",
+   "area": "Ciencias Básicas",
+   "sedes": [
+    "Sede de Occidente (Recinto Grecia)"
+   ],
+   "planes": [
+    {
+     "id": "gestion-integral-del-recurso-hidrico",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede de Occidente (Recinto Grecia)"
+     ],
+     "archivo": "gestion-integral-del-recurso-hidrico.json"
+    }
+   ]
+  },
+  {
+   "id": "gestion-y-logistica-empresarial",
+   "codigo": "",
+   "nombre": "Gestión y Logística Empresarial",
+   "area": "Ciencias Económicas",
+   "sedes": [
+    "Sede del Sur (Recinto Golfito)"
+   ],
+   "planes": [
+    {
+     "id": "gestion-y-logistica-empresarial",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede del Sur (Recinto Golfito)"
+     ],
+     "archivo": "gestion-y-logistica-empresarial.json"
+    }
+   ]
+  },
+  {
+   "id": "historia-del-arte",
+   "codigo": "110202",
+   "nombre": "Historia del Arte",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "historia-del-arte",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "historia-del-arte.json"
+    }
+   ]
+  },
+  {
+   "id": "imagenologia-diagnostica-y-terapeutica",
+   "codigo": "510421",
+   "nombre": "Imagenología Diagnóstica y Terapéutica",
+   "area": "Salud",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "imagenologia-diagnostica-y-terapeutica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "imagenologia-diagnostica-y-terapeutica.json"
+    }
+   ]
+  },
+  {
+   "id": "informatica-y-tecnologia-multimedia",
+   "codigo": "",
+   "nombre": "Informática y Tecnología Multimedia",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede del Pacífico (Recinto Puntarenas)"
+   ],
+   "planes": [
+    {
+     "id": "informatica-y-tecnologia-multimedia",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede del Pacífico (Recinto Puntarenas)"
+     ],
+     "archivo": "informatica-y-tecnologia-multimedia.json"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-agricola-y-de-biosistemas",
+   "codigo": "420805",
+   "nombre": "Ingeniería Agrícola y de Biosistemas",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ingenieria-agricola-y-de-biosistemas",
+     "nombre": "Plan 1",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ingenieria-agricola-y-de-biosistemas.json"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-civil",
+   "codigo": "420101",
+   "nombre": "Ingeniería Civil",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ingenieria-civil",
+     "nombre": "Plan 02",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ingenieria-civil.json"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-de-alimentos",
+   "codigo": "910402",
+   "nombre": "Ingeniería de Alimentos",
+   "area": "Ciencias Agroalimentarias",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ingenieria-de-alimentos",
+     "nombre": "Plan 1",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ingenieria-de-alimentos.json"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-electrica",
+   "codigo": "420201",
+   "nombre": "Ingeniería Eléctrica",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ingenieria-electrica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "opcionesEnfasis": [
+      {
+       "id": "electronica-y-telecomunicaciones",
+       "nombre": "Énfasis en electrónica y telecomunicaciones",
+       "grupo": "principal"
+      },
+      {
+       "id": "sistemas-de-energia",
+       "nombre": "Énfasis en sistemas de energía",
+       "grupo": "principal"
+      },
+      {
+       "id": "computadoras-y-redes",
+       "nombre": "Énfasis en computadoras y redes",
+       "grupo": "principal"
+      },
+      {
+       "id": "control-electronico-digital",
+       "nombre": "Énfasis en control electrónico digital",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "sistemas-de-potencia",
+       "nombre": "Énfasis en sistemas de potencia",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "sistemas-de-comunicacion",
+       "nombre": "Énfasis en sistemas de comunicación",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {
+      "principal": "electronica-y-telecomunicaciones"
+     },
+     "archivo": "ingenieria-electrica.json"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-electromecanica-industrial",
+   "codigo": "600504",
+   "nombre": "Ingeniería Electromecánica Industrial",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede del Pacífico (Recinto Puntarenas)"
+   ],
+   "planes": [
+    {
+     "id": "ingenieria-electromecanica-industrial",
+     "nombre": "Plan 1",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede del Pacífico (Recinto Puntarenas)"
+     ],
+     "archivo": "ingenieria-electromecanica-industrial.json"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-industrial",
+   "codigo": "420302",
+   "nombre": "Ingeniería Industrial",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ingenieria-industrial",
+     "nombre": "Plan 1",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ingenieria-industrial.json"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-mecanica",
+   "codigo": "420401",
+   "nombre": "Ingeniería Mecánica",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ingenieria-mecanica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ingenieria-mecanica.json"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-mecanica-con-enfasis-en-proteccion-contra-incendios",
+   "codigo": "420404",
+   "nombre": "Ingeniería Mecánica con énfasis en protección contra incendios",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede Interuniversitaria (Recinto Alajuela)"
+   ],
+   "planes": [
+    {
+     "id": "ingenieria-mecanica-con-enfasis-en-proteccion-contra-incendios",
+     "nombre": "Plan 1 · Énfasis en protección contra incendios",
+     "grado": "Licenciatura",
+     "enfasis": "Énfasis en protección contra incendios",
+     "sedes": [
+      "Sede Interuniversitaria (Recinto Alajuela)"
+     ],
+     "archivo": "ingenieria-mecanica-con-enfasis-en-proteccion-contra-incendios.json"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-quimica",
+   "codigo": "420501",
+   "nombre": "Ingeniería Química",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ingenieria-quimica",
+     "nombre": "Plan 1",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ingenieria-quimica.json"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria-topografica",
+   "codigo": "420904",
+   "nombre": "Ingeniería Topográfica",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ingenieria-topografica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ingenieria-topografica.json"
+    }
+   ]
+  },
+  {
+   "id": "ingles",
+   "codigo": "120303",
+   "nombre": "Inglés",
+   "area": "Letras",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "ingles",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "ingles.json"
+    }
+   ]
+  },
+  {
+   "id": "laboratorista-quimico",
+   "codigo": "",
+   "nombre": "Laboratorista Químico",
+   "area": "Ciencias Básicas",
+   "sedes": [
+    "Sede de Occidente (Recinto Grecia)"
+   ],
+   "planes": [
+    {
+     "id": "laboratorista-quimico",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede de Occidente (Recinto Grecia)"
+     ],
+     "archivo": "laboratorista-quimico.json"
+    }
+   ]
+  },
+  {
+   "id": "matematica",
+   "codigo": "210401",
+   "nombre": "Matemática",
+   "area": "Ciencias Básicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "matematica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "matematica.json"
+    }
+   ]
+  },
+  {
+   "id": "meteorologia",
+   "codigo": "210202",
+   "nombre": "Meteorología",
+   "area": "Ciencias Básicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "meteorologia",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "meteorologia.json"
+    }
+   ]
+  },
+  {
+   "id": "microbiologia-y-quimica-clinica",
+   "codigo": "530101",
+   "nombre": "Microbiología y Química Clínica",
+   "area": "Salud",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "microbiologia-y-quimica-clinica",
+     "nombre": "Plan 4",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "microbiologia-y-quimica-clinica.json"
+    }
+   ]
+  },
+  {
+   "id": "modelacion-matematica",
+   "codigo": "600130",
+   "nombre": "Modelación Matemática",
+   "area": "Ingeniería",
+   "sedes": [
+    "Sede de Occidente (Recinto Grecia)"
+   ],
+   "planes": [
+    {
+     "id": "modelacion-matematica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede de Occidente (Recinto Grecia)"
+     ],
+     "archivo": "modelacion-matematica.json"
+    }
+   ]
+  },
+  {
+   "id": "musica-con-enfasis-en-canto",
+   "codigo": "110310",
+   "nombre": "Música con énfasis en Canto",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "musica-con-enfasis-en-canto",
+     "nombre": "Plan 02 · Énfasis en canto",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": "Énfasis en canto",
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "musica-con-enfasis-en-canto.json"
+    }
+   ]
+  },
+  {
+   "id": "musica-con-enfasis-en-composicion",
+   "codigo": "110302",
+   "nombre": "Música con énfasis en Composición",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "musica-con-enfasis-en-composicion",
+     "nombre": "Plan 1 · Énfasis en composición",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": "Énfasis en composición",
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "musica-con-enfasis-en-composicion.json"
+    }
+   ]
+  },
+  {
+   "id": "musica-con-enfasis-en-direccion",
+   "codigo": "110313",
+   "nombre": "Música con énfasis en Dirección",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "musica-con-enfasis-en-direccion",
+     "nombre": "Plan 02 · Énfasis en dirección",
+     "grado": "Bachillerato",
+     "enfasis": "Énfasis en dirección",
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "musica-con-enfasis-en-direccion.json"
+    }
+   ]
+  },
+  {
+   "id": "musica-con-enfasis-en-guitarra",
+   "codigo": "110309",
+   "nombre": "Música con énfasis en Guitarra",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "musica-con-enfasis-en-guitarra",
+     "nombre": "Plan 1 · Énfasis en guitarra",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": "Énfasis en guitarra",
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "musica-con-enfasis-en-guitarra.json"
+    }
+   ]
+  },
+  {
+   "id": "musica-con-enfasis-en-instrumentos-de-cuerdas",
+   "codigo": "110311",
+   "nombre": "Música con énfasis en Instrumentos de Cuerdas",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "musica-con-enfasis-en-instrumentos-de-cuerdas",
+     "nombre": "Plan 1 · Énfasis en instrumentos de cuerda (violín, viola, violoncello o contrabajo)",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": "Énfasis en instrumentos de cuerda (violín, viola, violoncello o contrabajo)",
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "musica-con-enfasis-en-instrumentos-de-cuerdas.json"
+    }
+   ]
+  },
+  {
+   "id": "musica-con-enfasis-en-instrumentos-de-viento-y-percusion",
+   "codigo": "110311",
+   "nombre": "Música con énfasis en Instrumentos de Viento y Percusión",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "musica-con-enfasis-en-instrumentos-de-viento-y-percusion",
+     "nombre": "Plan 1 · Énfasis en instrumentos de cuerda (violín, viola, violoncello o contrabajo)",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": "Énfasis en instrumentos de cuerda (violín, viola, violoncello o contrabajo)",
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "musica-con-enfasis-en-instrumentos-de-viento-y-percusion.json"
+    }
+   ]
+  },
+  {
+   "id": "musica-con-enfasis-en-piano",
+   "codigo": "110308",
+   "nombre": "Música con énfasis en Piano",
+   "area": "Artes",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "musica-con-enfasis-en-piano",
+     "nombre": "Plan 02 · Énfasis en piano",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": "Énfasis en piano",
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "musica-con-enfasis-en-piano.json"
+    }
+   ]
+  },
+  {
+   "id": "nutricion",
+   "codigo": "510301",
+   "nombre": "Nutrición",
+   "area": "Salud",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "nutricion",
+     "nombre": "Plan 02",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "nutricion.json"
+    }
+   ]
+  },
+  {
+   "id": "odontologia",
+   "codigo": "520101",
+   "nombre": "Odontología",
+   "area": "Salud",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "odontologia",
+     "nombre": "Plan 2",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "odontologia.json"
+    }
+   ]
+  },
+  {
+   "id": "promocion-de-la-salud",
+   "codigo": "510502",
+   "nombre": "Promoción de la Salud",
+   "area": "Salud",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "promocion-de-la-salud",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "promocion-de-la-salud.json"
+    }
+   ]
+  },
+  {
+   "id": "quimica",
+   "codigo": "210501",
+   "nombre": "Química",
+   "area": "Ciencias Básicas",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "quimica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "quimica.json"
+    }
+   ]
+  },
+  {
+   "id": "salud-ambiental",
+   "codigo": "510408",
+   "nombre": "Salud Ambiental",
+   "area": "Salud",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "salud-ambiental",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "salud-ambiental.json"
+    }
+   ]
+  },
+  {
+   "id": "terapia-fisica",
+   "codigo": "510407",
+   "nombre": "Terapia Física",
+   "area": "Salud",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "terapia-fisica",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "terapia-fisica.json"
+    }
+   ]
+  },
+  {
+   "id": "trabajo-social",
+   "codigo": "340301",
+   "nombre": "Trabajo Social",
+   "area": "Ciencias Sociales",
+   "sedes": [
+    "Sede Rodrigo Facio"
+   ],
+   "planes": [
+    {
+     "id": "trabajo-social",
+     "nombre": "Plan 1",
+     "grado": "Bachillerato y Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Sede Rodrigo Facio"
+     ],
+     "archivo": "trabajo-social.json"
+    }
+   ]
+  }
+ ],
+ "sinPlan": [
+  {
+   "carrera": "antropologia",
+   "nombre": "Antropología",
+   "plan": "antropologia",
+   "motivo": "Antropología: formato de PDF no reconocido"
+  },
+  {
+   "carrera": "asistente-de-laboratorio",
+   "nombre": "Asistente de Laboratorio",
+   "plan": "asistente-de-laboratorio",
+   "motivo": "Asistente de Laboratorio: formato de PDF no reconocido"
+  },
+  {
+   "carrera": "educacion-de-las-ciencias-del-movimiento-humano-para-la-salud-y-la-calidad-de-vida",
+   "nombre": "Educación de las Ciencias del Movimiento Humano para la Salud y la Calidad de Vida",
+   "plan": "educacion-de-las-ciencias-del-movimiento-humano-para-la-salud-y-la-calidad-de-vida",
+   "motivo": "Educación de las Ciencias del Movimiento Humano para la Salud y la Calidad de Vida: formato de PDF no reconocido"
+  },
+  {
+   "carrera": "historia",
+   "nombre": "Historia",
+   "plan": "historia",
+   "motivo": "Historia: 404 Client Error: Not Found for url: http://derechodelacultura.d-noise.net/wp-content/uploads/2015/02/3_2_1_3_crc_l_8098_2001.pdf"
+  },
+  {
+   "carrera": "informatica-empresarial",
+   "nombre": "Informática Empresarial",
+   "plan": "informatica-empresarial",
+   "motivo": "Informática Empresarial: formato de PDF no reconocido"
+  },
+  {
+   "carrera": "marina-civil",
+   "nombre": "Marina Civil",
+   "plan": "marina-civil",
+   "motivo": "Marina Civil: formato de PDF no reconocido"
+  },
+  {
+   "carrera": "medicina-y-cirugia",
+   "nombre": "Medicina y Cirugía",
+   "plan": "medicina-y-cirugia",
+   "motivo": "Medicina y Cirugía: formato de PDF no reconocido"
+  },
+  {
+   "carrera": "psicologia",
+   "nombre": "Psicología",
+   "plan": "psicologia",
+   "motivo": "Psicología: formato de PDF no reconocido"
+  },
+  {
+   "carrera": "sociologia",
+   "nombre": "Sociología",
+   "plan": "sociologia",
+   "motivo": "Sociología: formato de PDF no reconocido"
+  },
+  {
+   "carrera": "turismo-sostenible-con-enfasis-en-ecoturismo",
+   "nombre": "Turismo Sostenible con énfasis en ecoturismo",
+   "plan": "turismo-sostenible-con-enfasis-en-ecoturismo",
+   "motivo": "Turismo Sostenible con énfasis en ecoturismo: formato de PDF no reconocido"
+  }
+ ]
+}

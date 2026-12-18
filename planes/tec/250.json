@@ -1,0 +1,157 @@
+{
+ "id": "250",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Administración de Empresas",
+ "codigo": "250",
+ "nombre": "Plan 250 · LICENCIATURA GENERALISTA PRIMER PLAN DE ESTUDIO 1984-1987",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "LA1101",
+     "nombre": "Presupuesto y control gerencial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA1201",
+     "nombre": "Estructura y procesos organizacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA1301",
+     "nombre": "Políticas económicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA1302",
+     "nombre": "Análisis cuantitativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "LA2102",
+     "nombre": "Estrategia y planeación financiera",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA2303",
+     "nombre": "Teoría de las decisiones",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA2404",
+     "nombre": "Planeación y control de mercadotecnia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "LA3202",
+     "nombre": "Estrategia empresarial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA2102"
+      ],
+      [
+       "LA2404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA3203",
+     "nombre": "Diseño de sistemas de personal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA3304",
+     "nombre": "Administración de proyectos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LA2102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "LA4002",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "LA1101"
+      ],
+      [
+       "LA1201"
+      ],
+      [
+       "LA1301"
+      ],
+      [
+       "LA1302"
+      ],
+      [
+       "LA2303"
+      ],
+      [
+       "LA3202"
+      ],
+      [
+       "LA3203"
+      ],
+      [
+       "LA3304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

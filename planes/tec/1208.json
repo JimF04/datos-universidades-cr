@@ -1,0 +1,751 @@
+{
+ "id": "1208",
+ "universidad": "TEC",
+ "carrera": "Ciencia e Ing. de Los Materiales",
+ "codigo": "1208",
+ "nombre": "Plan 1208 · INGENIERIA EN MATERIALES ENFASIS EN MICROELECTRONICA (BR-2004)",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM1101",
+     "nombre": "Introducción a la ciencia e ingeniería de los materiales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM1201",
+     "nombre": "Materiales i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1104",
+     "nombre": "Laboratorio de química básica ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1107",
+     "nombre": "Química básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CA2125",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM2101",
+     "nombre": "Materiales ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CM1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1102",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1202",
+     "nombre": "Laboratorio física general ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2402",
+     "nombre": "Laboratorio fundamentos química orgánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "QU2407"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2407",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "QU2402"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM2103",
+     "nombre": "Termodinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ],
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM2203",
+     "nombre": "Materiales iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CM2101"
+      ],
+      [
+       "QU2402"
+      ],
+      [
+       "QU2407"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2105",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2101",
+     "nombre": "Dibujo técnico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2106",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM3103",
+     "nombre": "Termodinámica de materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CM2103"
+      ],
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM3105",
+     "nombre": "Materiales iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CM2203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2104",
+     "nombre": "Cálculo superior",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3115",
+     "nombre": "Resistencia de materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CM3101",
+     "nombre": "Metalurgia física",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CM3105"
+      ]
+     ],
+     "correquisitos": [
+      "CM3206"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM3102",
+     "nombre": "Fenómenos de transporte i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CM3103"
+      ],
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM3206",
+     "nombre": "Caracterización de materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CM3105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM3207",
+     "nombre": "Métodos numéricos para ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL3601",
+     "nombre": "Componentes electrónicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1102"
+      ],
+      [
+       "FI1202"
+      ],
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI2104",
+     "nombre": "Física general iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1102"
+      ],
+      [
+       "FI1202"
+      ]
+     ],
+     "correquisitos": [
+      "MA2104"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CM4101",
+     "nombre": "Modelación y simulación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CM3207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM4102",
+     "nombre": "Fenómenos de transporte ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CM3102"
+      ],
+      [
+       "CM3207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM4305",
+     "nombre": "Tecnología de polímeros",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CM2203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS1502"
+      ],
+      [
+       "CS2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4601",
+     "nombre": "Circuitos electrónicos, analógicos y digitales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL3601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3610",
+     "nombre": "Estadística para ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MA2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "CM4105",
+     "nombre": "Microscopia electrónica y difracción de rayos x",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CM3101"
+      ]
+     ],
+     "correquisitos": [
+      "CM4106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM4106",
+     "nombre": "Laboratorio de microscopia electrónica y difracción de rayos x",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "CM4105"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM4107",
+     "nombre": "Análisis térmico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CM3101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM4300",
+     "nombre": "Práctica dirigida",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "CI1106"
+      ],
+      [
+       "CI1107"
+      ],
+      [
+       "CI1231"
+      ],
+      [
+       "CM3101"
+      ],
+      [
+       "CM3206"
+      ],
+      [
+       "CM4101"
+      ],
+      [
+       "CM4102"
+      ],
+      [
+       "CM4305"
+      ],
+      [
+       "CS3401"
+      ],
+      [
+       "EL4601"
+      ],
+      [
+       "FH1000"
+      ],
+      [
+       "FI2104"
+      ],
+      [
+       "MI2101"
+      ],
+      [
+       "MI3115"
+      ],
+      [
+       "PI3610"
+      ],
+      [
+       "SE1100"
+      ],
+      [
+       "SE1200"
+      ],
+      [
+       "SE1400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

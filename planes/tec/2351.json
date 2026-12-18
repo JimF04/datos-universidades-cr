@@ -1,0 +1,228 @@
+{
+ "id": "2351",
+ "universidad": "TEC",
+ "carrera": "Maestría en Diseño y Construcción Sostenible",
+ "codigo": "2351",
+ "nombre": "Plan 2351 · MAESTRIA EN DISEÑO Y CONSTRUCCION SOSTENIBLE (MODALIDAD PROFESIONAL)",
+ "grado": "Maestría",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "DC1101",
+     "nombre": "Fundamentos de la sostenibilidad",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "DC1102",
+      "DC1103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1102",
+     "nombre": "Seminario: el diseño como hecho holístico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "DC1101",
+      "DC1103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1103",
+     "nombre": "Taller 1: materiales y sistemas de construcción",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "DC1101",
+      "DC1102"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "DC1201",
+     "nombre": "La sostenibilidad integral",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DC1101"
+      ]
+     ],
+     "correquisitos": [
+      "DC1203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1202",
+     "nombre": "Legislación, normativa y evaluación ambiental de las edificaciones",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1203",
+     "nombre": "Taller 2: insumos y herramientas aplicadas para la sostenibilidad de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DC1101"
+      ],
+      [
+       "DC1103"
+      ]
+     ],
+     "correquisitos": [
+      "DC1201"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "DC1301",
+     "nombre": "Seminario: sistemas sostenibles de equipamiento e instalaciones",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1302",
+     "nombre": "Seminario: la construcción como actividad socio-productiva",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1303",
+     "nombre": "Taller 3: diseño bioclimático para proyectos sostenibles",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DC1203"
+      ]
+     ],
+     "correquisitos": [
+      "DC1201"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "DC1402",
+     "nombre": "Taller 4: construcción sostenible",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DC1303"
+      ]
+     ],
+     "correquisitos": [
+      "DC1404"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1404",
+     "nombre": "Principios de administración de proyectos sostenible",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "DC2504",
+     "nombre": "Taller 5: diseño y construcción de proyectos sostenibles",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "DC1402"
+      ],
+      [
+       "DC1404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 6",
+   "cursos": [
+    {
+     "sigla": "DC2608",
+     "nombre": "Taller de investigación aplicada",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "DC2504"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 7",
+   "cursos": [
+    {
+     "sigla": "DC2609",
+     "nombre": "Trabajo final de maestría i",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "DC2608"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 8",
+   "cursos": [
+    {
+     "sigla": "DC2610",
+     "nombre": "Trabajo final de maestría ii",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "DC2609"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

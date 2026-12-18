@@ -1,0 +1,276 @@
+{
+ "id": "13605-1",
+ "universidad": "UNA",
+ "carrera": "Bibliotecología Pedagógica",
+ "nombre": "Bachillerato en Bibliotecología Pedagógica con Salida Lateral de Diplomado",
+ "codigo": "",
+ "grado": "Diplomado y Bachillerato",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13605",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13605/97.pdf?sequence=1&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Sin nivel",
+   "cursos": [
+    {
+     "sigla": "BGE200",
+     "nombre": "Introducción a la bibliotecología y la documentación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB200",
+     "nombre": "Los procesos educativos en la actualidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "BGE202",
+     "nombre": "Almacenamiento y recuperación de la información I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGF200",
+     "nombre": "Informática documentaria",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGF201",
+     "nombre": "Fomento a la lectura",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB201",
+     "nombre": "El desarrollo humano y sus implicaciones pedagógicas BGF202 Aplicación de la informática a la bibliotecología y la",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB202",
+     "nombre": "Procesos educativos y diversidad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGE208",
+     "nombre": "Almacenamiento y recuperación de la información II",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB203",
+     "nombre": "Tópicos documentales en educación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "BGE211",
+     "nombre": "Almacenamiento y recuperación de la información III",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGE212",
+     "nombre": "Aplicación de los multimedios",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LIX101",
+     "nombre": "Inglés instrumental I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB204",
+     "nombre": "Educación y contexto socioeconómico VT-2 APTITUD 22 Créditos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGE216",
+     "nombre": "Proceso de materiales especiales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB205",
+     "nombre": "Desarrollo curricular",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LIX102",
+     "nombre": "Inglés instrumental II",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB206",
+     "nombre": "El usuario y sus necesidades de información I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGE219",
+     "nombre": "Práctica profesional supervisada** VT-3 SUFICIENCIA 20 Créditos Tecnologías de la información y la comunicación en la",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB400",
+     "nombre": "educación VT-4 APTITUD SUPERIOR",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGF400",
+     "nombre": "Control documental nacional e internacional",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGF401",
+     "nombre": "El usuario y sus necesidades de información II",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB401",
+     "nombre": "Deberes, derechos y organización estudiantil",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGE217",
+     "nombre": "Estadística aplicada a la Bibliotecología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGE201",
+     "nombre": "Ética profesional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB402",
+     "nombre": "Metodología de la investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo I",
+   "cursos": [
+    {
+     "sigla": "BGF402",
+     "nombre": "Fundamentos de archivología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGF403",
+     "nombre": "Desarrollo de colecciones",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEB403",
+     "nombre": "Investigación como soporte a las actividades de enseñanza-aprendizaje",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGF404",
+     "nombre": "Documentación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BGF405",
+     "nombre": "Organización de archivos Bachillerato LICENCIATURA EN BIBLIOTECOLOGÍA PEDAGÓGICA",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "4873e956fd4d"
+}

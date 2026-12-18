@@ -1,0 +1,217 @@
+{
+ "id": "480",
+ "universidad": "TEC",
+ "carrera": "Maestría Ciberseguridad",
+ "codigo": "480",
+ "nombre": "Plan 480 · MAESTRIA EN CIBERSEGURIDAD CON ENFASIS EN GESTION DE LA SEGURIDAD DE LA INFORMACION",
+ "grado": "Maestría",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "MC1002",
+     "nombre": "Taller de investigación práctica aplicada",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MC1006"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1006",
+     "nombre": "Políticas y gobernanza de ciberseguridad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "MC1004",
+     "nombre": "Investigación práctica aplicada i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1005",
+     "nombre": "Principios de seguridad en sistemas operativos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "MC1017",
+     "nombre": "Inteligencia artificial aplicada en ciberseguridad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "MC1003",
+     "nombre": "Seguridad y criptografía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1007",
+     "nombre": "Investigación práctica aplicada ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "MC1008",
+     "nombre": "Tópicos electivos en tendencia",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 6",
+   "cursos": [
+    {
+     "sigla": "MC1309",
+     "nombre": "Ipa avanzada i en gestión de la seguridad de la información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2009",
+     "nombre": "Tópicos electivos profesionalizantes i gestión de la seguridad de la información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 7",
+   "cursos": [
+    {
+     "sigla": "MC1310",
+     "nombre": "Ipa avanzada ii en gestión de la seguridad de la información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1309"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2010",
+     "nombre": "Tópicos electivos profesionalizantes ii gestión de la seguridad de la información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 8",
+   "cursos": [
+    {
+     "sigla": "MC1311",
+     "nombre": "Ipa avanzada iii en gestión de la seguridad de la información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2011",
+     "nombre": "Tópicos electivos profesionalizantes iii gestión de la seguridad de la información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 9",
+   "cursos": [
+    {
+     "sigla": "MC1312",
+     "nombre": "Presentación proyecto ipa avanzada en gestión de la seguridad de la información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1311"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2012",
+     "nombre": "Tópicos electivos profesionalizantes iv gestión de la seguridad de la información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

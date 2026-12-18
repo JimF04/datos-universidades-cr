@@ -1,0 +1,1303 @@
+{
+ "id": "13587",
+ "universidad": "UNA",
+ "carrera": "Ejecución y Enseñanza del Instrumento: Piano, Guitarra, Flauta Traversa, Trompeta, Saxofón, Clarinete y Percusión",
+ "nombre": "Bachillerato y Licenciatura en Música con Énfasis en la Ejecución y la Enseñanza del Instrumento: Guitarra",
+ "codigo": "BA-MUEINS 2019-10",
+ "grado": "Bachillerato y Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13587",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13587/BACH.%20ENF.%20EJECUCIO%cc%81N%20INSTRUM%20GUITARRA.pdf?sequence=8&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MCC402",
+     "nombre": "Lenguaje Musical II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "MCC403",
+     "nombre": "Lenguaje Musical III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MCC408",
+     "nombre": "Armonía I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo II",
+   "cursos": [
+    {
+     "sigla": "MCC405",
+     "nombre": "Lenguaje Musical IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MCC410",
+     "nombre": "Armonía II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MCC407",
+     "nombre": "Historia de la Música III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo I",
+   "cursos": [
+    {
+     "sigla": "MCC420",
+     "nombre": "Armonía y Polifonía I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo II",
+   "cursos": [
+    {
+     "sigla": "MCC421",
+     "nombre": "Armonía y Polifonía II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MIN411",
+     "nombre": "Pedagogía Instrumental II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo I",
+   "cursos": [
+    {
+     "sigla": "MCC411",
+     "nombre": "Análisis Musical I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MIN414",
+     "nombre": "Improvisación I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo II",
+   "cursos": [
+    {
+     "sigla": "MCC412",
+     "nombre": "Análisis Musical II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "guitarra",
+   "nombre": "Guitarra",
+   "grupo": "principal",
+   "grado": "Bachillerato y Licenciatura",
+   "niveles": [
+    {
+     "nombre": "Nivel I, ciclo I",
+     "cursos": [
+      {
+       "sigla": "MC401",
+       "nombre": "Lenguaje Musical I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC418",
+       "nombre": "Canto Complementario I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel I, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN435",
+       "nombre": "Instrumento Principal I Guitarra",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN436",
+       "nombre": "Seminario de Guitarra I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN435",
+       "nombre": "Instrumento Principal I Guitarra",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN436",
+       "nombre": "Seminario de Guitarra I",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel I, ciclo II",
+     "cursos": [
+      {
+       "sigla": "MCC419",
+       "nombre": "Canto Complementario II",
+       "creditos": 2,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC404",
+       "nombre": "Historia de la Música I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel II, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN437",
+       "nombre": "Instrumento Principal II Guitarra",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN438",
+       "nombre": "Seminario de Guitarra II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN437",
+       "nombre": "Instrumento Principal II Guitarra",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN438",
+       "nombre": "Seminario de Guitarra II",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel II, ciclo I",
+     "cursos": [
+      {
+       "sigla": "MCC406",
+       "nombre": "Historia de la Música II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel II, ciclo II",
+     "cursos": [
+      {
+       "sigla": "MCC414",
+       "nombre": "Piano Complementario I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC422",
+       "nombre": "Tecnología Musical",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel III, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN439",
+       "nombre": "Instrumento Principal III Guitarra",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN408",
+       "nombre": "Música Cámara I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN440",
+       "nombre": "Seminario de Guitarra III",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN439",
+       "nombre": "Instrumento Principal III Guitarra",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN408",
+       "nombre": "Música Cámara I",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN440",
+       "nombre": "Seminario de Guitarra III",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel III, ciclo I",
+     "cursos": [
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo disciplinar",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "MIN409",
+       "nombre": "Pedagogía Instrumental I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel IV, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN441",
+       "nombre": "Instrumento Principal IV Guitarra",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN427",
+       "nombre": "Música Cámara II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN441",
+       "nombre": "Instrumento Principal II Guitarra",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN408",
+       "nombre": "Música Cámara II",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel IV, ciclo I",
+     "cursos": [
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo III",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel IV, ciclo II",
+     "cursos": [
+      {
+       "sigla": "MIN443",
+       "nombre": "Práctica Profesional Supervisada",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo IV",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "MIN417",
+       "nombre": "Improvisación II BACHILLERATO",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13587",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13587/BACH.%20ENF.%20EJECUCIO%cc%81N%20INSTRUM%20GUITARRA.pdf?sequence=8&isAllowed=y"
+  },
+  {
+   "id": "piano",
+   "nombre": "Piano",
+   "grupo": "principal",
+   "grado": "Bachillerato y Licenciatura",
+   "niveles": [
+    {
+     "nombre": "Nivel I, ciclo I",
+     "cursos": [
+      {
+       "sigla": "MCC401",
+       "nombre": "Lenguaje Musical I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC418",
+       "nombre": "Canto Complementario I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC406",
+       "nombre": "Historia de Música II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo II manera integrada en la ejecución de la hora de",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel I, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN401",
+       "nombre": "Instrumento Principal I: Piano",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC413",
+       "nombre": "Taller Coral",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN401",
+       "nombre": "Instrumento Principal I: Piano",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC413",
+       "nombre": "Taller Coral",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel I, ciclo II",
+     "cursos": [
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "MCC404",
+       "nombre": "Historia de Música I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel II, ciclo I",
+     "cursos": [
+      {
+       "sigla": "MIN403",
+       "nombre": "Lectura de Piano I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel II, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN402",
+       "nombre": "Instrumento Principal II: Piano",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN402",
+       "nombre": "Instrumento Principal II: Piano",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel II, ciclo II",
+     "cursos": [
+      {
+       "sigla": "MIN404",
+       "nombre": "Lectura de Piano II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN405",
+       "nombre": "Repertorio Pianístico",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "repertorio",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel III, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN406",
+       "nombre": "Instrumento Principal III: Piano",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN408",
+       "nombre": "Música Cámara I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN406",
+       "nombre": "Instrumento Principal III: Piano",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN408",
+       "nombre": "Música Cámara I",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel III, ciclo I",
+     "cursos": [
+      {
+       "sigla": "MIN409",
+       "nombre": "Pedagogía Instrumental I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo III",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel III, ciclo II",
+     "cursos": [
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo IV manera integrada en la ejecución de la hora de",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel IV, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN412",
+       "nombre": "Instrumento Principal IV: Piano",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN413",
+       "nombre": "Acompañamiento",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN412",
+       "nombre": "Instrumento Principal IV: Piano",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN413",
+       "nombre": "Acompañamiento",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel IV, ciclo II",
+     "cursos": [
+      {
+       "sigla": "MIN415",
+       "nombre": "Práctica Profesional Supervisada",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN417",
+       "nombre": "Improvisación II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC422",
+       "nombre": "Tecnología Musical BACHILLERATO manera integrada en la ejecución de la hora de",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13587",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13587/BACH.%20ENF.%20EJECUCIO%cc%81N%20INSTRUM%20PIANO.pdf?sequence=10&isAllowed=y"
+  },
+  {
+   "id": "clarinete",
+   "nombre": "Clarinete",
+   "grupo": "principal",
+   "grado": "Bachillerato y Licenciatura",
+   "niveles": [
+    {
+     "nombre": "Nivel I, ciclo I",
+     "cursos": [
+      {
+       "sigla": "MCC401",
+       "nombre": "Lenguaje Musical I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC414",
+       "nombre": "Piano Complementario I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel I, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN401",
+       "nombre": "Instrumento Principal I",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC413",
+       "nombre": "Taller Coral I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN401",
+       "nombre": "Instrumento Principal I",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC413",
+       "nombre": "Taller Coral I",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel I, ciclo II",
+     "cursos": [
+      {
+       "sigla": "MCC415",
+       "nombre": "Piano Complementario II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC404",
+       "nombre": "Historia de la Música I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel II, ciclo I",
+     "cursos": [
+      {
+       "sigla": "MCC406",
+       "nombre": "Historia de la Música II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel II, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN402",
+       "nombre": "Instrumento Principal II manera integrada en la ejecución de la",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN425",
+       "nombre": "Banda Sinfónica",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN402",
+       "nombre": "Instrumento Principal II",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN425",
+       "nombre": "Banda Sinfónica",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel II, ciclo II",
+     "cursos": [
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel III, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN406",
+       "nombre": "Instrumento Principal III",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN408",
+       "nombre": "Música de Cámara I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN426",
+       "nombre": "Orquesta I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN406",
+       "nombre": "Instrumento Principal III",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN408",
+       "nombre": "Música de Cámara I",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN426",
+       "nombre": "Orquesta I",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel III, ciclo I",
+     "cursos": [
+      {
+       "sigla": "MIN409",
+       "nombre": "Pedagogía Instrumental I manera integrada en la ejecución de la",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel III, ciclo II",
+     "cursos": [
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo III",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel IV, ciclo Anual",
+     "cursos": [
+      {
+       "sigla": "MIN412",
+       "nombre": "Instrumento Principal IV",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN427",
+       "nombre": "Música de Cámara II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN412",
+       "nombre": "Instrumento Principal IV manera integrada en la ejecución de la",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN427",
+       "nombre": "Música de Cámara II",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel IV, ciclo I",
+     "cursos": [
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo IV",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel IV, ciclo II",
+     "cursos": [
+      {
+       "sigla": "MIN428",
+       "nombre": "Práctica Profesional Supervisada",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo V",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "MIN417",
+       "nombre": "Improvisación II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC422",
+       "nombre": "Tecnología Musical BACHILLERATO manera integrada en la ejecución de la",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13587",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13587/BACH.%20ENF.%20EJECUCIO%cc%81N%20INSTRUM%20VIENTO%20Y%20PERC..pdf?sequence=12&isAllowed=y"
+  },
+  {
+   "id": "enfasis-en-la-ejecucion-y-la-ensenanza-del-instrumento",
+   "nombre": "Énfasis en la Ejecución y la Enseñanza del Instrumento:",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "Nivel V, ciclo I",
+     "cursos": [
+      {
+       "sigla": "MIN500",
+       "nombre": "Instrumento Principal de Licenciatura I (A)",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN501",
+       "nombre": "Música de Cámara de Licenciatura (A)",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN502",
+       "nombre": "Arreglo y Composición de Licenciatura",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN507",
+       "nombre": "Principios de Investigación en Música",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel V, ciclo II",
+     "cursos": [
+      {
+       "sigla": "MIN500",
+       "nombre": "Instrumento Principal de Licenciatura I (A)",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN501",
+       "nombre": "Música de Cámara de Licenciatura (A)",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN504",
+       "nombre": "Improvisación de Licenciatura",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel VI, ciclo I",
+     "cursos": [
+      {
+       "sigla": "MIN505",
+       "nombre": "Instrumento Principal de Licenciatura II (B)",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MIN506",
+       "nombre": "Pedagogía Instrumental Especializada",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo I",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel VI, ciclo II",
+     "cursos": [
+      {
+       "sigla": "MIN505",
+       "nombre": "Instrumento principal de Licenciatura II (B)",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo II",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "MCC501",
+       "nombre": "Ética y Currículum Musical",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "MCC502",
+       "nombre": "Trabajo Final de Graduación lleva a cabo de manera integrada en la ejecución de la hora de",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13587",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13587/LIC.%20ENF.%20EJECUCIO%cc%81N%20INSTRUMENTO.pdf?sequence=11&isAllowed=y"
+  }
+ ],
+ "enfasisPorDefecto": {
+  "principal": "guitarra"
+ },
+ "huella": "1d86058288e4"
+}

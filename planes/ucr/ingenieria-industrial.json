@@ -1,0 +1,875 @@
+{
+ "id": "ingenieria-industrial",
+ "universidad": "UCR",
+ "carrera": "Ingeniería Industrial",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ingenieria/Industrial/420302-3.pdf",
+ "pdf": "ingenieria-industrial.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ingenieria/Industrial/420302-3.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1118",
+     "nombre": "Introducción a la ingeniería industrial",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0114",
+     "nombre": "Química general intensiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0115"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0115",
+     "nombre": "Laboratorio de química general intensiva",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1119",
+     "nombre": "Fundamentos para tecnologías digitales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1120",
+     "nombre": "Estadística para ingeniería industrial i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1121",
+     "nombre": "Gestión de la ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "II1118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0102",
+     "nombre": "Química general ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0103",
+     "nombre": "Laboratorio de química general ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0250",
+       "MA1210",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA0250",
+       "MA1210",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210",
+      "FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1122",
+     "nombre": "Modelos de optimización industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1119"
+      ],
+      [
+       "MA1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1123",
+     "nombre": "Estadística para ingeniería industrial ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "II1120"
+      ],
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1124",
+     "nombre": "Ingeniería económica industrial i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1002",
+     "nombre": "Cálculo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002",
+       "MA2210",
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0210",
+       "FS0227"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002",
+       "MA2210",
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1125",
+     "nombre": "Estadística para ingeniería industrial iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1123"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1126",
+     "nombre": "Modelos estocásticos y heurísticos para",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1122"
+      ],
+      [
+       "MA1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1127",
+     "nombre": "Ingeniería económica industrial ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1124"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1003",
+     "nombre": "Cálculo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "MA1004",
+      "MA0307"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque cursos de inglés para ingeniería",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "MA1005",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1004",
+       "MA1004+MA1023"
+      ],
+      [
+       "MA0292+MA0294",
+       "MA0232"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0101",
+     "nombre": "Gráfica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1128",
+     "nombre": "Simulación y sistemas dinámicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1126"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1129",
+     "nombre": "Ingeniería de la información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1119"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1130",
+     "nombre": "Ingeniería de sostenibilidad i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "II1127"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1132",
+     "nombre": "Diseño y medición del trabajo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1126"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque cursos de inglés para ingeniería",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "II1131",
+     "nombre": "Ergonomía y factores humanos.",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "II1132"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1133",
+     "nombre": "Gestión de proyectos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1121"
+      ],
+      [
+       "II1122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1134",
+     "nombre": "Metrología industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1135",
+     "nombre": "Analítica industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1125"
+      ],
+      [
+       "II1128"
+      ],
+      [
+       "II1129"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0207",
+     "nombre": "Mecánica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FE0211"
+      ],
+      [
+       "IM0202",
+       "IM0101"
+      ],
+      [
+       "IB0002"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "II1136",
+     "nombre": "Ingeniería de la cadena de suministro i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1137",
+     "nombre": "Fundamentos para manufactura",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "IM0207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1138",
+     "nombre": "Ingeniería de servicios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1139",
+     "nombre": "Ingeniería de confiabilidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1123"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1140",
+     "nombre": "Desarrollo de producto y servicio",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1127"
+      ],
+      [
+       "II1133"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1141",
+     "nombre": "Ingeniería de sostenibilidad ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "II1130"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "II1142",
+     "nombre": "Ingeniería de la cadena de suministro ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1143",
+     "nombre": "Ingeniería de operaciones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "II1132"
+      ],
+      [
+       "II1135"
+      ],
+      [
+       "II1136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1144",
+     "nombre": "Sistemas de manufactura",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "II1134"
+      ],
+      [
+       "II1137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1145",
+     "nombre": "Ingeniería de calidad y mejora continua",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "II1134"
+      ],
+      [
+       "II1139"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1620",
+     "nombre": "Inglés para ingeniería industrial iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1619"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "II1146",
+     "nombre": "Ingeniería de la cadena de suministro iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "II1142"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1147",
+     "nombre": "Ingeniería de instalaciones y de energía",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "II1143"
+      ],
+      [
+       "II1144"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1148",
+     "nombre": "Gerencia y sistemas de gestión integrados",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1149",
+     "nombre": "Gestión de la estrategia industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "II1133"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "II1150",
+     "nombre": "Taller de investigación en ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "II1143"
+      ],
+      [
+       "II1144"
+      ],
+      [
+       "II1145"
+      ],
+      [
+       "LM1620"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "LM1621",
+     "nombre": "Inglés para ingeniería industrial iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1620"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Listado de cursos bloque de inglés para ingeniería industrial",
+   "cursos": [
+    {
+     "sigla": "LM1618",
+     "nombre": "Inglés para ingeniería industrial i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1619",
+     "nombre": "Inglés para ingeniería industrial ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1618"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "2b70133742f3"
+}

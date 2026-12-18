@@ -1,0 +1,131 @@
+{
+ "id": "13584-1",
+ "universidad": "UNA",
+ "carrera": "Ingeniería en Agronomía",
+ "nombre": "Licenciatura en Ingeniería en Agronomía",
+ "codigo": "LI-AGRONO 2027-10",
+ "grado": "Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13584",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13584/Bach%20y%20Lic%20Ingenieri%cc%81a%20en%20Agron.pdf?sequence=3&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel V, ciclo I",
+   "cursos": [
+    {
+     "sigla": "CAH500",
+     "nombre": "Diseños Experimentales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CAH501",
+     "nombre": "Seminario de Investigación I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CAH503",
+     "nombre": "Industrialización de Productos Agropecuarios",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CAH504",
+     "nombre": "Tendencias del Desarrollo Rural en América Latina y el Caribe",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CAH505",
+     "nombre": "Agro climatología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CAH507",
+     "nombre": "Sistemas de Información Geográfica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel V, ciclo II",
+   "cursos": [
+    {
+     "sigla": "CAH506",
+     "nombre": "Agrotecnología y Agricultura de Precisión",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CAH502",
+     "nombre": "Mejoramiento Animal y Vegetal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CAH508",
+     "nombre": "Gestión Sostenible de los Sistemas de Producción Agropecuaria",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CAH509",
+     "nombre": "Calidad, Seguridad Alimentaria y Nutricional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CAH510",
+     "nombre": "Seminario de Investigación II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo V",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CAH511",
+     "nombre": "Trabajo Final de Graduación LICENCIATURA",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "577987469b31"
+}

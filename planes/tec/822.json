@@ -1,0 +1,210 @@
+{
+ "id": "822",
+ "universidad": "TEC",
+ "carrera": "Maestría en Electrónica",
+ "codigo": "822",
+ "nombre": "Plan 822 · MAESTRIA EN ELECTRONICA - ENFASIS EN MICROELECTRONICA",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "MP6157",
+     "nombre": "Técnicas de adquisición y procesamiento de datos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MP6158"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6158",
+     "nombre": "Integración de sistemas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MP6157"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6161",
+     "nombre": "Diseño de circuitos o integrados digitales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "MP6121",
+     "nombre": "Diseño de circuitos integrados analógicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6159",
+     "nombre": "Interfases de comunicación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6157"
+      ]
+     ],
+     "correquisitos": [
+      "MP6160"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6160",
+     "nombre": "Diseño de alto nivel de sistemas electrónicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6158"
+      ]
+     ],
+     "correquisitos": [
+      "MP6159"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "MP6132",
+     "nombre": "Diseño de circuitos integrados en señal mixta",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6121"
+      ],
+      [
+       "MP6161"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6153",
+     "nombre": "Diseño de bajo consumo de potencia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6121"
+      ],
+      [
+       "MP6161"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP8001",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "MP6134",
+     "nombre": "Verificación funcional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6132"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6402",
+     "nombre": "Seminario de investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP8020",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6159"
+      ],
+      [
+       "MP6160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "MP6502",
+     "nombre": "Investigación i - énfasis microelectrónica",
+     "creditos": 13,
+     "requisitos": [
+      [
+       "MP6402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "MP6602",
+     "nombre": "Investigación ii - énfasis microelectrónica",
+     "creditos": 13,
+     "requisitos": [
+      [
+       "MP6502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

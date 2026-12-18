@@ -1,0 +1,738 @@
+{
+ "id": "1202",
+ "universidad": "TEC",
+ "carrera": "Ciencia e Ing. de Los Materiales",
+ "codigo": "1202",
+ "nombre": "Plan 1202 · INGENIERIA EN METALURGIA - 1994",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "ME1210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME1210",
+     "nombre": "Introducción a la metalurgia",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "CS1502"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1416",
+     "nombre": "Taller de informática",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2101",
+     "nombre": "Dibujo técnico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI1416"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1104",
+     "nombre": "Laboratorio de química básica ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1107",
+     "nombre": "Química básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1104"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "FI1102",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1202",
+     "nombre": "Laboratorio física general ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME2101",
+     "nombre": "Termodinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ],
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2301",
+     "nombre": "Química analítica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "QU2302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2302",
+     "nombre": "Laboratorio de química analítica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "QU2301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MA2104",
+     "nombre": "Cálculo superior",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME2102",
+     "nombre": "Termodinámica metalúrgica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME2101"
+      ]
+     ],
+     "correquisitos": [
+      "MA2104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME2103",
+     "nombre": "Ciencias de los materiales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU2301"
+      ],
+      [
+       "QU2302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME2311",
+     "nombre": "Laboratorio metal-mecánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "ME1210"
+      ]
+     ],
+     "correquisitos": [
+      "MI3114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2106",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3114",
+     "nombre": "Dibujo industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2101"
+      ]
+     ],
+     "correquisitos": [
+      "ME2311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3105",
+     "nombre": "Transferencia de calor",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3202",
+     "nombre": "Control tecnológico",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ME2103"
+      ]
+     ],
+     "correquisitos": [
+      "MI3115"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3206",
+     "nombre": "Metalurgia física",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME2102"
+      ],
+      [
+       "ME2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3115",
+     "nombre": "Resistencia de materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2106"
+      ]
+     ],
+     "correquisitos": [
+      "ME3202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4510",
+     "nombre": "Electrotecnia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1102"
+      ],
+      [
+       "FI1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS1502"
+      ],
+      [
+       "CS2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3203",
+     "nombre": "Tecnología de las aleaciones metálicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ME3206"
+      ]
+     ],
+     "correquisitos": [
+      "ME3211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3210",
+     "nombre": "Hornos industriales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME3105"
+      ],
+      [
+       "MI4510"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3211",
+     "nombre": "Laboratorio tecnología aleaciones metálicas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ME3202"
+      ]
+     ],
+     "correquisitos": [
+      "ME3203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3304",
+     "nombre": "Metalurgia extractiva",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ME2102"
+      ]
+     ],
+     "correquisitos": [
+      "ME3310"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3310",
+     "nombre": "Laboratorio metalurgia extractiva",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "ME3304"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3312",
+     "nombre": "Laboratorio soldadura",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "ME2311"
+      ],
+      [
+       "MI4510"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2601",
+     "nombre": "Fundamentos de seguridad e higiene ocupacional",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CS2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME4207",
+     "nombre": "Corrosión y protección",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ME3203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME4310",
+     "nombre": "Moldeo y fundición",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ME3203"
+      ],
+      [
+       "ME3210"
+      ]
+     ],
+     "correquisitos": [
+      "ME4311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME4311",
+     "nombre": "Laboratorio moldeo y fundición",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "ME4310"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME4313",
+     "nombre": "Procesos de fabricación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3115"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3510",
+     "nombre": "Administración de la producción",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "SO2601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "ME4402",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "CS4402"
+      ],
+      [
+       "FI1201"
+      ],
+      [
+       "FI1202"
+      ],
+      [
+       "ME3211"
+      ],
+      [
+       "ME3304"
+      ],
+      [
+       "ME3310"
+      ],
+      [
+       "ME3312"
+      ],
+      [
+       "ME4207"
+      ],
+      [
+       "ME4310"
+      ],
+      [
+       "ME4311"
+      ],
+      [
+       "ME4313"
+      ],
+      [
+       "MI3114"
+      ],
+      [
+       "PI3510"
+      ],
+      [
+       "QU2302"
+      ],
+      [
+       "SE1100"
+      ],
+      [
+       "SE1200"
+      ],
+      [
+       "SE1400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,107 @@
+{
+ "id": "306",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Ingeniería en Agronomía",
+ "codigo": "306",
+ "nombre": "Plan 306 · LICENCIATURA PARA EGRESADOS 1994 ...",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AG5001",
+     "nombre": "Electiva iii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "AG5401",
+     "nombre": "Métodos estadísticos experimentos agropecuarios",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI5405",
+     "nombre": "Agroecología",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI5108",
+     "nombre": "Seminario de investigación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AG5002",
+     "nombre": "Electiva iv",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "AG5003",
+     "nombre": "Electiva v",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "AG5601",
+     "nombre": "Sistemas de producción sostenida",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG5602",
+     "nombre": "Protección de cultivos en agricultura sostenible",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AG5500",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AG5401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

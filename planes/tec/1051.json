@@ -1,0 +1,809 @@
+{
+ "id": "1051",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Biotecnología",
+ "codigo": "1051",
+ "nombre": "Plan 1051 · INGENIERIA EN BIOTECNOLOGICA 2001-2006",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "BI1101",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1102",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1103",
+     "nombre": "Física para biotecnólogos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB1100",
+     "nombre": "Introducción a la biotecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "BI1201",
+     "nombre": "Botánica general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1101"
+      ]
+     ],
+     "correquisitos": [
+      "BI1202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1202",
+     "nombre": "Laboratorio botánica general",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [
+      "BI1201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1104",
+     "nombre": "Laboratorio de química básica ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1107",
+     "nombre": "Química básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3102",
+     "nombre": "Sociología rural",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FO2113",
+     "nombre": "Análisis estadístico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB2203",
+     "nombre": "Anatomía vegetal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1201"
+      ]
+     ],
+     "correquisitos": [
+      "IB2204"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB2204",
+     "nombre": "Laboratorio de anatomía vegetal",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI1202"
+      ]
+     ],
+     "correquisitos": [
+      "IB2203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB2301",
+     "nombre": "Genética",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1101"
+      ]
+     ],
+     "correquisitos": [
+      "IB2302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB2302",
+     "nombre": "Laboratorio de genética",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [
+      "IB2301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FO2113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB2105",
+     "nombre": "Microbiología aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB2301"
+      ],
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "IB2106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB2106",
+     "nombre": "Laboratorio de microbiología aplicada",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IB2302"
+      ],
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "IB2105"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB2205",
+     "nombre": "Fisiología vegetal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB2203"
+      ],
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "IB2206"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB2206",
+     "nombre": "Laboratorio de fisiología vegetal",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IB2204"
+      ],
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "IB2205"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB2207",
+     "nombre": "Ecología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "FO2113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB2303",
+     "nombre": "Recursos fitogenéticos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB2301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "IB3001",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IB3100",
+     "nombre": "Formulación evaluación y gestación de proyectos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE4208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB3201",
+     "nombre": "Reguladores del crecimiento de plantas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB2205"
+      ],
+      [
+       "IB2206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB3401",
+     "nombre": "Manejo de cultivos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB2205"
+      ],
+      [
+       "IB2207"
+      ]
+     ],
+     "correquisitos": [
+      "IB3402"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB3402",
+     "nombre": "Laboratorio de manejo de cultivos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IB2206"
+      ],
+      [
+       "IB2207"
+      ]
+     ],
+     "correquisitos": [
+      "IB3401"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB3601",
+     "nombre": "Bioquímica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "IB3602"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB3602",
+     "nombre": "Laboratorio de bioquímica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "BI1102"
+      ],
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "IB3601"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CS3301",
+     "nombre": "Derecho ambiental y biotecnológico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB3002",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IB3003",
+     "nombre": "Electiva iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IB3202",
+     "nombre": "Cultivos de tejidos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB3201"
+      ],
+      [
+       "IB3601"
+      ],
+      [
+       "IB3602"
+      ]
+     ],
+     "correquisitos": [
+      "IB3203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB3203",
+     "nombre": "Laboratorio de cultivo de tejidos i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IB3201"
+      ],
+      [
+       "IB3601"
+      ],
+      [
+       "IB3602"
+      ]
+     ],
+     "correquisitos": [
+      "IB3202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB3301",
+     "nombre": "Fitomejoramiento",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB3004",
+     "nombre": "Electiva iv",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IB3005",
+     "nombre": "Electiva v",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IB4101",
+     "nombre": "Biología molecular aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB3301"
+      ],
+      [
+       "IB3601"
+      ],
+      [
+       "IB3602"
+      ]
+     ],
+     "correquisitos": [
+      "IB4102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB4102",
+     "nombre": "Laboratorio de biología molecular",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IB3301"
+      ],
+      [
+       "IB3601"
+      ],
+      [
+       "IB3602"
+      ]
+     ],
+     "correquisitos": [
+      "IB4101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB4201",
+     "nombre": "Cultivo de tejidos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB3202"
+      ],
+      [
+       "IB3203"
+      ]
+     ],
+     "correquisitos": [
+      "IB4202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB4202",
+     "nombre": "Laboratorio de cultivo de tejidos ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IB3202"
+      ],
+      [
+       "IB3203"
+      ]
+     ],
+     "correquisitos": [
+      "IB4201"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "IB4000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "IB4101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

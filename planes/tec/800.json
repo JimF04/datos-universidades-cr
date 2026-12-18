@@ -1,0 +1,467 @@
+{
+ "id": "800",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Electrónica",
+ "codigo": "800",
+ "nombre": "Plan 800 · BACHILLERATO EN ELECTRONICA",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL1111",
+     "nombre": "Circuitos resistivos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1101",
+     "nombre": "Taller básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "EL2112",
+     "nombre": "Circuitos rc",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL1111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1110",
+     "nombre": "Dibujo técnico i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL3113",
+     "nombre": "Circuitos rlc",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL3221",
+     "nombre": "Electrónica i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL3311",
+     "nombre": "Taller de electrónica i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EL1111"
+      ],
+      [
+       "MI1101"
+      ],
+      [
+       "MI1110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CA9120",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4121",
+     "nombre": "Electrotecnia i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL3113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4222",
+     "nombre": "Electrónica ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EL3221"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4312",
+     "nombre": "Taller de electrónica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL3221"
+      ],
+      [
+       "EL3311"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5122",
+     "nombre": "Electrotecnia ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL4121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5223",
+     "nombre": "Electrónica iii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EL4222"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5241",
+     "nombre": "Líneas y antenas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL3113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5251",
+     "nombre": "Sistemas digitales i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL4222"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5313",
+     "nombre": "Taller de electrónica iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI1101"
+      ],
+      [
+       "EL4312"
+      ]
+     ],
+     "correquisitos": [
+      "EL5251"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AE5111",
+     "nombre": "Contabilidad y finanzas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE6216",
+     "nombre": "Administración de recursos humanos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL6224",
+     "nombre": "Electrónica iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL5223"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL6231",
+     "nombre": "Circuitos electrónicos i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "EL6224"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL6242",
+     "nombre": "Comunicaciones eléctricas i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL5223"
+      ],
+      [
+       "EL5241"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL6252",
+     "nombre": "Sistemas digitales ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL5251"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL6314",
+     "nombre": "Taller de electrónica iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL5313"
+      ]
+     ],
+     "correquisitos": [
+      "EL6224"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "EL7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "EL5122"
+      ],
+      [
+       "EL6224"
+      ],
+      [
+       "EL6231"
+      ],
+      [
+       "EL6242"
+      ],
+      [
+       "EL6252"
+      ],
+      [
+       "EL6314"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL8000",
+     "nombre": "Electiva",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "EL8232",
+     "nombre": "Circuitos electrónicos ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "EL6231"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL8253",
+     "nombre": "Sistemas electrónicos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EL6252"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

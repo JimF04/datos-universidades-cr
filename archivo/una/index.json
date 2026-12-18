@@ -1,0 +1,133 @@
+{
+  "universidad": "UNA",
+  "actualizado": "2026-12-17T17:42:22",
+  "recintos": [
+    {
+      "archivo": "202600.json",
+      "guia": "Anual",
+      "ciclo": "Anual 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "Campus Benjamín Núñez",
+        "Campus Omar Dengo"
+      ],
+      "cursos": 39,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "202605.json",
+      "guia": "Trimestre",
+      "ciclo": "Trimestre I 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "Campus Benjamín Núñez",
+        "Campus Omar Dengo"
+      ],
+      "cursos": 79,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "202610.json",
+      "guia": "Ciclo",
+      "ciclo": "Ciclo I 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "Campus Benjamín Núñez",
+        "Campus Omar Dengo",
+        "Estac. Biol. Marina Puntarenas",
+        "SRB: Campus Coto",
+        "SRB: Campus Pérez Zeledón",
+        "SRCh. Campus Nicoya",
+        "SRCh: Campus Liberia",
+        "SRHNC-Campus Sarapiquí",
+        "Sec.Reg.Ctrl.Occ.Camp.Alajuela"
+      ],
+      "cursos": 1277,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "202613.json",
+      "guia": "Cuatrimestre",
+      "ciclo": "Cuatrimestre II 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "SRCh. Campus Nicoya"
+      ],
+      "cursos": 1,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "202615.json",
+      "guia": "Trimestre",
+      "ciclo": "Trimestre II 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "Campus Benjamín Núñez",
+        "Campus Omar Dengo"
+      ],
+      "cursos": 86,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "202620.json",
+      "guia": "Ciclo",
+      "ciclo": "Ciclo II 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "Campus Benjamín Núñez",
+        "Campus Omar Dengo",
+        "Estac. Biol. Marina Puntarenas",
+        "SRB: Campus Coto",
+        "SRB: Campus Pérez Zeledón",
+        "SRCh. Campus Nicoya",
+        "SRCh: Campus Liberia",
+        "SRHNC-Campus Sarapiquí",
+        "Sec.Reg.Ctrl.Occ.Camp.Alajuela"
+      ],
+      "cursos": 1279,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "202625.json",
+      "guia": "Trimestre",
+      "ciclo": "Trimestre III 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "Campus Benjamín Núñez",
+        "Campus Omar Dengo"
+      ],
+      "cursos": 79,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "202695.json",
+      "guia": "Ciclo",
+      "ciclo": "Ciclo III (verano) 2026",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "Campus Benjamín Núñez",
+        "Campus Omar Dengo",
+        "SRB: Campus Coto",
+        "SRB: Campus Pérez Zeledón",
+        "SRCh. Campus Nicoya",
+        "SRCh: Campus Liberia",
+        "SRHNC-Campus Sarapiquí",
+        "Sec.Reg.Ctrl.Occ.Camp.Alajuela"
+      ],
+      "cursos": 123,
+      "visto": "2026-12-17"
+    },
+    {
+      "archivo": "202705.json",
+      "guia": "Trimestre",
+      "ciclo": "Trimestre I 2027",
+      "recinto": "Todas las sedes",
+      "sedes": [
+        "Campus Benjamín Núñez",
+        "Campus Omar Dengo"
+      ],
+      "cursos": 130,
+      "visto": "2026-12-17"
+    }
+  ]
+}

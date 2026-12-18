@@ -1,0 +1,123 @@
+{
+ "id": "110",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Agropecuaria Administrativa (Licenciatura)",
+ "codigo": "110",
+ "nombre": "Plan 110 · LIC. EN ING. AGROPECUARIA ADMINISTRATIVA 1989-1996",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AA5309",
+     "nombre": "Métodos cuantitativos de productos agropecuarios",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5332",
+     "nombre": "Crédito y finanzas agropecuarias",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5312",
+     "nombre": "Macroeconomía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AA5325",
+     "nombre": "Estrategias en las empresas agropecuarias",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA5309"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5333",
+     "nombre": "Electiva 1",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AA5334",
+     "nombre": "Electiva 2",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "AA5335",
+     "nombre": "Electiva 3",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "AA5336",
+     "nombre": "Electiva 4",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AA5331",
+     "nombre": "Proyecto de graduación",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AA5334"
+      ],
+      [
+       "AA5335"
+      ],
+      [
+       "AA5336"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

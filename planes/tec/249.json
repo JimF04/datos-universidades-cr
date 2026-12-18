@@ -1,0 +1,127 @@
+{
+ "id": "249",
+ "universidad": "TEC",
+ "carrera": "Doctorado en Dirección de Empresas",
+ "codigo": "249",
+ "nombre": "Plan 249 · DOCTORADO EN DIRECCION DE EMPRESAS",
+ "grado": "Doctorado Académico",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "DD1101",
+     "nombre": "Fundamentos metodológicos de la investigación",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DD1102",
+     "nombre": "Metodología cualitativa",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "DD1201",
+     "nombre": "Metodología cuantitativa",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DD1202",
+     "nombre": "Técnicas estadísticas avanzadas",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "DD1301",
+     "nombre": "Administración, estrategia y alianzas",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DD1302",
+     "nombre": "Gestión de la innovación y conocimiento",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "DD1401",
+     "nombre": "Estrategia de la empresa internacional",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DD1402",
+     "nombre": "Gestión del talento humano",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "DD1501",
+     "nombre": "Propuesta tesis",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 6",
+   "cursos": [
+    {
+     "sigla": "DD1601",
+     "nombre": "Tesis doctoral",
+     "creditos": 20,
+     "requisitos": [
+      [
+       "DD1501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

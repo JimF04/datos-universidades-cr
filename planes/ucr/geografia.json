@@ -1,0 +1,1294 @@
+{
+ "id": "geografia",
+ "universidad": "UCR",
+ "carrera": "Geografía",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Sociales/Geografia/340801-3.pdf",
+ "pdf": "geografia.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Sociales/Geografia/340801-3.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otras",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0126",
+     "nombre": "Matemática para geografía i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0600",
+     "nombre": "Fundamentos de geografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FS0121",
+     "nombre": "Fundamentos de física",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1032",
+     "nombre": "Estrategias de lectura en inglés ii (para otras",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM1030",
+       "LM1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0130",
+     "nombre": "Matemática para geografía ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0126"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0601",
+     "nombre": "Cartografía y técnicas de campo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0600",
+       "GF0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "G0111",
+     "nombre": "Fundamentos de geología",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0663",
+     "nombre": "Geociencias",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GF0601",
+       "GF0215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0605",
+     "nombre": "Análisis de datos geográficos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0130",
+       "XS0341"
+      ],
+      [
+       "GF0601"
+      ],
+      [
+       "GF0215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0602",
+     "nombre": "Pensamiento geográfico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0601",
+       "GF0215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0603",
+     "nombre": "Geografía cultural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0601",
+       "GF0215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0606",
+     "nombre": "Geografía económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0602",
+       "GF0411"
+      ],
+      [
+       "GF0603",
+       "GF0204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0608",
+     "nombre": "Métodos y técnicas cualitativas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0602",
+       "GF0411"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0611",
+     "nombre": "Geodesia y sistemas gnss",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0605",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0612",
+     "nombre": "Análisis de datos geográficos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0605",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "GF0604",
+     "nombre": "Procesamiento de datos geográficos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GF0612",
+       "GF0215",
+       "GF0308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0609",
+     "nombre": "Geografía histórica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0606",
+       "GF0206"
+      ],
+      [
+       "GF0608",
+       "GF0108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0610",
+     "nombre": "Geomorfología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "G0111",
+       "GF0205"
+      ],
+      [
+       "GF0663"
+      ],
+      [
+       "B0106"
+      ],
+      [
+       "B0107",
+       "Q0100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0613",
+     "nombre": "Geografía de la población",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0605",
+       "GF0410"
+      ],
+      [
+       "GF0608",
+       "GF0108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0661",
+     "nombre": "Fotogrametría",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0611",
+       "GF0104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "GF0614",
+     "nombre": "Geografía política",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0609",
+       "GF0320"
+      ],
+      [
+       "GF0613",
+       "GF0315"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0615",
+     "nombre": "Geografía rural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0613",
+       "GF0315"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0616",
+     "nombre": "Geopedología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0610",
+       "GF0305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0619",
+     "nombre": "Biogeografía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0610",
+       "GF0305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0662",
+     "nombre": "Teledetección",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0661"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0669",
+     "nombre": "Climatología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0610",
+       "GF0305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "GF0621",
+     "nombre": "Investigación geográfica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0616",
+       "GF0306"
+      ],
+      [
+       "GF0614"
+      ],
+      [
+       "GF0307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0623",
+     "nombre": "Geografía urbana",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0614",
+       "GF0307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0624",
+     "nombre": "Cartografía multivariada y geovisualización",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0618",
+       "GF0412",
+       "GF0604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0626",
+     "nombre": "Sistemas de información geográfica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0662",
+       "GF0102",
+       "XS0341"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0670",
+     "nombre": "Hidrología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0619",
+       "GF0308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0671",
+     "nombre": "Geografía ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0616",
+       "GF0305",
+       "GF0306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "GF0625",
+     "nombre": "Ordenamiento y gestión territorial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0623",
+       "GF0109",
+       "GF0401"
+      ],
+      [
+       "GF0615",
+       "GF0402",
+       "GF0309"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0628",
+     "nombre": "Investigación geográfica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0621",
+       "GF0317"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0640",
+     "nombre": "Gestión del riesgo ante desastres",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0623",
+       "GF0109",
+       "GF0401"
+      ],
+      [
+       "GF0615",
+       "GF0309",
+       "GF0402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0630",
+     "nombre": "Práctica académica en ambiente laboral - licenciatura",
+     "creditos": 9,
+     "requisitos": [
+      [
+       "GF0626",
+       "GF0410"
+      ],
+      [
+       "GF0401",
+       "GF0109"
+      ],
+      [
+       "GF0624"
+      ],
+      [
+       "GF0414",
+       "GF0401",
+       "GF0106"
+      ],
+      [
+       "GF0409",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "GF0629",
+     "nombre": "Sistemas de información geográfica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0626",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0631",
+     "nombre": "Investigación avanzada i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0628",
+       "GF0317"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0622",
+     "nombre": "Modelización espacio-temporal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0626",
+       "GF0102",
+       "XS0341"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "GF0632",
+     "nombre": "Investigación avanzada ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "GF0631"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF9500",
+     "nombre": "Investigación dirigida i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF9501",
+     "nombre": "Investigación dirigida ii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF9502",
+     "nombre": "Investigación dirigida iii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF9600",
+     "nombre": "Seminario de graduación i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF9601",
+     "nombre": "Seminario de graduación ii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF9602",
+     "nombre": "Seminario de graduación iii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos",
+   "cursos": [
+    {
+     "sigla": "GF0633",
+     "nombre": "Desarrollo urbano contemporáneo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0623",
+       "GF0401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0634",
+     "nombre": "Gobernabilidad en territorios indígenas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0671",
+       "GF0620",
+       "GF0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0635",
+     "nombre": "Migración y territorialidades",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0623",
+       "GF0620",
+       "GF0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0636",
+     "nombre": "Modelización del cambio ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0626",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0637",
+     "nombre": "Cambio climático y retos socio-ambientales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0671",
+       "GF0620",
+       "GF0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0638",
+     "nombre": "Econometría espacial y geomercadeo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0639",
+     "nombre": "Práctica de la gestión ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0671",
+       "GF0620",
+       "GF0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0664",
+     "nombre": "Ecología política",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0671",
+       "GF0620",
+       "GF0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0665",
+     "nombre": "Geografía, ecosistemas y bienestar",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0671",
+       "GF0620",
+       "GF0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0545",
+     "nombre": "Análisis del paisaje geográfico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0671",
+       "GF0620",
+       "GF0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0627",
+     "nombre": "Desafíos globales, regionales y locales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0671",
+       "GF0620",
+       "GF0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0641",
+     "nombre": "Ordenamiento y planificación urbana",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0623",
+       "GF0401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0642",
+     "nombre": "Gestión de espacios marinos y oceánicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0643",
+     "nombre": "Planificación y gestión de sistemas de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0414"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0644",
+     "nombre": "Ordenamiento y desarrollo rural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0671",
+       "GF0620",
+       "GF0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0645",
+     "nombre": "Gestión integrada de cuencas hidrográficas y",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0646",
+     "nombre": "Planificación y manejo de áreas protegidas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0666",
+     "nombre": "Resiliencia urbana",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0623",
+       "GF0401",
+       "GF0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0647",
+     "nombre": "Ecología tropical",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0409"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0648",
+     "nombre": "Geomorfología fluvial y costera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0626",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0649",
+     "nombre": "Modelado hidro-morfodinámico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0626",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0650",
+     "nombre": "Hidrología ambiental aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0626",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0651",
+     "nombre": "Climatología avanzada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0652",
+     "nombre": "Sistemática geopedológica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0626",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0653",
+     "nombre": "Geomorfología estructural y volcánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0626",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0654",
+     "nombre": "Procesamiento digital de imágenes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0655",
+     "nombre": "Cartografía dinámica e inteligencia geoespacial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0656",
+     "nombre": "Diseño y uso de aplicaciones en geografía (apps)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0657",
+     "nombre": "Programación en sig",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0658",
+     "nombre": "Teledetección y modelación ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0659",
+     "nombre": "Exploración y explotación de geodatos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0660",
+     "nombre": "Sig y análisis socio-espacial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0667",
+     "nombre": "Aplicaciones sig en la gestión del riesgo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0412"
+      ],
+      [
+       "GF0401"
+      ],
+      [
+       "GF0106",
+       "GF0414"
+      ],
+      [
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0668",
+     "nombre": "Gestión municipal y catastro",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0624",
+       "GF0412",
+       "GF0401"
+      ],
+      [
+       "GF0106",
+       "GF0414"
+      ],
+      [
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0546",
+     "nombre": "Manejo y gestión de información geográfica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0626",
+       "GF0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "5c0481e7bcf2"
+}

@@ -1,0 +1,1483 @@
+{
+ "id": "ingenieria-quimica",
+ "universidad": "UCR",
+ "carrera": "Ingeniería Química",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ingenieria/Ing_Quimica/420501-1.pdf",
+ "pdf": "ingenieria-quimica.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ingenieria/Ing_Quimica/420501-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "QU0102",
+     "nombre": "Química general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0103",
+     "nombre": "Laboratorio de química general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0250"
+      ],
+      [
+       "MA1210",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0250"
+      ],
+      [
+       "MA1210",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210",
+      "FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1002",
+     "nombre": "Cálculo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "IQ0200",
+     "nombre": "Análisis gráfico para ingeniería química",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "MA1002"
+      ],
+      [
+       "QU0102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0200",
+     "nombre": "Química analítica cuantitativa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ],
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0201",
+     "nombre": "Laboratorio de química analítica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ]
+     ],
+     "correquisitos": [
+      "QU0200"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002"
+      ],
+      [
+       "MA2210",
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0210",
+       "FS0227"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002"
+      ],
+      [
+       "MA2210"
+      ],
+      [
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1003",
+     "nombre": "Cálculo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "MA1004",
+      "MA0307"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "IQ0332",
+     "nombre": "Análisis de procesos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IQ0200"
+      ],
+      [
+       "FS0310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0260",
+     "nombre": "Físico química para ingeniería química",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ],
+      [
+       "MA1002"
+      ],
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0410",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA1003"
+      ],
+      [
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [
+      "FS0411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0411",
+     "nombre": "Laboratorio de física general iii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0310",
+       "FS0327"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [
+      "FS0410",
+      "FS0427"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1005",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002+MA1004",
+       "MA1004"
+      ],
+      [
+       "MA1023",
+       "MA0292+MA0294"
+      ],
+      [
+       "MA0232"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Principios de informática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0205",
+       "MA0225"
+      ],
+      [
+       "MA1001",
+       "MA0230"
+      ],
+      [
+       "MA1210",
+       "CA0151"
+      ],
+      [
+       "MA1101",
+       "MA0155"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "IQ0333",
+     "nombre": "Análisis de procesos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1003"
+      ],
+      [
+       "MA1005"
+      ],
+      [
+       "CI0202"
+      ],
+      [
+       "IQ0332"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0312",
+     "nombre": "Mecánica i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1003"
+      ],
+      [
+       "MA1004"
+      ],
+      [
+       "FS0210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0334",
+     "nombre": "Termodinámica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0332"
+      ],
+      [
+       "QU0260"
+      ],
+      [
+       "MA1005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0212",
+     "nombre": "Química orgánica general i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ]
+     ],
+     "correquisitos": [
+      "QU0213"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0213",
+     "nombre": "Laboratorio de química orgánica general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ]
+     ],
+     "correquisitos": [
+      "QU0212"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0217",
+     "nombre": "Probabilidades e inferencia estadística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0303",
+       "MA1004",
+       "MA0325"
+      ],
+      [
+       "MA1005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "IQ0313",
+     "nombre": "Fenómenos de transferencia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IQ0333"
+      ],
+      [
+       "IQ0334"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0331",
+     "nombre": "Medición y tratamiento de datos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0201"
+      ],
+      [
+       "XS0217"
+      ],
+      [
+       "FS0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0303",
+     "nombre": "Electrotecnia i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0214",
+     "nombre": "Química orgánica general ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0212"
+      ],
+      [
+       "QU0213"
+      ]
+     ],
+     "correquisitos": [
+      "QU0215"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0215",
+     "nombre": "Laboratorio de química orgánica general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0212"
+      ],
+      [
+       "QU0213"
+      ]
+     ],
+     "correquisitos": [
+      "QU0214"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0335",
+     "nombre": "Termodinámica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0334"
+      ],
+      [
+       "CI0202"
+      ],
+      [
+       "MA1003"
+      ],
+      [
+       "QU0212"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0415",
+     "nombre": "Ingeniería de los materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0312"
+      ],
+      [
+       "IQ0335"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0423",
+     "nombre": "Operaciones de transferencia de fluidos y calor",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0313"
+      ]
+     ],
+     "correquisitos": [
+      "IQ0432"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0432",
+     "nombre": "Laboratorio de operaciones de transferencia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0331"
+      ],
+      [
+       "IQ0313"
+      ]
+     ],
+     "correquisitos": [
+      "IQ0423"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0451",
+     "nombre": "Planeamiento de la producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0217",
+       "XS0215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0416",
+     "nombre": "Cinética y reactores químicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0214"
+      ],
+      [
+       "IQ0415"
+      ],
+      [
+       "IQ0423"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0424",
+     "nombre": "Operaciones por separación de fases",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0335"
+      ],
+      [
+       "IQ0423"
+      ]
+     ],
+     "correquisitos": [
+      "IQ0433"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0433",
+     "nombre": "Laboratorio de operaciones por separación de fases",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IQ0432"
+      ],
+      [
+       "QU0215"
+      ],
+      [
+       "IQ0335"
+      ]
+     ],
+     "correquisitos": [
+      "IQ0424"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0452",
+     "nombre": "Control de la producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0451"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "IQ0517",
+     "nombre": "Control e instrumentación de procesos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IE0303"
+      ],
+      [
+       "IQ0416"
+      ],
+      [
+       "IQ0424"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0525",
+     "nombre": "Operaciones de separación por métodos difusionales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0424"
+      ]
+     ],
+     "correquisitos": [
+      "IQ0534"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0534",
+     "nombre": "Laboratorio de operaciones de separación por",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IQ0433"
+      ],
+      [
+       "IQ0424"
+      ]
+     ],
+     "correquisitos": [
+      "IQ0525"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0553",
+     "nombre": "Evaluación de proyectos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0424"
+      ],
+      [
+       "IQ0452"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "IQ0590",
+     "nombre": "Seminario para proyectos de graduación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IQ0424"
+      ],
+      [
+       "IQ0452"
+      ]
+     ],
+     "correquisitos": [
+      "IQ0553"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "IQ0526",
+     "nombre": "Procesos y operaciones integradas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0525"
+      ],
+      [
+       "IQ0553"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0551",
+     "nombre": "Diseño de procesos químicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0525"
+      ],
+      [
+       "IQ0553"
+      ],
+      [
+       "IQ0416"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0556",
+     "nombre": "Principios de administración industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0525"
+      ],
+      [
+       "IQ0553"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos de la licenciatura en ingeniería química",
+   "cursos": [
+    {
+     "sigla": "IQ0330",
+     "nombre": "Ingeniería de procesos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0335"
+      ],
+      [
+       "QU0214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0437",
+     "nombre": "Introducción a los fluidos de perforación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0423"
+      ],
+      [
+       "IQ0432"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0500",
+     "nombre": "Ingeniería petrolera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0423"
+      ],
+      [
+       "IQ0432"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0503",
+     "nombre": "Ingeniería de procesos alimenticios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0423"
+      ],
+      [
+       "IQ0335"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0504",
+     "nombre": "Fuentes renovables de energía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0334"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0552",
+     "nombre": "Corrosión",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0415"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0559",
+     "nombre": "Diseño de procesos térmicos en la industria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0569",
+     "nombre": "Diseño de procesos y equipo en alimentos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0423"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0570",
+     "nombre": "Tecnología de polímeros",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0212"
+      ],
+      [
+       "IQ0415"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0579",
+     "nombre": "Tecnología de polímeros ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0212"
+      ],
+      [
+       "QU0570"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0620",
+     "nombre": "Estadística aplicada a la calidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0331"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0621",
+     "nombre": "Gestión de la calidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0331"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0622",
+     "nombre": "Diseño estadístico de experimentos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0331"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0630",
+     "nombre": "Ingeniería azucarera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0423"
+      ],
+      [
+       "QU0214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0631",
+     "nombre": "Ingeniería azucarera ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0630"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Alimentaria",
+   "cursos": [
+    {
+     "sigla": "IQ0640",
+     "nombre": "Tratamiento de desechos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0214"
+      ],
+      [
+       "IQ0423"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0642",
+     "nombre": "Bioingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0214"
+      ],
+      [
+       "IQ0423"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0643",
+     "nombre": "Bioingeniería ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0642"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0655",
+     "nombre": "Cerámica industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0415"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0660",
+     "nombre": "Seguridad e higiene industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0423"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0661",
+     "nombre": "Contaminación industrial del aire",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0423"
+      ],
+      [
+       "IQ0335"
+      ],
+      [
+       "QU0214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0664",
+     "nombre": "Seguridad e higiene industrial ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0660"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0670",
+     "nombre": "Control automático",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0517"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0671",
+     "nombre": "Impacto ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0214"
+      ],
+      [
+       "IQ0423"
+      ],
+      [
+       "IQ0335"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0672",
+     "nombre": "Gestión integral de los desechos sólidos: ordinarios y",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0423"
+      ],
+      [
+       "QU0214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0680",
+     "nombre": "Ingeniería textil",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0335"
+      ],
+      [
+       "QU0214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0690",
+     "nombre": "Instalaciones frigoríficas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0335"
+      ],
+      [
+       "IQ0423"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0700",
+     "nombre": "Metalurgia extractiva i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0415"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0701",
+     "nombre": "Metalurgia extractiva ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0700"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0710",
+     "nombre": "Métodos y sistemas de investigación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0331"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ2102",
+     "nombre": "Métodos cuantitativos para la toma de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0451"
+      ],
+      [
+       "IQ0452"
+      ],
+      [
+       "IQ0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ2103",
+     "nombre": "Métodos cuantitativos para la toma de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ2102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IQ0499",
+     "nombre": "Tecnología del asfalto",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IQ0331"
+      ],
+      [
+       "QU0214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "efab1d0b1c21"
+}

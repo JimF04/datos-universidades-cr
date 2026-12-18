@@ -1,0 +1,635 @@
+{
+ "id": "audiologia",
+ "universidad": "UCR",
+ "carrera": "Audiologia",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Salud/Audiologia/510418-1.pdf",
+ "pdf": "audiologia.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Salud/Audiologia/510418-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EG",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MN0102",
+     "nombre": "Anatomía integral",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0001",
+     "nombre": "Física acústica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0002",
+     "nombre": "INTRODUCCIÓN A lA AUDIOLOGÍA",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "F5128",
+     "nombre": "tnCA PROFESIONAL PARA TECNOLOGÍAS EN SALUD",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0107",
+     "nombre": "lABORATORIO DE BIOLOGÍA GENERAL",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [
+      "B0106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MN0103",
+     "nombre": "Anatomía integral",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MN0102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "AU0003",
+     "nombre": "DETERMINANTES SOCIALES DE lA SALUD",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0004",
+     "nombre": "ESTRUCTURA Y FUNCIÓN DEL SISTEMA AUDmVO VESTIBUlAR",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ST0011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0005",
+     "nombre": "Principios del sonido y audición",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0006",
+     "nombre": "Neurobiología para audiología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "B0106"
+      ],
+      [
+       "B0107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "AU0007",
+     "nombre": "Patología del sistema auditivo y vestibular",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0004"
+      ]
+     ],
+     "correquisitos": [
+      "AU010"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0008",
+     "nombre": "Neuroaudiología",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AU0006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0009",
+     "nombre": "Acumetría y audiometría",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0005"
+      ]
+     ],
+     "correquisitos": [
+      "AU0008"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0010",
+     "nombre": "EVALUACIÓN DE LOS PROBLEMAS VESTIBUlARES",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ST0101",
+     "nombre": "Mitodos y técnicas de investigación i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "AU0011",
+     "nombre": "Lenguaje y comunicación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0012",
+     "nombre": "Audiología objetiva",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0009"
+      ]
+     ],
+     "correquisitos": [
+      "AU0014"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0013",
+     "nombre": "Audiología infantil básica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0014",
+     "nombre": "Práctica clínica supervisada",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AU0009"
+      ]
+     ],
+     "correquisitos": [
+      "AU0012"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ST0102",
+     "nombre": "Métodos y técnicas de investigación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ST0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ST0104",
+     "nombre": "Sistemas de atención en salud",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "AU0015",
+     "nombre": "Proceso socioeducativo en salud",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0016",
+     "nombre": "Pruebas electrofisiológicas para audiología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0017",
+     "nombre": "Audiología infantil avanzada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0018",
+     "nombre": "Prótesis auditiva básica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0019",
+     "nombre": "Práctica clínica supervisada",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AU0014"
+      ]
+     ],
+     "correquisitos": [
+      "AU0017"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ST0103",
+     "nombre": "Introducción a la epidemiología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ST0102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "AU0020",
+     "nombre": "Rehabilitación de los problemas vestibulares",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0016"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0021",
+     "nombre": "Taller de prótesis y dispositivos auditivos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0018"
+      ]
+     ],
+     "correquisitos": [
+      "AU0022"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0022",
+     "nombre": "Prótesis auditiva clínica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0018"
+      ]
+     ],
+     "correquisitos": [
+      "AU0021"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0023",
+     "nombre": "Práctica clínica supervisada",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AU0017"
+      ],
+      [
+       "AU0019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0024",
+     "nombre": "Investigación en audiología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ST0103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "AU0025",
+     "nombre": "Dimensiones psicosociales de la sordera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0026",
+     "nombre": "Taller de prótesis y dispositivos auditivos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0021"
+      ]
+     ],
+     "correquisitos": [
+      "AU0027"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0027",
+     "nombre": "Prótesis auditivas especiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0022"
+      ]
+     ],
+     "correquisitos": [
+      "AU0026"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0028",
+     "nombre": "Práctica clínica supervisada iv",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AU0023"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0029",
+     "nombre": "Taller de análisis crítico para audiología",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AU0024"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "AU0030",
+     "nombre": "BASES DE LOGOPEDIA Y fONIATRÍA PARA AUDIOLOGÍA",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0031",
+     "nombre": "Audiología laboral",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AU0028"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0032",
+     "nombre": "Bioética para audiología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AU0033"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0033",
+     "nombre": "Práctica clínica avanzada",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AU0028"
+      ]
+     ],
+     "correquisitos": [
+      "AU0032"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0034",
+     "nombre": "Taller de graduación en audiología",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AU0029"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "AU0035",
+     "nombre": "Audiología geriátrica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0031"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0036",
+     "nombre": "Análisis de casos en audiología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0032"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0037",
+     "nombre": "Gestión de servicios de audiología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AU0032"
+      ]
+     ],
+     "correquisitos": [
+      "AU0038"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0038",
+     "nombre": "Seminario de legislación para audiología",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "AU0037"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AU0039",
+     "nombre": "Taller de graduación en audiología",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AU0034"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "f45d6bcb903c"
+}

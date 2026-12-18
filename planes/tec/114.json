@@ -1,0 +1,876 @@
+{
+ "id": "114",
+ "universidad": "TEC",
+ "carrera": "Agronegocios",
+ "codigo": "114",
+ "nombre": "Plan 114 · INGENIERIA EN AGRONEGOCIOS",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AN1003",
+     "nombre": "Introducción a la ingeniería en agronegocios",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1108",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1109"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1109",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AN1004",
+     "nombre": "Gestión en agronegocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1104",
+     "nombre": "Laboratorio de química básica ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1107",
+     "nombre": "Química básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AE3103",
+     "nombre": "Contabilidad general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [
+      "AN2002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN2002",
+     "nombre": "Agronegocios en el desarrollo rural",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AN1004"
+      ]
+     ],
+     "correquisitos": [
+      "AE3103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN2007",
+     "nombre": "Microeconomía en los agronegocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2402",
+     "nombre": "Laboratorio fundamentos química orgánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "QU2407"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2407",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1104"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "QU2402"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AA2302",
+     "nombre": "Contabilidad de costos aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3103"
+      ]
+     ],
+     "correquisitos": [
+      "AA3202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3202",
+     "nombre": "Anatomía y fisiología animal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1108"
+      ]
+     ],
+     "correquisitos": [
+      "AA2302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4312",
+     "nombre": "Macroeconomía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN2007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN2003",
+     "nombre": "Bioquímica agroalimentaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU2402"
+      ],
+      [
+       "QU2407"
+      ]
+     ],
+     "correquisitos": [
+      "AN2004"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN2004",
+     "nombre": "Laboratorio de bioquímica agroalimentaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU2402"
+      ],
+      [
+       "QU2407"
+      ]
+     ],
+     "correquisitos": [
+      "AN2003"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN3008",
+     "nombre": "Probabilidad y estadísticas en los agronegocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AA3203",
+     "nombre": "Nutrición y agrostología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3202"
+      ],
+      [
+       "AN3008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3328",
+     "nombre": "Mercadeo agropecuario",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE4312"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN3001",
+     "nombre": "Microbiología agroalimentaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN2003"
+      ],
+      [
+       "AN2004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN3003",
+     "nombre": "Gestión contable en agronegocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN3009",
+     "nombre": "Diseño experimental en los agronegocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN3008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA3010",
+     "nombre": "Suelos y labranza",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AA4205",
+     "nombre": "Producción bovina",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN3004",
+     "nombre": "Fundamentos de agroindustria alimentaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN3001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN3006",
+     "nombre": "Investigación de operaciones en agronegocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN3009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN3007",
+     "nombre": "Cultivos hortícolas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA3010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN4002",
+     "nombre": "Mercadeo productos agroindustriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3328"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN4008",
+     "nombre": "Sistematización de datos en agronegocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN3003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AN4001",
+     "nombre": "Procesado productos agrícolas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN3004"
+      ]
+     ],
+     "correquisitos": [
+      "AN4003"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN4003",
+     "nombre": "Abastecimiento de los agronegocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4205"
+      ],
+      [
+       "AN3007"
+      ]
+     ],
+     "correquisitos": [
+      "AN4001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN4004",
+     "nombre": "Cultivos perennes y granos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN3007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN4009",
+     "nombre": "Mercadeo internacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN4002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN4010",
+     "nombre": "Producción porcina y avícola",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3901",
+     "nombre": "Administración de la producción",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AN3006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AN3005",
+     "nombre": "Finanzas en agronegocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI3901"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN4005",
+     "nombre": "Procesado productos pecuarios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN4010"
+      ]
+     ],
+     "correquisitos": [
+      "AN4006"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN4006",
+     "nombre": "Gestión ambiental en agronegocios",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AN4001"
+      ]
+     ],
+     "correquisitos": [
+      "AN4005"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN4007",
+     "nombre": "Cultivos no tradicionales y tecnologías alternativas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN4004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN7000",
+     "nombre": "Electivo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CS1308",
+     "nombre": "Derecho comercial",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3404",
+     "nombre": "Seminario de ética para la ingeniería",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "AN4006"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "AA4113",
+     "nombre": "Control de calidad de procesos agroindustriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN4005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN5001",
+     "nombre": "Seminario de graduación en agronegocios",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AN5002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN5002",
+     "nombre": "Gestión de recursos humanos en agronegocios",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AN5001",
+      "AN5003"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN5003",
+     "nombre": "Formulación y evaluación de proyectos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN3005"
+      ],
+      [
+       "AN4009"
+      ]
+     ],
+     "correquisitos": [
+      "AN5002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AN5004",
+     "nombre": "Estrategia empresarial en agronegocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AN3005"
+      ],
+      [
+       "AN4009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "AN6001",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AN5001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

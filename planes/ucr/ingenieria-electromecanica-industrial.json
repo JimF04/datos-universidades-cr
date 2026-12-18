@@ -1,0 +1,771 @@
+{
+ "id": "ingenieria-electromecanica-industrial",
+ "universidad": "UCR",
+ "carrera": "Ingeniería Electromecánica Industrial",
+ "nombre": "Plan 1",
+ "codigo": "600504-1",
+ "grado": "Licenciatura",
+ "enfasis": null,
+ "fuente": "https://orientacion.ucr.ac.cr/wp-content/uploads/2022/10/Plan-de-estudio-ingenieria-electromecanica-industrial.pdf",
+ "pdf": "ingenieria-electromecanica-industrial.pdf",
+ "pdfOficial": "https://orientacion.ucr.ac.cr/wp-content/uploads/2022/10/Plan-de-estudio-ingenieria-electromecanica-industrial.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1002",
+     "nombre": "Cálculo ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "EI0001",
+     "nombre": "Dibujo de ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "MA1002"
+      ],
+      [
+       "MA1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0002",
+     "nombre": "Circuitos eléctricos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1003",
+     "nombre": "Cálculo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1005",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "CI0202",
+     "nombre": "Principios de informática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0003",
+     "nombre": "Estática de sistemas mecánicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0002"
+      ],
+      [
+       "FS0310"
+      ],
+      [
+       "MA1005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0004",
+     "nombre": "Circuitos eléctricos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0005",
+     "nombre": "Circuitos electrónicos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0410",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0411",
+     "nombre": "Laboratorio de física general iii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "EI0006",
+     "nombre": "Dinámica de sistemas mecánicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0007",
+     "nombre": "Electrónica digital",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI0202"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0008",
+     "nombre": "Probabilidad y estadística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0410"
+      ],
+      [
+       "QU0100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0009",
+     "nombre": "Termofuidos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0004"
+      ],
+      [
+       "EI0005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0010",
+     "nombre": "Ciracuitos electrónicos ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "EI0011",
+     "nombre": "Elementos de máquinas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0006"
+      ],
+      [
+       "EI0008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0012",
+     "nombre": "Modelado y simulación de sistemas dinámic",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0013",
+     "nombre": "Ciencias de los materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0004"
+      ],
+      [
+       "FS0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0014",
+     "nombre": "Circuitos magnéticos y transformadores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "EI0015",
+     "nombre": "Control y automatización industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0009"
+      ],
+      [
+       "EI0011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0016",
+     "nombre": "Transferencia de calor",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0017",
+     "nombre": "Máquinas eléctricas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP1",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "EI0018",
+     "nombre": "Evalúo y administración de proyectos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0010"
+      ],
+      [
+       "EI0017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0019",
+     "nombre": "Electrónica industrial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EI0015"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0020",
+     "nombre": "Administración de recursos humanos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0011"
+      ],
+      [
+       "EI0016"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0021",
+     "nombre": "Máquinas térmicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0022",
+     "nombre": "Diseño de estaciones eléctricas i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "EI0023",
+     "nombre": "Diseño electromecánico i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0007"
+      ],
+      [
+       "EI0017"
+      ],
+      [
+       "EI0019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0024",
+     "nombre": "Control de máquinas eléctricas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0026",
+     "nombre": "Fundamentos de refrigeración",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0027",
+     "nombre": "Máquinas hidráulicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT1047",
+     "nombre": "Cursos optativos de la licenciatura en inge",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "EI0028",
+     "nombre": "Diseño electromecánico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0026"
+      ],
+      [
+       "EI0027"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0029",
+     "nombre": "Gestión eficiente de la energía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0032",
+     "nombre": "Legislación y responsabilidad profesional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EI0020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI0033",
+     "nombre": "Seguridad en el ejercicio profesional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT1047",
+     "nombre": "Cursos optativos de la licenciatura en inge",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "XI ciclo",
+   "cursos": [
+    {
+     "sigla": "EI9500",
+     "nombre": "Investigación dirigida i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI9501",
+     "nombre": "Investigación girigida ii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI9502",
+     "nombre": "Investigación dirigida iii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI9600",
+     "nombre": "Seminario de graduación i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI9601",
+     "nombre": "Seminario de graduación ii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI9602",
+     "nombre": "Seminario de graduación iii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI9700",
+     "nombre": "Práctica dirigida i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI9701",
+     "nombre": "Práctica dirigida ii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EI9702",
+     "nombre": "Práctica dirigida",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "c376a852eac7"
+}

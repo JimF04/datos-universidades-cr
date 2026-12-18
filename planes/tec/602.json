@@ -1,0 +1,261 @@
+{
+ "id": "602",
+ "universidad": "TEC",
+ "carrera": "Dibujo de Arquitectura e Ingeniería",
+ "codigo": "602",
+ "nombre": "Plan 602 · DIBUJO Y ARQUITECTURA -JORNADA NOCTURNA",
+ "grado": "Asociado",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA1102",
+     "nombre": "Dibujo arquitectónico i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA1202",
+     "nombre": "Fundamentos de construcción",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA1303",
+     "nombre": "Dibujo lineal",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1109",
+     "nombre": "Matemática para técnicos i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "DA1103",
+     "nombre": "Dibujo arquitectónico ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "DA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA1203",
+     "nombre": "Dibujo de ingeniería i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DA1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA1304",
+     "nombre": "Geometría descriptiva",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DA1303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA1305",
+     "nombre": "Modelos y maquetas",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "DA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CS2404",
+     "nombre": "Seminario de problemática urbana",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA2104",
+     "nombre": "Dibujo asistido computadora i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DA1304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA2204",
+     "nombre": "Dibujo de ingeniería ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DA1203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA2205",
+     "nombre": "Instalaciones electromecánicas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA2306",
+     "nombre": "Técnicas de perspectiva",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "DA1304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "DA2105",
+     "nombre": "Dibujo asistido computadora ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DA2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA2206",
+     "nombre": "Fundamentos de presupuesto",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DA2205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA2207",
+     "nombre": "Dibujo de maquinaria",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DA2205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DA2307",
+     "nombre": "Técnicas de presentación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DA2306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

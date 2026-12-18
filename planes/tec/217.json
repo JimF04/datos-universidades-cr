@@ -1,0 +1,128 @@
+{
+ "id": "217",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Administración de Empresas",
+ "codigo": "217",
+ "nombre": "Plan 217 · LICENCIATURA AE ENFASIS ADMON FINANCIERA (EGRESADOS) 1988..",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "LA5000",
+     "nombre": "Optativa i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "LA5125",
+     "nombre": "Contabilidad iv",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5131",
+     "nombre": "Administración financiera iii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5301",
+     "nombre": "Políticas económicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "LA5001",
+     "nombre": "Optativa ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "LA5132",
+     "nombre": "Modelos de decisiones financieras",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5133",
+     "nombre": "Banca y desarrollo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5134",
+     "nombre": "Decisiones de inversión",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5131"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "LA6008",
+     "nombre": "Seminario gerencial énfasis finanzas",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "LA5000"
+      ],
+      [
+       "LA5001"
+      ],
+      [
+       "LA5125"
+      ],
+      [
+       "LA5132"
+      ],
+      [
+       "LA5133"
+      ],
+      [
+       "LA5134"
+      ],
+      [
+       "LA5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,164 @@
+{
+ "id": "1407",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Ingeniería en Producción Industrial",
+ "codigo": "1407",
+ "nombre": "Plan 1407 · LICENCIATURA EN PRODUCCION INDUSTRIAL 1990",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AE5131",
+     "nombre": "Administración financiera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5413",
+     "nombre": "Mercadeo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5509",
+     "nombre": "Proyectos industriales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5703",
+     "nombre": "Electiva iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AE5287",
+     "nombre": "Administración de recursos humanos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5406",
+     "nombre": "Simulación industrial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5508",
+     "nombre": "Administración de calidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5704",
+     "nombre": "Electiva iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI5703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "PI6204",
+     "nombre": "Sistemas modernos de manufactura",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "PI5406"
+      ]
+     ],
+     "correquisitos": [
+      "PI6507"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI6507",
+     "nombre": "Seminario producción industrial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI6512",
+     "nombre": "Seminario de graduación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE5131"
+      ],
+      [
+       "AE5413"
+      ],
+      [
+       "PI5406"
+      ],
+      [
+       "PI5508"
+      ],
+      [
+       "PI5509"
+      ],
+      [
+       "PI5704"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "PI6802",
+     "nombre": "Trabajo de graduación",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "PI6512"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

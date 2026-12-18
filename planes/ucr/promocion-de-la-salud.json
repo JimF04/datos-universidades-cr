@@ -1,0 +1,661 @@
+{
+ "id": "promocion-de-la-salud",
+ "universidad": "UCR",
+ "carrera": "Promoción de la Salud",
+ "nombre": "Plan 1",
+ "codigo": "510502",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Salud/Promocion_de_la_Salud/510502-1.pdf",
+ "pdf": "promocion-de-la-salud.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Salud/Promocion_de_la_Salud/510502-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SA0009",
+     "nombre": "Proyecto formativo: salud y sus determinantes",
+     "creditos": 9,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de idioma",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SA0010",
+     "nombre": "Proyecto formativo: campo de la salud pública",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "SA0009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0125",
+     "nombre": "Matemática elemental",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SA0011",
+     "nombre": "Proyecto formativo: promoción de la salud i",
+     "creditos": 9,
+     "requisitos": [
+      [
+       "SA0010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo i2/",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de idioma ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "XS0341",
+     "nombre": "Estadística 1 para ciencias sociales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SA0012",
+     "nombre": "Proyecto formativo: promoción de la salud ii",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "SA0011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0025",
+     "nombre": "Proyecto formativo: investigación integrada en promoción de",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "XS0341"
+      ],
+      [
+       "SA0011"
+      ]
+     ],
+     "correquisitos": [
+      "SA0012"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "SA0015",
+     "nombre": "Proyecto formativo: educación para la salud i",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "SA0012"
+      ],
+      [
+       "SA0025"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0026",
+     "nombre": "Proyecto formativo: investigación integrada en promoción de",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "SA0012"
+      ],
+      [
+       "SA0025"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0013",
+     "nombre": "Proyecto formativo: políticas sociales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "SA0012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "SA0016",
+     "nombre": "Proyecto formativo: servicios de salud",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "SA0013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0017",
+     "nombre": "Proyecto formativo: epidemiología de las inequidades en salud",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "SA0026"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0018",
+     "nombre": "Proyecto formativo: educación para la salud ii",
+     "creditos": 9,
+     "requisitos": [
+      [
+       "SA0015"
+      ],
+      [
+       "SA0026"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "SA0027",
+     "nombre": "Proyecto formativo: estrategias de salud inclusivas y",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "SA0016"
+      ],
+      [
+       "SA0017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0028",
+     "nombre": "Proyecto formativo: promoción de la salud y desarrollo",
+     "creditos": 9,
+     "requisitos": [
+      [
+       "SA0018"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0029",
+     "nombre": "Proyecto formativo: promoción de la salud y desarrollo",
+     "creditos": 9,
+     "requisitos": [
+      [
+       "SA0028"
+      ]
+     ],
+     "correquisitos": [
+      "SA0030"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0030",
+     "nombre": "Proyecto formativo: salud ambiental",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [
+      "SA0029"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "SA0031",
+     "nombre": "Planificación y evaluación de planes, programas y proyectos",
+     "creditos": 8,
+     "requisitos": [],
+     "correquisitos": [
+      "SA0032"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0032",
+     "nombre": "Destrezas gerenciales en promoción de la salud i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "SA0031"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0033",
+     "nombre": "Organización y desarrollo de la promoción de la salud como",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "SA0032"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0034",
+     "nombre": "Taller de investigación i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SA0025"
+      ],
+      [
+       "SA0026"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "SA0035",
+     "nombre": "Planificación y evaluación de planes, programas y proyectos",
+     "creditos": 9,
+     "requisitos": [
+      [
+       "SA0031"
+      ]
+     ],
+     "correquisitos": [
+      "SA0036"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0036",
+     "nombre": "Destrezas gerenciales en promoción de la salud ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "SA0032"
+      ]
+     ],
+     "correquisitos": [
+      "SA0035"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0037",
+     "nombre": "Organización y desarrollo de la promoción de la salud como",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "SA0033"
+      ]
+     ],
+     "correquisitos": [
+      "SA0036"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA0038",
+     "nombre": "Taller de investigación ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SA0034"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Servicio público ii",
+   "cursos": [
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en ingles i (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1031",
+     "nombre": "Inglés intensivo i (oral)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2003",
+     "nombre": "Francés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2030",
+     "nombre": "Comprensión de lectura en francés i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2031",
+     "nombre": "Francés básico oral",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3001",
+     "nombre": "Alemán básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3002",
+     "nombre": "Alemán básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM3001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3030",
+     "nombre": "Alemán intensivo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4001",
+     "nombre": "Italiano básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4002",
+     "nombre": "Italiano básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM4001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4030",
+     "nombre": "Italiano intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5001",
+     "nombre": "Portugués básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5030",
+     "nombre": "Portugués intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA9500",
+     "nombre": "Investigación dirigida i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA9501",
+     "nombre": "Investigación dirigida ii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA9502",
+     "nombre": "Investigación dirigida iii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA9600",
+     "nombre": "Seminario de graduación i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA9601",
+     "nombre": "Seminario de graduación ii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA9602",
+     "nombre": "Seminario de graduación iii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA9700",
+     "nombre": "Práctica dirigida i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA9701",
+     "nombre": "Práctica dirigida ii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SA9702",
+     "nombre": "Práctica dirigida iii",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "2b5f5f679342"
+}

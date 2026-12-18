@@ -1,0 +1,543 @@
+{
+ "id": "gestion-integral-del-recurso-hidrico",
+ "universidad": "UCR",
+ "carrera": "Gestión Integral del Recurso Hídrico",
+ "nombre": "Plan 1",
+ "codigo": "600127-1",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://portal.so.ucr.ac.cr/sites/default/files/planes/Malla_cursos%202025_GIRH.pdf",
+ "pdf": "gestion-integral-del-recurso-hidrico.pdf",
+ "pdfOficial": "https://portal.so.ucr.ac.cr/sites/default/files/planes/Malla_cursos%202025_GIRH.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FS0103",
+     "nombre": "Física para ciencias de la vida i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0001",
+     "nombre": "Calidad del agua: aspectos químicos, físicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "GH0002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0002",
+     "nombre": "Laboratorio de calidad del agua",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "GH0001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0125",
+     "nombre": "Matemática elemental",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OG1107",
+     "nombre": "Fundamentos de cartografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "GH0003",
+     "nombre": "Elementos de hidráulica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0103"
+      ],
+      [
+       "MA0125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0004",
+     "nombre": "Introducción a la gestión integral del recu",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0005",
+     "nombre": "Derecho del desarrollo sutentable en la g",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "GH0006",
+     "nombre": "Fundamentos de hidrología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0023",
+     "nombre": "Sistemas de información geográfica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "OG1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OG1221",
+     "nombre": "Climatología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "OG1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP1",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0341",
+     "nombre": "Estadística i para ciencias sociales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "GH0009",
+     "nombre": "Organización y participación comunitaria",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0010",
+     "nombre": "Economía y ecología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0006"
+      ],
+      [
+       "MA0125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0011",
+     "nombre": "Principios de administración para empresas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0005"
+      ]
+     ],
+     "correquisitos": [
+      "GH0010"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0012",
+     "nombre": "Gestión integral del recurso hídrico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GH0004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OG1220",
+     "nombre": "Principios geofísicos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "OG1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "GH0007",
+     "nombre": "Saneamiento del agua",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0001"
+      ],
+      [
+       "GH0005"
+      ],
+      [
+       "GH0006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0013",
+     "nombre": "Introducción a las aguas subterraneas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0006"
+      ],
+      [
+       "OG1220"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0014",
+     "nombre": "Intervención y capacitación ciudadana en e",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0015",
+     "nombre": "Metodología de la investigación para mane",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0016",
+     "nombre": "Economía del recurso hídrico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OG1401",
+     "nombre": "Geografía ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OG1220"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "AT1109",
+     "nombre": "Introducción a la antropología",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "GH0017",
+     "nombre": "Gestión de cuencas hidrográficas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GH0012"
+      ],
+      [
+       "GH0016"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0018",
+     "nombre": "Hidrotecnología y equipamiento",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0020",
+     "nombre": "Resolución de conflictos hídricos y ambien",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "GH0008",
+     "nombre": "Riego y avenamiento",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0003"
+      ],
+      [
+       "GH0005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0019",
+     "nombre": "Gobernabilidad y enfoque comunitario",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0021",
+     "nombre": "Gestión de aguas subterraneas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0013"
+      ],
+      [
+       "GH0017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0022",
+     "nombre": "Tecnología de aprovechamiento y uso del a",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0018"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0024",
+     "nombre": "Tratamiento de desechos en el recurso híd",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0027",
+     "nombre": "Redacción de informes científicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "GH0025",
+     "nombre": "Práctica profesional supervisada",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "GH0020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0026",
+     "nombre": "Ordenamiento teriitorial en el manejo del",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0023"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0028",
+     "nombre": "Evaluación del impacto ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0017"
+      ],
+      [
+       "GH0024"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GH0029",
+     "nombre": "Salubridad del agua",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GH0021"
+      ],
+      [
+       "GH0024"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "0f317949af6f"
+}

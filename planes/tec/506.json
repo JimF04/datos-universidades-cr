@@ -1,0 +1,169 @@
+{
+ "id": "506",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Ingeniería en Construcción",
+ "codigo": "506",
+ "nombre": "Plan 506 · LICENCIATURA EN INGENIERIA EN CONSTRUCCION",
+ "grado": "Licenciatura",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "AE5115",
+     "nombre": "Gerencia financiera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "CO5021",
+     "nombre": "Aspectos técnicos y administrativos en la tramitación de proyectos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "CO5031",
+     "nombre": "Administración de empresas constructoras",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "AE5414",
+     "nombre": "Mercadeo aplicado a la industria de la construcción",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "CO5051",
+     "nombre": "Control de costos de construcción",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "CO5012",
+     "nombre": "Diseño de procesos constructivos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "CO5022",
+     "nombre": "Procesos constructivos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "CO5032",
+     "nombre": "Construcción de pavimentos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "CO5014",
+     "nombre": "Análisis estructural",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 10",
+   "cursos": [
+    {
+     "sigla": "CO5023",
+     "nombre": "Estructuras temporales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 11",
+   "cursos": [
+    {
+     "sigla": "CO5054",
+     "nombre": "Seminario de proyecto de graduación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 12",
+   "cursos": [
+    {
+     "sigla": "CO5055",
+     "nombre": "Proyecto de graduación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

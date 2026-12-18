@@ -1,0 +1,272 @@
+{
+ "id": "1900",
+ "universidad": "TEC",
+ "carrera": "Gestión de Turismo Sostenible",
+ "codigo": "1900",
+ "nombre": "Plan 1900 · GESTION DEL TURISMO SOSTENIBLE",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3410",
+     "nombre": "Ecología y problemática ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3306",
+     "nombre": "Gestión de calidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "TS1200",
+     "nombre": "Desarrollo humano sostenible",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AE5111",
+     "nombre": "Contabilidad y finanzas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "TS1100",
+     "nombre": "Gestión ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI3410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TS1201",
+     "nombre": "Turismo y sociedad",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TS1200"
+      ]
+     ],
+     "correquisitos": [
+      "TS1202",
+      "TS1300"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TS1202",
+     "nombre": "Equidad y participación social",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TS1200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TS1300",
+     "nombre": "Planificación del turismo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AE3414",
+     "nombre": "Fundamentos de mercadeo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE5111"
+      ]
+     ],
+     "correquisitos": [
+      "TS2301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI2202",
+     "nombre": "Inglés para turismo sostenible",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO4604",
+     "nombre": "Seguridad y salud ocupacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TS2203",
+     "nombre": "Identidad y patrimonio cultural de costa rica",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TS2301",
+     "nombre": "Formulación y evaluación de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TS1300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "TS2202",
+     "nombre": "Práctica de especialidad",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "TS2301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TS2204",
+     "nombre": "Sociología del turismo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TS1201"
+      ],
+      [
+       "TS2203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

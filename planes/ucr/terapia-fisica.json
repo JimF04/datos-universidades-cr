@@ -1,0 +1,827 @@
+{
+ "id": "terapia-fisica",
+ "universidad": "UCR",
+ "carrera": "Terapia Física",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Salud/Terapia_Fisica/510407-2.pdf",
+ "pdf": "terapia-fisica.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Salud/Terapia_Fisica/510407-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "QU0114",
+     "nombre": "Química general intensiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0115"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0115",
+     "nombre": "Laboratorio de química general intensiva",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MN0105",
+     "nombre": "Anatomía humana",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0130",
+     "nombre": "Introducción a la fisioterapia",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0131",
+     "nombre": "Fundamentos de los agentes físicos y",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MN0107",
+     "nombre": "Anatomía neuromusculoesquelética integral",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MN0105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0210",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0114",
+       "QU0102"
+      ],
+      [
+       "QU0115",
+       "QU0103"
+      ]
+     ],
+     "correquisitos": [
+      "QU0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0211",
+     "nombre": "Laboratorio de fundamentos de química orgánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0114",
+       "QU0102"
+      ],
+      [
+       "QU0115",
+       "QU0103"
+      ]
+     ],
+     "correquisitos": [
+      "QU0210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0133",
+     "nombre": "Biomecánica clínica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MN0107",
+       "TF0131"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MF0140",
+     "nombre": "Elementos de fisiología humana",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MN0205",
+       "MN0105"
+      ],
+      [
+       "QU0110"
+      ],
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ST0101",
+     "nombre": "Métodos y técnicas de investigación i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ST0104",
+     "nombre": "Sistemas de atención en salud",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0106",
+     "nombre": "Gestión de rehabilitación comunitaria",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "ST0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0134",
+     "nombre": "Biomecánica aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TF0132",
+       "MN0107"
+      ],
+      [
+       "TF0133",
+       "TF0126"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MF0103",
+     "nombre": "Neuroanatomofisiología",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MF0140"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0207",
+     "nombre": "Bioquímica para fisioterapia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ],
+      [
+       "QU0210",
+       "B0106"
+      ],
+      [
+       "QU0211",
+       "B0107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ST0102",
+     "nombre": "Métodos y técnicas de investigación ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ST0101",
+       "ME1034",
+       "MT0243"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0135",
+     "nombre": "Técnicas de evaluación fisioterapéutica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TF0134",
+       "TF0126"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0136",
+     "nombre": "Entidades nosológicas i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MN0107"
+      ],
+      [
+       "TF0130"
+      ]
+     ],
+     "correquisitos": [
+      "MF0140"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "MF0160",
+     "nombre": "Fisiología del ejercicio",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MF0140",
+       "MF0103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ST0111",
+     "nombre": "Educación y comunicación en salud",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TF0106",
+       "ST0104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0123",
+     "nombre": "Agentes electrofísicos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TF0124",
+       "TF0134"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0124",
+     "nombre": "Agentes electrofísicos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TF0161",
+       "TF0135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0137",
+     "nombre": "Entidades nosológicas ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TF0136"
+      ]
+     ],
+     "correquisitos": [
+      "MF0103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0139",
+     "nombre": "Terapéutica por el ejercicio i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TF0135"
+      ]
+     ],
+     "correquisitos": [
+      "TF0137"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "TF0112",
+     "nombre": "Psicología aplicada a fisioterapia",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TF0158",
+       "TF0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0138",
+     "nombre": "Entidades nosológicas iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TF0137",
+       "TF0113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0140",
+     "nombre": "Terapéutica por el ejercicio ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TF0139",
+       "TF0117"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0141",
+     "nombre": "Neurodesarrollo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TF0135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0142",
+     "nombre": "Recursos diagnósticos y terapéuticos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TF0139",
+       "TF0117"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0144",
+     "nombre": "Práctica clínica i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TF0123"
+      ],
+      [
+       "TF0124"
+      ],
+      [
+       "TF0137",
+       "TF0113"
+      ],
+      [
+       "TF0139",
+       "TF0117"
+      ],
+      [
+       "MF0160"
+      ]
+     ],
+     "correquisitos": [
+      "TF0140",
+      "TF0142"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ST0110",
+     "nombre": "Registros, información y calidad de los servicios",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ST0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "ST0103",
+     "nombre": "Introducción a la epidemiología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ST0102",
+       "MT0224"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0143",
+     "nombre": "Terapia física aplicada",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TF0140",
+       "TF0111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0145",
+     "nombre": "Práctica clínica ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TF0140",
+       "TF0111"
+      ],
+      [
+       "TF0142"
+      ],
+      [
+       "EE0104"
+      ],
+      [
+       "TF0144",
+       "TF0117"
+      ]
+     ],
+     "correquisitos": [
+      "TF0143",
+      "TF0151"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0147",
+     "nombre": "Práctica comunitaria i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ST0111",
+       "TF0109"
+      ],
+      [
+       "TF0140"
+      ],
+      [
+       "TF0111"
+      ],
+      [
+       "TF0144"
+      ],
+      [
+       "MF0160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0151",
+     "nombre": "Órtesis",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TF0140",
+       "TF0111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0153",
+     "nombre": "Investigación en terapia física i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ST0110"
+      ]
+     ],
+     "correquisitos": [
+      "ST0103"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "TF0118",
+     "nombre": "Legislación aplicada a terapia física",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0146",
+     "nombre": "Experiencia práctica iii a",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "TF0180",
+       "TF0143"
+      ],
+      [
+       "TF0182",
+       "TF0145"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0148",
+     "nombre": "Experiencia práctica iii b",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TF0183",
+       "TF0147"
+      ]
+     ],
+     "correquisitos": [
+      "TF0146"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0152",
+     "nombre": "Prótesis",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TF0151",
+       "TF0107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0154",
+     "nombre": "Investigación en terapia física ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TF0153"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "TF0103",
+     "nombre": "Áreas específicas de intervención fisioterapéutica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TF0146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0128",
+     "nombre": "Taller de graduación en terapia física i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "TF0154"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0149",
+     "nombre": "Experiencia práctica iv a",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "TF0146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0155",
+     "nombre": "Gestión de servicios de fisioterapia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TF0182",
+       "TF0145"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "TF0101",
+     "nombre": "Políticas públicas de salud y rehabilitación integral",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TF0118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0150",
+     "nombre": "Experiencia práctica iv b",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TF0148"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0156",
+     "nombre": "Fundamentos de proyectos sociales en salud",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "TF0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TF0157",
+     "nombre": "Taller de graduación en terapia física ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "TF0128"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "8a25f511f350"
+}

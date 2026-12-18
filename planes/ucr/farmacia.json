@@ -1,0 +1,1776 @@
+{
+ "id": "farmacia",
+ "universidad": "UCR",
+ "carrera": "Farmacia",
+ "nombre": "Plan 2",
+ "codigo": "520101-2",
+ "grado": "Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Salud/Odontologia/520101-2.pdf",
+ "pdf": "farmacia.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Salud/Odontologia/520101-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "QU0114",
+     "nombre": "Química general intensiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0115"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0115",
+     "nombre": "Laboratorio de química general intensiva",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0125",
+     "nombre": "Matemática elemental",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0106",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0107",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FS0121",
+     "nombre": "Fundamentos de física",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MN0220",
+     "nombre": "Anatomía macroscópica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0210",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ],
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0211",
+     "nombre": "Laboratorio de fundamentos de química orgánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ],
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0221",
+     "nombre": "Innovación y emprendimiento en odontología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "F5011",
+     "nombre": "Ética profesional para odontología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MN0116",
+     "nombre": "Histología",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MN0220"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0235",
+     "nombre": "Fundamentos de bioestadística",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O2000",
+     "nombre": "Anatomía dental descriptiva y funcional i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MN0220"
+      ],
+      [
+       "FS0121"
+      ]
+     ],
+     "correquisitos": [
+      "O0222"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0310",
+     "nombre": "Bioquímica dental",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0210"
+      ],
+      [
+       "QU0211"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0222",
+     "nombre": "Infectología para odontología",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "B0106"
+      ],
+      [
+       "B0107"
+      ]
+     ],
+     "correquisitos": [
+      "O0224",
+      "O2000"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0224",
+     "nombre": "Introducción a la clínica y salud ocupacional",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0221"
+      ]
+     ],
+     "correquisitos": [
+      "F5011",
+      "O0222"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MN0100",
+     "nombre": "Anatomía, cabeza y cuello",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MN0220"
+      ]
+     ],
+     "correquisitos": [
+      "O0223"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0223",
+     "nombre": "Anatomía dental descriptiva y funcional ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O2000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O3009",
+     "nombre": "Patología general",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MN0116"
+      ]
+     ],
+     "correquisitos": [
+      "MN0100"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0441",
+     "nombre": "Epidemiología y ecología del biofilme dental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0235"
+      ],
+      [
+       "MA0125"
+      ],
+      [
+       "O0222"
+      ],
+      [
+       "O2000"
+      ],
+      [
+       "O0224"
+      ]
+     ],
+     "correquisitos": [
+      "MF1000"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O3013",
+     "nombre": "Radiología y radioprotección",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0224"
+      ],
+      [
+       "MN0220"
+      ]
+     ],
+     "correquisitos": [
+      "MN0100",
+      "O0223"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MF1000",
+     "nombre": "Fisiología humana",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "MQ0310+MQ0332+MQ0335"
+      ],
+      [
+       "MQ0330+MQ0331"
+      ],
+      [
+       "MQ0203+MQ0204",
+       "MQ0208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "O0440",
+     "nombre": "Fundamentos de bio-materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MQ0310"
+      ],
+      [
+       "O0223"
+      ]
+     ],
+     "correquisitos": [
+      "O0248",
+      "O0269"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O3015",
+     "nombre": "Anestesia",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MN0100"
+      ],
+      [
+       "O0223"
+      ]
+     ],
+     "correquisitos": [
+      "FR0414",
+      "O0247"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0261",
+     "nombre": "Interpretación radiológica oral y maxilofacial",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O3013"
+      ],
+      [
+       "MN0100"
+      ]
+     ],
+     "correquisitos": [
+      "O0247",
+      "O0248"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0247",
+     "nombre": "Principios de ciencias diagnósticas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MN0100"
+      ],
+      [
+       "O0222"
+      ],
+      [
+       "MF1000"
+      ]
+     ],
+     "correquisitos": [
+      "O0261",
+      "O0248"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0248",
+     "nombre": "Epidemiología, ecología y atención de la caries dental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "O0441"
+      ]
+     ],
+     "correquisitos": [
+      "O0261",
+      "O0247",
+      "O0440",
+      "O0269"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FR0414",
+     "nombre": "Farmacología para odontología i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MF1000"
+      ],
+      [
+       "O0222"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0269",
+     "nombre": "Restaurativa operatoria i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "O0223"
+      ],
+      [
+       "O3013"
+      ]
+     ],
+     "correquisitos": [
+      "O0248",
+      "O0261",
+      "O0440"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0225",
+     "nombre": "Oclusión dental",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MF1000"
+      ],
+      [
+       "O0440"
+      ],
+      [
+       "O0223"
+      ]
+     ],
+     "correquisitos": [
+      "O0270",
+      "O3002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0226",
+     "nombre": "Patología oral i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0261"
+      ],
+      [
+       "O0247"
+      ]
+     ],
+     "correquisitos": [
+      "O0249",
+      "O3002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0249",
+     "nombre": "Exodoncia",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0261"
+      ],
+      [
+       "O0247"
+      ],
+      [
+       "O3015"
+      ],
+      [
+       "FR0414"
+      ]
+     ],
+     "correquisitos": [
+      "FR0415",
+      "O0226",
+      "O0262"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0270",
+     "nombre": "Restaurativa operatoria ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "O0261"
+      ],
+      [
+       "O0440"
+      ],
+      [
+       "O0248"
+      ],
+      [
+       "O0269"
+      ]
+     ],
+     "correquisitos": [
+      "O0225"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O3002",
+     "nombre": "Crecimiento y desarrollo craneofacial, de la dentición y la oclusión",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MN0100"
+      ]
+     ],
+     "correquisitos": [
+      "O0225",
+      "O0226"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FR0415",
+     "nombre": "Farmacología para odontología ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FR0414"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0239",
+     "nombre": "Abordaje comunitario y epidemiológico de las enfermedades bucales",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0248"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0262",
+     "nombre": "Manejo de emergencias médicas en odontología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FR0414"
+      ],
+      [
+       "O0247"
+      ]
+     ],
+     "correquisitos": [
+      "FR0415",
+      "O0249"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "O0250",
+     "nombre": "Clínica introductoria de exodoncia i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FR0415"
+      ],
+      [
+       "O0226"
+      ],
+      [
+       "O0249"
+      ],
+      [
+       "O0262"
+      ]
+     ],
+     "correquisitos": [
+      "O0319",
+      "O4019"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O4008",
+     "nombre": "Odontopediatría i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O3002"
+      ],
+      [
+       "O0270+O0360"
+      ]
+     ],
+     "correquisitos": [
+      "O4013"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0233",
+     "nombre": "Periodoncia i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O0226"
+      ],
+      [
+       "O0262"
+      ]
+     ],
+     "correquisitos": [
+      "O4019"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0252",
+     "nombre": "Endodoncia i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O0270+O0360"
+      ]
+     ],
+     "correquisitos": [
+      "O0271",
+      "O0330",
+      "O0331"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O4013",
+     "nombre": "Principios de ortodoncia interceptiva",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O3002"
+      ]
+     ],
+     "correquisitos": [
+      "O4008"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O4019",
+     "nombre": "Principios de medicina",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0226"
+      ],
+      [
+       "FR0415"
+      ]
+     ],
+     "correquisitos": [
+      "O0233",
+      "O0250",
+      "O0319",
+      "O0271"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0330",
+     "nombre": "Prótesis total y parcial removible i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "O0225"
+      ],
+      [
+       "O0270+O0360"
+      ]
+     ],
+     "correquisitos": [
+      "O0331",
+      "O0252"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0331",
+     "nombre": "Prótesis fija i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O0225"
+      ],
+      [
+       "O0270+O0360"
+      ]
+     ],
+     "correquisitos": [
+      "O0330",
+      "O0252"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0319",
+     "nombre": "Clínica introductoria de operatoria i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0270+O0360"
+      ],
+      [
+       "O0225"
+      ],
+      [
+       "FR0415"
+      ],
+      [
+       "O0262"
+      ]
+     ],
+     "correquisitos": [
+      "O0252",
+      "O0250",
+      "O4019"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0445",
+     "nombre": "Proceso salud-enfermedad oral en la niñez y adolescencia",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0239"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0271",
+     "nombre": "Dolor orofacial",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FR0415"
+      ],
+      [
+       "O0226"
+      ],
+      [
+       "O0262"
+      ]
+     ],
+     "correquisitos": [
+      "O0252",
+      "O4019"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "O4000",
+     "nombre": "Cirugía oral i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0250"
+      ]
+     ],
+     "correquisitos": [
+      "O0255",
+      "O0251"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0254",
+     "nombre": "Periodoncia ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O0233"
+      ],
+      [
+       "O4019"
+      ]
+     ],
+     "correquisitos": [
+      "O0255"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0255",
+     "nombre": "Medicina oral",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O4019"
+      ]
+     ],
+     "correquisitos": [
+      "O0251",
+      "O0254",
+      "O4000"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O4009",
+     "nombre": "Odontopediatría ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O4008"
+      ]
+     ],
+     "correquisitos": [
+      "O4025",
+      "O4026"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O4025",
+     "nombre": "Manejo de problemas clínicos en ortodoncia interceptiva",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O4013"
+      ]
+     ],
+     "correquisitos": [
+      "O4009",
+      "O4026",
+      "O0272"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O4026",
+     "nombre": "Taller de ortodoncia",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O4013"
+      ]
+     ],
+     "correquisitos": [
+      "O4009",
+      "O4025"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0251",
+     "nombre": "Clínica introductoria de exodoncia ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0250"
+      ]
+     ],
+     "correquisitos": [
+      "O4000",
+      "O0255",
+      "O0230"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0230",
+     "nombre": "Clínica introductoria de operatoria ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0319"
+      ]
+     ],
+     "correquisitos": [
+      "O0272",
+      "O0251"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0259",
+     "nombre": "Prótesis total y parcial removible ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O0331"
+      ],
+      [
+       "O0330"
+      ]
+     ],
+     "correquisitos": [
+      "O0260",
+      "O0253"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0260",
+     "nombre": "Prótesis fija ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "O0330"
+      ],
+      [
+       "O0331"
+      ]
+     ],
+     "correquisitos": [
+      "O0259",
+      "O0253"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0253",
+     "nombre": "Endodoncia ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O0252"
+      ]
+     ],
+     "correquisitos": [
+      "O0259",
+      "O0260"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0272",
+     "nombre": "Desórdenes temporomandibulares",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0271"
+      ]
+     ],
+     "correquisitos": [
+      "O0230",
+      "O4025"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX y X ciclos",
+   "cursos": [
+    {
+     "sigla": "O0263",
+     "nombre": "Clínica de odontopediatria y ortodoncia interceptiva",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "O4026"
+      ],
+      [
+       "O4025"
+      ],
+      [
+       "O4009"
+      ],
+      [
+       "O0251"
+      ],
+      [
+       "O0272+O0246"
+      ]
+     ],
+     "correquisitos": [
+      "O0264",
+      "O0265",
+      "O0266",
+      "O0267",
+      "O0268"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0268",
+     "nombre": "Clínica de diagnóstico",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O0255"
+      ],
+      [
+       "O0272+O0246"
+      ]
+     ],
+     "correquisitos": [
+      "O0263",
+      "O0264",
+      "O0265",
+      "O0266",
+      "O0267"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0267",
+     "nombre": "Clínica de periodoncia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "O0254"
+      ],
+      [
+       "O0255"
+      ],
+      [
+       "O4000"
+      ]
+     ],
+     "correquisitos": [
+      "O0263",
+      "O0264",
+      "O0265",
+      "O0266",
+      "O0268"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0266",
+     "nombre": "Clínica de exodoncia y cirugía",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "O0251"
+      ],
+      [
+       "O0255"
+      ],
+      [
+       "O4000"
+      ]
+     ],
+     "correquisitos": [
+      "O0263",
+      "O0264",
+      "O0265",
+      "O0267",
+      "O0268",
+      "O5001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0265",
+     "nombre": "Clínica de ciencias restaurativas",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "O0230"
+      ],
+      [
+       "O0259"
+      ],
+      [
+       "O0260"
+      ]
+     ],
+     "correquisitos": [
+      "O0236",
+      "O0263",
+      "O0264",
+      "O0266",
+      "O0267",
+      "O0268"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0264",
+     "nombre": "Clínica de endodoncia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "O0253"
+      ],
+      [
+       "O0230"
+      ],
+      [
+       "O0259"
+      ],
+      [
+       "O0260"
+      ]
+     ],
+     "correquisitos": [
+      "O0263",
+      "O0265",
+      "O0266",
+      "O0267",
+      "O0268"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "O5001",
+     "nombre": "Cirugía oral ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0255"
+      ],
+      [
+       "O4000"
+      ]
+     ],
+     "correquisitos": [
+      "O0266",
+      "O0268"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0236",
+     "nombre": "Rehabilitación oral",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0259"
+      ],
+      [
+       "O0260"
+      ]
+     ],
+     "correquisitos": [
+      "O0263",
+      "O0264",
+      "O0265",
+      "O0266",
+      "O0267",
+      "O0268"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0256",
+     "nombre": "Métodos de investigación creditos de clinicas anuales",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "XS0235"
+      ],
+      [
+       "O0445"
+      ]
+     ],
+     "correquisitos": [
+      "O0263",
+      "O0264",
+      "O0265",
+      "O0266",
+      "O0267",
+      "O0268"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "O0448",
+     "nombre": "Odontología geriátrica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0255"
+      ],
+      [
+       "O0259"
+      ]
+     ],
+     "correquisitos": [
+      "O0264",
+      "O0265",
+      "O0266",
+      "O0267",
+      "O0268"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0447",
+     "nombre": "Odontología y la persona con discapacidad",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0445"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque optativo 0 créditos /2 créditos de clínicas anuales",
+     "creditos": 13,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Sexto año, ciclo A",
+   "cursos": [
+    {
+     "sigla": "O0446",
+     "nombre": "Administración de servicios odontológicos",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0265"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [
+      "O6010",
+      "O0273"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0258",
+     "nombre": "Patología oral ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O6010",
+     "nombre": "Clínica integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0265"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Bloque optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "O6012",
+     "nombre": "Clínica integral de odontopediatría y ortodoncia interceptiva",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0265"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Sexto año, ciclo B",
+   "cursos": [
+    {
+     "sigla": "O6004",
+     "nombre": "Externado clínico",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0265"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ],
+      [
+       "O0447"
+      ],
+      [
+       "O0448"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Asistir a un acto público de graduación, para ser juramentado y recibir el diploma correspondiente.",
+   "cursos": [
+    {
+     "sigla": "O0246",
+     "nombre": "Desordenes temporomandibulares y dolor",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0236"
+      ]
+     ],
+     "correquisitos": [
+      "O0268"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bloque optativo",
+   "cursos": [
+    {
+     "sigla": "O0281",
+     "nombre": "Clínica de Dolor Orofacial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [
+      "O6010"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0282",
+     "nombre": "Actualización en Imagenología Oral y Maxilofacial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [
+      "O6010"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0283",
+     "nombre": "Abordaje Clínico en Odontología de la Persona con Discapacidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [
+      "O6010"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0284",
+     "nombre": "Abordaje Quirúrgico del Paciente Periodontal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [
+      "O6010"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0285",
+     "nombre": "Seminario de Actualización en Endodoncia",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [
+      "O6010",
+      "O0286"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0286",
+     "nombre": "Actualización en Endodoncia",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [
+      "O6010",
+      "O0285"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0287",
+     "nombre": "Restauraciones Implantoretenidas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [
+      "O6010"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0288",
+     "nombre": "Diseño y Fabricación Digital",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [
+      "O6010"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "O0289",
+     "nombre": "Cirugía Oral y Maxilofacial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "O0263"
+      ],
+      [
+       "O0264"
+      ],
+      [
+       "O0266"
+      ],
+      [
+       "O0267"
+      ],
+      [
+       "O0268"
+      ]
+     ],
+     "correquisitos": [
+      "O6010"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "6d7617683d39"
+}

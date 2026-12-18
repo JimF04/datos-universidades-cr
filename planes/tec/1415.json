@@ -1,0 +1,197 @@
+{
+ "id": "1415",
+ "universidad": "TEC",
+ "carrera": "Maestría en Salud Ocupacional",
+ "codigo": "1415",
+ "nombre": "Plan 1415 · MAESTRIA EN SALUD OCUPACIONAL CENTRADA EN LA INVESTIGACION",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "MS1101",
+     "nombre": "Seminario de investigación en salud ocupacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS1102",
+     "nombre": "Seguridad laboral",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS1103",
+     "nombre": "Fisiología y medicina ocupacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "MS1105",
+     "nombre": "Toxicología ambiental y ocupacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS1201",
+     "nombre": "Optativa i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "MS2212",
+     "nombre": "Tesis i",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "MS1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "MS1109",
+     "nombre": "Ecología y problemática ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS1202",
+     "nombre": "Optativa ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "MS2213",
+     "nombre": "Tesis ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MS2212"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "MS2201",
+     "nombre": "Agentes físicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2202",
+     "nombre": "Control de agentes físicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MS2201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2203",
+     "nombre": "Agentes químicos y biológicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "MS2204",
+     "nombre": "Control de agentes químicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS2203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2205",
+     "nombre": "Evaluación de emisiones industriales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2206",
+     "nombre": "Control de emisiones industriales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MS2205"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "MS2214",
+     "nombre": "Tesis iii",
+     "creditos": 13,
+     "requisitos": [
+      [
+       "MS2213"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,1296 @@
+{
+ "id": "ingenieria-de-alimentos",
+ "universidad": "UCR",
+ "carrera": "Ingeniería de Alimentos",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Agroalimentarias/Ing_Alimentos/910402-1.pdf",
+ "pdf": "ingenieria-de-alimentos.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Agroalimentarias/Ing_Alimentos/910402-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "TA0128",
+     "nombre": "Introducción a la ingeniería de alimentos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0106",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "B0107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0107",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "B0106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0102",
+     "nombre": "Química general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0103",
+     "nombre": "Laboratorio de química general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0102"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2210",
+     "nombre": "Ecuaciones diferenciales aplicadas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0225",
+       "MA0230"
+      ],
+      [
+       "MA1001",
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0250",
+       "MA1001",
+       "MA1210"
+      ],
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA0250",
+       "MA1001",
+       "MA1210"
+      ],
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210",
+      "FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0212",
+     "nombre": "Química orgánica general i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ]
+     ],
+     "correquisitos": [
+      "QU0213"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0213",
+     "nombre": "Laboratorio de química orgánica general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ]
+     ],
+     "correquisitos": [
+      "QU0212"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0215",
+     "nombre": "Estadística para biociencias",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0225",
+       "MA1001O+MA1210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA0350"
+      ],
+      [
+       "MA1002",
+       "MA2210"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0227",
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA0350",
+       "MA1002",
+       "MA2210"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0214",
+     "nombre": "Química orgánica general ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0212"
+      ],
+      [
+       "QU0213"
+      ]
+     ],
+     "correquisitos": [
+      "QU0215"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0215",
+     "nombre": "Laboratorio de química orgánica general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0212"
+      ],
+      [
+       "QU0213"
+      ]
+     ],
+     "correquisitos": [
+      "QU0214"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "TA0130",
+     "nombre": "Interacciones físicas y reología de alimentos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "QU0214"
+      ],
+      [
+       "QU0215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0217",
+     "nombre": "Termodinámica y balances de masa",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ],
+      [
+       "MA1004"
+      ],
+      [
+       "MA2210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0329",
+     "nombre": "Bioquímica para tecnología de alimentos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0214"
+      ],
+      [
+       "QU0215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0200",
+     "nombre": "Química analítica cuantitativa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0102",
+       "QU0114"
+      ],
+      [
+       "QU0103",
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0201",
+     "nombre": "Laboratorio de química analítica cuantitativa i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU0102",
+       "QU0114"
+      ],
+      [
+       "QU0103",
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0200"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0505",
+     "nombre": "Fundamentos de gestión para la ingeniería de alimentos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TA0128"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "TA0216",
+     "nombre": "Fenómenos de transferencia aplicables en ingeniería de alimentos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TA0217"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0302",
+     "nombre": "Química de alimentos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MQ0329"
+      ],
+      [
+       "QU0200"
+      ],
+      [
+       "QU0201"
+      ],
+      [
+       "QU0254"
+      ],
+      [
+       "QU0255"
+      ]
+     ],
+     "correquisitos": [
+      "QU0303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0303",
+     "nombre": "Laboratorio de química de alimentos i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MQ0329"
+      ],
+      [
+       "QU0200"
+      ],
+      [
+       "QU0201"
+      ],
+      [
+       "QU0254"
+      ],
+      [
+       "QU0255"
+      ],
+      [
+       "QU0246"
+      ],
+      [
+       "QU0247"
+      ]
+     ],
+     "correquisitos": [
+      "QU0302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0124",
+     "nombre": "Microbiología del procesamiento de alimentos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "B0106"
+      ],
+      [
+       "B0107"
+      ],
+      [
+       "MQ0329"
+      ]
+     ],
+     "correquisitos": [
+      "TA0125"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0125",
+     "nombre": "Laboratorio de microbiología del procesamiento",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "B0106"
+      ],
+      [
+       "B0107"
+      ],
+      [
+       "MQ0329"
+      ]
+     ],
+     "correquisitos": [
+      "TA0124"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "TA0109",
+     "nombre": "Operaciones unitarias en el procesamiento de alimentos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0107"
+      ],
+      [
+       "TA0108",
+       "TA0216"
+      ],
+      [
+       "TA0130"
+      ]
+     ],
+     "correquisitos": [
+      "TA0110"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0110",
+     "nombre": "Laboratorio de operaciones unitarias en el procesamiento de alimentos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0107"
+      ],
+      [
+       "TA0108",
+       "TA0216"
+      ]
+     ],
+     "correquisitos": [
+      "TA0109"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0129",
+     "nombre": "Aplicaciones estadísticas en la industria alimenaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0215"
+      ],
+      [
+       "QU0302"
+      ],
+      [
+       "TA0124"
+      ],
+      [
+       "TA0216"
+      ]
+     ],
+     "correquisitos": [
+      "TA0109"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0304",
+     "nombre": "Química de alimentos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0302"
+      ],
+      [
+       "QU0303"
+      ]
+     ],
+     "correquisitos": [
+      "QU0313"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0313",
+     "nombre": "Laboratorio de química de alimentos ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU0302"
+      ],
+      [
+       "QU0303"
+      ]
+     ],
+     "correquisitos": [
+      "QU0304"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0126",
+     "nombre": "Microbiología del procesamiento de alimentos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0124"
+      ],
+      [
+       "TA0125"
+      ]
+     ],
+     "correquisitos": [
+      "TA0127"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0127",
+     "nombre": "Laboratorio de microbiología del procesamiento de alimentos ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TA0124"
+      ],
+      [
+       "TA0125"
+      ]
+     ],
+     "correquisitos": [
+      "TA0126"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "TA0503",
+     "nombre": "Gestión de inocuidad y calidad i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TA0124"
+      ],
+      [
+       "TA0125"
+      ],
+      [
+       "TA0109"
+      ],
+      [
+       "TA0110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0111",
+     "nombre": "Operaciones unitarias en el procesamiento de alimentos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0109"
+      ],
+      [
+       "TA0110"
+      ]
+     ],
+     "correquisitos": [
+      "TA0112"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0112",
+     "nombre": "Laboratorio de operaciones unitarias en el procesamiento de alimentos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0109"
+      ],
+      [
+       "TA0110"
+      ]
+     ],
+     "correquisitos": [
+      "TA0111"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0403",
+     "nombre": "Aspectos nutricionales del procesamientos de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MQ0329"
+      ],
+      [
+       "TA0216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0300",
+     "nombre": "Análisis de alimentos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0200+QU0201"
+      ],
+      [
+       "QU0246+QU0247"
+      ]
+     ],
+     "correquisitos": [
+      "QU0301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0301",
+     "nombre": "Laboratorio de análisis de alimentos i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU0200+QU0201"
+      ],
+      [
+       "QU0246+QU0247"
+      ]
+     ],
+     "correquisitos": [
+      "QU0300"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0132",
+     "nombre": "Métodos de investigación en ingeniería de alimentos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TA0129"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "TA0214",
+     "nombre": "Pasantía",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "TA0111"
+      ],
+      [
+       "TA0112"
+      ],
+      [
+       "QU0300"
+      ],
+      [
+       "QU0301"
+      ],
+      [
+       "TA0126"
+      ],
+      [
+       "TA0127"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "TA0504",
+     "nombre": "Gestión de inocuidad y calidad ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0311",
+     "nombre": "Procesos alimentarios i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0111"
+      ],
+      [
+       "TA0112"
+      ]
+     ],
+     "correquisitos": [
+      "TA0312"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0312",
+     "nombre": "Laboratorio de procesos alimentarios i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0111"
+      ],
+      [
+       "TA0112"
+      ]
+     ],
+     "correquisitos": [
+      "TA0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0403",
+     "nombre": "Aspectos nutricionales del procesamientos de alimentos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MQ0329"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0506",
+     "nombre": "Ingeniería de producción en la industria alimentaria i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TA0505"
+      ],
+      [
+       "TA0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0213",
+     "nombre": "Gestión de la innovación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0505"
+      ],
+      [
+       "TA0109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0131",
+     "nombre": "Análisis sensorial de almentos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0302"
+      ],
+      [
+       "QU0303"
+      ],
+      [
+       "TA0129"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "XI ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo opcional",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "TA0507",
+     "nombre": "Ingeniería de producción en la industria alimentaria ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TA0506"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0113",
+     "nombre": "Procesos alimentarios ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0111"
+      ],
+      [
+       "TA0112"
+      ]
+     ],
+     "correquisitos": [
+      "TA0114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0114",
+     "nombre": "Laboratorio de procesos alimentarios ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0111"
+      ],
+      [
+       "TA0112"
+      ]
+     ],
+     "correquisitos": [
+      "TA0113"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0508",
+     "nombre": "Desarrollo de productos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0213"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos de la licenciatura en ingeniería de alimentos",
+   "cursos": [
+    {
+     "sigla": "TA0119",
+     "nombre": "Manejo poscosecha de frutas y vegetales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0133",
+     "nombre": "Aplicaciones estadísticas avanzadas para ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0129"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0210",
+     "nombre": "Temas especiales en tecnología de alimentos i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0211",
+     "nombre": "Temas especiales en tecnología de alimentos ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0212",
+     "nombre": "Temas especiales en tecnología de alimentos iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0215",
+     "nombre": "Análisis químico avanzado de los alimentos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0300"
+      ],
+      [
+       "QU0301"
+      ],
+      [
+       "QU0304"
+      ],
+      [
+       "QU0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0406",
+     "nombre": "Conservación de frutas y hortalizas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MQ0329"
+      ],
+      [
+       "QU0212"
+      ],
+      [
+       "QU0214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0407",
+     "nombre": "Fermentación, deshitratación y fritura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MQ0329"
+      ],
+      [
+       "QU0212"
+      ],
+      [
+       "QU0214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0408",
+     "nombre": "Vida útil y empaque t",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TA0129"
+      ]
+     ],
+     "correquisitos": [
+      "QU0302",
+      "MB0206",
+      "TA0120+TA0121",
+      "TA0124+TA0125"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "En el procesamiento de frutas y hortalizas",
+   "cursos": [
+    {
+     "sigla": "TA0409",
+     "nombre": "Biotecnología y técnicas moleculares: aplicaciones en",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MQ0329"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0134",
+     "nombre": "Alimentos funcionales y compuestos bioactivos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0313"
+      ],
+      [
+       "TA0111"
+      ],
+      [
+       "TA0112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TA0509",
+     "nombre": "Aplicaciones de aditivos en la industria alimentaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0214"
+      ],
+      [
+       "TA0128"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XE0156",
+     "nombre": "Introducción a la economía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "6dcc51b1245e"
+}

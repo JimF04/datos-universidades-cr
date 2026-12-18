@@ -1,0 +1,872 @@
+{
+ "id": "2300",
+ "universidad": "TEC",
+ "carrera": "Unidad Académica de Carrera de Licenciatura en Ingeniería Física",
+ "codigo": "2300",
+ "nombre": "Plan 2300 · LICENCIATURA EN INGENIERIA FISICA",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF1101",
+     "nombre": "Introducción a la ingeniería física",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1106"
+      ],
+      [
+       "IF1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1104",
+     "nombre": "Laboratorio de química básica ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1107",
+     "nombre": "Química básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1104"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CA2125",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1102",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1202",
+     "nombre": "Laboratorio física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [
+      "FI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2101",
+     "nombre": "Dibujo técnico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2106",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF3502",
+     "nombre": "Instrumentación i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "MT2001",
+      "MT2002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2105",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3117",
+     "nombre": "Dinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT2001",
+     "nombre": "Circuitos eléctricos en cc y ca",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT2002",
+     "nombre": "Laboratorio de circuitos de corriente continua y corriente alterna",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [
+      "MT2001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI2610",
+     "nombre": "Probabilidad y estadística i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [
+      "CA2125"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "FI2104",
+     "nombre": "Física general iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1102"
+      ]
+     ],
+     "correquisitos": [
+      "MA2104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF3501",
+     "nombre": "Termodinámica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF3503",
+     "nombre": "Instrumentación ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IF3502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2104",
+     "nombre": "Cálculo superior",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA3106",
+     "nombre": "Métodos numéricos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3612",
+     "nombre": "Probabilidad y estadística ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1103"
+      ],
+      [
+       "PI2610"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "IF3601",
+     "nombre": "Metodología de la investigación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI3612"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF3602",
+     "nombre": "Métodos matemáticos de física e ingeniería i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [
+      "IF3603"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF3603",
+     "nombre": "Óptica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI2104"
+      ]
+     ],
+     "correquisitos": [
+      "IF3604"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF3604",
+     "nombre": "Laboratorio de óptica",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "IF3603"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3108",
+     "nombre": "Mecánica de fluidos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA2105"
+      ],
+      [
+       "MI3117"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5302",
+     "nombre": "Diseño de experimentos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "PI3612"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CS3404",
+     "nombre": "Seminario de ética para la ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IF1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4513",
+     "nombre": "Teoría electromagnética i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FI1102"
+      ],
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF4701",
+     "nombre": "Métodos matemáticos de física e ingeniería ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF3602"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF4702",
+     "nombre": "Física computacional i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA3106"
+      ],
+      [
+       "MI2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF4703",
+     "nombre": "Análisis de incertidumbres",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI5302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF4704",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF4801",
+     "nombre": "Mecánica cuántica para ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF3603"
+      ],
+      [
+       "IF4701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF4802",
+     "nombre": "Laboratorio metrología i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "IF4803"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF4803",
+     "nombre": "Metrología industrial y legal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF4703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF4804",
+     "nombre": "Física computacional ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF4702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT7001",
+     "nombre": "Análisis y simulación de sistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF4701"
+      ],
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "IF5901",
+     "nombre": "Física experimental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF3503"
+      ],
+      [
+       "IF3604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF5902",
+     "nombre": "Física contemporánea",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF5903",
+     "nombre": "Metrología científica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF4803"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF5904",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IF5905",
+     "nombre": "Física de la materia condensada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF4801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF5906",
+     "nombre": "Energía y sus transformaciones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF3501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IF3601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5121",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF3601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IF5108",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "IF5905"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI4802",
+     "nombre": "Administración de proyectos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IF4804"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

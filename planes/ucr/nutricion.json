@@ -1,0 +1,965 @@
+{
+ "id": "nutricion",
+ "universidad": "UCR",
+ "carrera": "Nutrición",
+ "nombre": "Plan 02",
+ "codigo": "510301-02",
+ "grado": "Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Salud/Nutricion/510301-2.pdf",
+ "pdf": "nutricion.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Salud/Nutricion/510301-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "B0106",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "B0107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0107",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "B0106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0125",
+     "nombre": "Matemática elemental",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0114",
+     "nombre": "Química general intensiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0115"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0115",
+     "nombre": "Laboratorio de química general intensiva",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2005",
+     "nombre": "Introducción al campo profesional de la nutrición",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MN0220",
+     "nombre": "Anatomía macroscópica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "B0106"
+      ],
+      [
+       "B0107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0210",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0114+QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0211",
+     "nombre": "Laboratorio de fundamentos de química orgánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0114+QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0215",
+     "nombre": "Estadística para biociencias",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0225",
+       "MA1210"
+      ],
+      [
+       "MA0125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "MQ0335",
+     "nombre": "Bioquímica para nutrición",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "QU0210"
+      ],
+      [
+       "QU0211"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0290",
+     "nombre": "Principios de química de alimentos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "QU0210"
+      ],
+      [
+       "QU0211"
+      ]
+     ],
+     "correquisitos": [
+      "MQ0335",
+      "QU0291"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0291",
+     "nombre": "Laboratorio de principios de química de alimentos",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "MQ0335",
+      "QU0290"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2040",
+     "nombre": "Nutrición humana i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MN0220"
+      ],
+      [
+       "XS0215"
+      ]
+     ],
+     "correquisitos": [
+      "MQ0335"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2041",
+     "nombre": "Alimentación y cultura",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2042",
+     "nombre": "Fundamentos de metodología de investigación aplicada",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "XS0215"
+      ]
+     ],
+     "correquisitos": [
+      "NU2040"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "MB1001",
+     "nombre": "Fundamentos de microbiología para nutrición",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "B0106"
+      ],
+      [
+       "B0107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MF1000",
+     "nombre": "Fisiología humana",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "MQ0335",
+       "MQ0310"
+      ],
+      [
+       "MQ0331",
+       "MQ0203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2010",
+     "nombre": "Alimentos, selección, preparación y conservación i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0290"
+      ],
+      [
+       "QU0291"
+      ]
+     ],
+     "correquisitos": [
+      "MB1001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2011",
+     "nombre": "Fundamentos del comportamiento humano en",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2041"
+      ],
+      [
+       "NU2042"
+      ]
+     ],
+     "correquisitos": [
+      "NU2043"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2043",
+     "nombre": "Nutrición humana ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "NU2040"
+      ],
+      [
+       "MQ0335"
+      ]
+     ],
+     "correquisitos": [
+      "MF1000",
+      "NU2010"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2013",
+     "nombre": "Alimentos, selección, preparación y conservación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "NU2010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2014",
+     "nombre": "Educación nutricional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "NU2011"
+      ]
+     ],
+     "correquisitos": [
+      "NU2044"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2044",
+     "nombre": "Nutrición en el curso de la vida i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "NU2043"
+      ],
+      [
+       "MF1000"
+      ]
+     ],
+     "correquisitos": [
+      "NU2013",
+      "NU2014"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2045",
+     "nombre": "Nutrición y alimentación sostenible",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2041"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2046",
+     "nombre": "Principios de administración y gestión de proyectos en",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "NU2047",
+     "nombre": "Nutrición en el curso de la vida ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "NU2044"
+      ]
+     ],
+     "correquisitos": [
+      "NU2051"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2048",
+     "nombre": "Instalaciones, equipamiento y procesos en servicios de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "NU2013"
+      ],
+      [
+       "NU2045"
+      ],
+      [
+       "NU2046"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2049",
+     "nombre": "Nutrición y salud pública",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2046"
+      ]
+     ],
+     "correquisitos": [
+      "NU2051"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2050",
+     "nombre": "Seguridad alimentaria y nutricional en el ámbito",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2045"
+      ]
+     ],
+     "correquisitos": [
+      "NU2051"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2051",
+     "nombre": "Módulo i: situación alimentaria y nutricional en el ámbito familiar y comunitario",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "NU2014"
+      ],
+      [
+       "NU2041"
+      ],
+      [
+       "NU2044"
+      ],
+      [
+       "NU2046"
+      ]
+     ],
+     "correquisitos": [
+      "NU2047",
+      "NU2049"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "NU2023",
+     "nombre": "Planificación de menús para colectividades",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "NU2048"
+      ]
+     ],
+     "correquisitos": [
+      "NU2025"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2025",
+     "nombre": "Dirección de operaciones en servicios de alimentación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "NU2048"
+      ]
+     ],
+     "correquisitos": [
+      "NU2023",
+      "NU2054"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2035",
+     "nombre": "Educación nutricional grupal y terapéutica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2014"
+      ]
+     ],
+     "correquisitos": [
+      "NU2053",
+      "NU2054"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2052",
+     "nombre": "Nutrición pública",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2049"
+      ],
+      [
+       "NU2050"
+      ]
+     ],
+     "correquisitos": [
+      "NU2054"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2053",
+     "nombre": "Nutrición clínica de la persona adulta y adulta mayor",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "NU2047"
+      ]
+     ],
+     "correquisitos": [
+      "NU2035",
+      "NU2054"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2054",
+     "nombre": "Módulo ii: situación alimentaria y nutricional del menor de edad en el ámbito institucional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "NU2051"
+      ]
+     ],
+     "correquisitos": [
+      "NU2023",
+      "NU2025"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "NU2029",
+     "nombre": "Control de calidad e inocuidad alimentaria",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "NU2025"
+      ]
+     ],
+     "correquisitos": [
+      "NU2058",
+      "NU2059"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2055",
+     "nombre": "Atención nutricional de la persona adulta y adulta",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "NU2053"
+      ]
+     ],
+     "correquisitos": [
+      "NU2057"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2056",
+     "nombre": "Seguridad alimentaria y nutricional en el ámbito",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2050"
+      ],
+      [
+       "NU2052"
+      ]
+     ],
+     "correquisitos": [
+      "NU2059"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2057",
+     "nombre": "Nutrición clínica pediátrica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "NU2053"
+      ]
+     ],
+     "correquisitos": [
+      "NU2055"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2058",
+     "nombre": "Nutrición e industria alimentaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "NU2023"
+      ]
+     ],
+     "correquisitos": [
+      "NU2029"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2059",
+     "nombre": "Módulo iii: situación alimentaria y nutricional de la persona adulta en el ámbito laboral e institucional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "NU2054"
+      ]
+     ],
+     "correquisitos": [
+      "NU2029",
+      "NU2055"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "NU2060",
+     "nombre": "Taller de investigación i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2059"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2061",
+     "nombre": "Práctica en nutrición clínica",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "NU2055"
+      ],
+      [
+       "NU2057"
+      ],
+      [
+       "NU2059"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Práctica electiva i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "NU2062",
+     "nombre": "Taller de investigación ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2060"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2063",
+     "nombre": "Taller de nutrición y emprendimiento",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2059"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Práctica electiva ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de práctica electiva i",
+   "cursos": [
+    {
+     "sigla": "NU2064",
+     "nombre": "Práctica en nutrición pública",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "NU2056"
+      ],
+      [
+       "NU2059"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2065",
+     "nombre": "Práctica en seguridad alimentaria y nutricional",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "NU2056"
+      ],
+      [
+       "NU2059"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de práctica electiva ii",
+   "cursos": [
+    {
+     "sigla": "NU2066",
+     "nombre": "Práctica en industria alimentaria",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "NU2029"
+      ],
+      [
+       "NU2058"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2067",
+     "nombre": "Práctica en industria de la hospitalidad",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "NU2029"
+      ],
+      [
+       "NU2058"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos",
+   "cursos": [
+    {
+     "sigla": "NU1030",
+     "nombre": "Psicología y nutrición",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2053"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU1031",
+     "nombre": "Nutrición deportiva",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2053"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU1034",
+     "nombre": "Tópicos avanzados en alimentación y nutrición",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2068",
+     "nombre": "Tópicos especiales en alimentos y gestión de servicios",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2029"
+      ],
+      [
+       "NU2058"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2069",
+     "nombre": "Nutrición y cáncer",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "NU2055"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "NU2070",
+     "nombre": "Fundamentos de alimentación saludable",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "3f5cd5999f6e"
+}

@@ -1,0 +1,129 @@
+{
+ "id": "219",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Administración de Empresas",
+ "codigo": "219",
+ "nombre": "Plan 219 · LICENCIATURA AE ENFASIS RECURSOS HUMANOS (EGRESADOS) 1988...",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CS5301",
+     "nombre": "Seminario de derecho laboral",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5000",
+     "nombre": "Optativa i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "LA5225",
+     "nombre": "Psicosociología organizacional",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5301",
+     "nombre": "Políticas económicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "LA5001",
+     "nombre": "Optativa ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "LA5226",
+     "nombre": "Planificación desarrollo de recursos humanos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5227",
+     "nombre": "Desarrollo gerencial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5225"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5228",
+     "nombre": "Sistemas de compensación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CS5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "LA6005",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "LA5000"
+      ],
+      [
+       "LA5001"
+      ],
+      [
+       "LA5226"
+      ],
+      [
+       "LA5227"
+      ],
+      [
+       "LA5228"
+      ],
+      [
+       "LA5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

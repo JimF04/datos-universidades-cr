@@ -1,0 +1,1118 @@
+{
+ "id": "contaduria-publica",
+ "universidad": "UCR",
+ "carrera": "Contaduría Pública",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Economicas/Contaduria_Publica/330103-2.pdf",
+ "pdf": "contaduria-publica.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Economicas/Contaduria_Publica/330103-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "DN0101",
+     "nombre": "Introducción a la administración de negocios",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0102",
+     "nombre": "Aplicaciones ofimáticas para la toma de decisiones",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "DN0103",
+     "nombre": "Administración de proyectos y herramientas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0102",
+       "DN0170",
+       "CI0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0104",
+     "nombre": "Elementos fundamentales de legislación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0101",
+       "PC0170"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1021",
+     "nombre": "Cálculo para ciencias económicas i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "PC0200",
+     "nombre": "Contabilidad básica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DN0101",
+       "PC0170",
+       "XE0156"
+      ],
+      [
+       "EC1100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0240",
+     "nombre": "Matemática financiera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0261",
+     "nombre": "Legislación comercial, bancaria y financiera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0104",
+       "DN0380",
+       "PC0260"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0276",
+     "nombre": "Estadística general i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0230"
+      ],
+      [
+       "MA0225",
+       "MA1021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Opcional",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1022",
+     "nombre": "Cálculo para ciencias económicas ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0277",
+     "nombre": "Estadística general ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0276"
+      ],
+      [
+       "MA1022",
+       "MA0230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0202",
+     "nombre": "Contabilidad intermedia i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0200",
+       "DN0160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0260",
+     "nombre": "Legislación laboral",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0261",
+       "DN0380",
+       "PC0171"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0123",
+     "nombre": "Metodología de la investigación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0276"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0340",
+     "nombre": "Administración financiera i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0240",
+       "DN0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0212",
+     "nombre": "Gerencia y liderazgo para contadores",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0101",
+       "PC0170"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0241",
+     "nombre": "Negocios y entorno económico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0261",
+       "PC0170"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0304",
+     "nombre": "Contabilidad intermedia ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0240"
+      ],
+      [
+       "PC0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0320",
+     "nombre": "Auditoría financiera i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0202"
+      ],
+      [
+       "XS0276"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0341",
+     "nombre": "Administración financiera ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0340"
+      ],
+      [
+       "XS0277"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "PC0211",
+     "nombre": "Muestreo aplicado a la auditoría",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0277",
+       "PC0322"
+      ],
+      [
+       "PC0320"
+      ]
+     ],
+     "correquisitos": [
+      "PC0321"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0242",
+     "nombre": "Entorno, gestión y control",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0241"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0305",
+     "nombre": "Contabilizaciones especiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0321",
+     "nombre": "Auditoría financiera ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0320"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0105",
+     "nombre": "Métodos cuantitativos para la toma de decisiones i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0340"
+      ],
+      [
+       "XS0277"
+      ],
+      [
+       "PC0322"
+      ],
+      [
+       "PC0343"
+      ]
+     ],
+     "correquisitos": [
+      "DN0341",
+      "DN0320"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0320",
+     "nombre": "Principios de mercadeo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0200"
+      ],
+      [
+       "XS0276"
+      ]
+     ],
+     "correquisitos": [
+      "DN0105"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "PC0204",
+     "nombre": "Laboratorio de contabilidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0305"
+      ]
+     ],
+     "correquisitos": [
+      "PC0407"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0306",
+     "nombre": "Sistemas de costeo básico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0344",
+     "nombre": "Formulación y evaluación de proyectos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0341",
+       "PC0343"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0407",
+     "nombre": "Contabilidad avanzada i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0305"
+      ]
+     ],
+     "correquisitos": [
+      "PC0204"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0421",
+     "nombre": "Auditoría financiera iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0321"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0462",
+     "nombre": "Legislación tributaria y aduanera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0304"
+      ],
+      [
+       "PC0260"
+      ],
+      [
+       "DN0381"
+      ],
+      [
+       "DN0261"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "PC0205",
+     "nombre": "Contabilidad gubernamental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0407"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0409",
+     "nombre": "Sistemas de costeo gerencial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0410",
+     "nombre": "Contabilidad avanzada ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0407"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0531",
+     "nombre": "Auditoría financiera iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0421"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0110",
+     "nombre": "Métodos cuantitativos para la toma de decisiones ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0105",
+       "PC0490"
+      ]
+     ],
+     "correquisitos": [
+      "PC0344",
+      "DN0442"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0525",
+     "nombre": "Mercadeo de servicios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0320",
+       "PC0250"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "PC0423",
+     "nombre": "Auditoría informática i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0530",
+       "PC0422",
+       "PC0531"
+      ]
+     ],
+     "correquisitos": [
+      "PC0424"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0424",
+     "nombre": "Laboratorio de auditoría informática i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "PC0530",
+       "PC0422",
+       "PC0531"
+      ]
+     ],
+     "correquisitos": [
+      "PC0423"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0425",
+     "nombre": "Control interno y auditorías especiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0530",
+       "PC0422",
+       "PC0531"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0528",
+     "nombre": "Auditoría de gestión i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "PC0421",
+       "PC0422",
+       "PC0531"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0114",
+     "nombre": "Comunicación intercultural de los negocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0409",
+       "DN0113",
+       "DN0546"
+      ],
+      [
+       "PC0583"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "PC0210",
+     "nombre": "Auditoría interna",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0425"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0526",
+     "nombre": "Auditoría informática ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0423"
+      ],
+      [
+       "PC0424"
+      ]
+     ],
+     "correquisitos": [
+      "PC0527"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0527",
+     "nombre": "Laboratorio de auditoría informática ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "PC0423"
+      ],
+      [
+       "PC0424"
+      ]
+     ],
+     "correquisitos": [
+      "PC0526"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0529",
+     "nombre": "Auditoría de gestión ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "PC0528"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0115",
+     "nombre": "Taller de investigación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0113",
+       "DN0114"
+      ],
+      [
+       "DN0546",
+       "PC0583"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos",
+   "cursos": [
+    {
+     "sigla": "DN0113",
+     "nombre": "Administración mediada por tecnologías",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0112",
+       "DN0496"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0117",
+     "nombre": "Derivados financieros",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0108",
+       "DN0443"
+      ],
+      [
+       "DN0444"
+      ],
+      [
+       "PC0344",
+       "PC0411"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0118",
+     "nombre": "Mentoring and coaching",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0304",
+       "PC0409"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0119",
+     "nombre": "Formulación y evaluación de proyectos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0344",
+       "DN0546"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0121",
+     "nombre": "Gerencia de riesgo y gestión aseguradora",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0344"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0122",
+     "nombre": "Valoraciones, fusiones y adquisiciones de empresas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0344"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0171",
+     "nombre": "Gestión sostenible de empresas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0405",
+       "PC0409"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN0508",
+     "nombre": "Seminario integrado de alta gerencia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0423",
+       "PC0409"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DN2302",
+     "nombre": "Inteligencia emocional en el trabajo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0304",
+       "DN0525"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0168",
+     "nombre": "Auditoría forense",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0531"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0169",
+     "nombre": "Legislación sobre comercio internacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0462"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0206",
+     "nombre": "Contabilidad para pymes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0410"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0207",
+     "nombre": "Contabilidad administrativa para producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0409"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0208",
+     "nombre": "Costos avanzados",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0409"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0209",
+     "nombre": "Auditoría fiscal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0531"
+      ],
+      [
+       "PC0462"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0213",
+     "nombre": "Temas avanzados en tecnologías de la información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0352",
+     "nombre": "Comercio internacional 3 t",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PC0344"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos opcionales",
+   "cursos": [
+    {
+     "sigla": "LM0601",
+     "nombre": "Inglés para administración de negocios i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DN0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0602",
+     "nombre": "Inglés para administración de negocios ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0603",
+     "nombre": "Inglés para administración de negocios iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0602"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0604",
+     "nombre": "Inglés para administración de negocios iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0603"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "b1248b78fc60"
+}

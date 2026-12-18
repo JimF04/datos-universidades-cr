@@ -1,0 +1,610 @@
+{
+ "id": "13601",
+ "universidad": "UNA",
+ "carrera": "Administración",
+ "nombre": "Bachillerato en Administración",
+ "codigo": "BA-ADMINI 2024-10",
+ "grado": "Bachillerato y Licenciatura y Especialidad",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13601",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13601/BACH_ADMINISTRACION.pdf?sequence=10&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ETA400",
+     "nombre": "Administración General",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA401",
+     "nombre": "Introducción a la Investigación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ETA402",
+     "nombre": "Administración y Sustentabilidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETE403",
+     "nombre": "Finanzas Empresariales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo III",
+   "cursos": [
+    {
+     "sigla": "ETA404",
+     "nombre": "Análisis de Procesos Administrativos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA405",
+     "nombre": "Contabilidad General",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA406",
+     "nombre": "Gestión del Talento Humano",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA407",
+     "nombre": "Estadística Descriptiva aplicada a la Administración",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo IV",
+   "cursos": [
+    {
+     "sigla": "ETA408",
+     "nombre": "Gestión de la Productividad y Calidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA409",
+     "nombre": "Contabilidad Intermedia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA410",
+     "nombre": "Clasificación y Valoración de Puestos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA411",
+     "nombre": "Estadística Inferencial aplicada a la Administración",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA412",
+     "nombre": "Mercadeo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA413",
+     "nombre": "Legislación Empresarial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo V",
+   "cursos": [
+    {
+     "sigla": "ETA414",
+     "nombre": "Gestión de la Cadena de Abastecimiento",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA415",
+     "nombre": "Contabilidad Avanzada",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA416",
+     "nombre": "Evaluación del Desempeño",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA417",
+     "nombre": "Análisis del Entorno Microeconómico Organizacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA418",
+     "nombre": "Estrategias de Mercadeo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA419",
+     "nombre": "Legislación Laboral",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo VI",
+   "cursos": [
+    {
+     "sigla": "ETA420",
+     "nombre": "Planificación Estratégica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA421",
+     "nombre": "Introducción a la Ingeniería Contable",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA422",
+     "nombre": "Reclutamiento y Selección del Talento Humano",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA423",
+     "nombre": "Análisis del Entorno Macroeconómico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA424",
+     "nombre": "Investigación de Mercados",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA425",
+     "nombre": "Normativa de Intermediación Financiera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo VII",
+   "cursos": [
+    {
+     "sigla": "ETA426",
+     "nombre": "Seminario: Actualidad de la Administración",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA427",
+     "nombre": "Emprendimiento e Innovación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA428",
+     "nombre": "Estrategias de Capacitación y Desarrollo del Talento Humano",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA429",
+     "nombre": "Seminario de Investigación para la Administración",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "ETA430",
+     "nombre": "Elaboración y Evaluación de Proyectos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA431",
+     "nombre": "Ciencia de Datos Aplicada a la Administración",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ETA432",
+     "nombre": "Práctica Profesional Supervisada",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "especialidad-en-gestion-financiera",
+   "nombre": "Especialidad en Gestión Financiera",
+   "grupo": "continuacion",
+   "grado": "Licenciatura y Especialidad",
+   "niveles": [
+    {
+     "nombre": "Nivel V, ciclo I",
+     "cursos": [
+      {
+       "sigla": "ETA500",
+       "nombre": "Planificación y Control en la Gestión Financiera",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA501",
+       "nombre": "Formulación y Evaluación de Inversiones",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA502",
+       "nombre": "Productos Financieros y Bancarios",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA503",
+       "nombre": "Legislación del Comercio Global",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA504",
+       "nombre": "Trabajo Final de Graduación I",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel V, ciclo II",
+     "cursos": [
+      {
+       "sigla": "ETA505",
+       "nombre": "Finanzas Internacionales",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA506",
+       "nombre": "Gestión del Riesgo Financiero",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA507",
+       "nombre": "Seminario: Acreditaciones Internacionales en la Gestión Financiera",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel VI, ciclo I",
+     "cursos": [
+      {
+       "sigla": "ETA508",
+       "nombre": "Trabajo Final de Graduación II LICENCIATURA",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13601",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13601/LIC_ADMINISTRACION_GESTION_FINANCIERA.pdf?sequence=11&isAllowed=y"
+  },
+  {
+   "id": "especialidad-en-gestion-de-los-recursos-humanos",
+   "nombre": "Especialidad en Gestión de los Recursos Humanos",
+   "grupo": "continuacion",
+   "grado": "Licenciatura y Especialidad",
+   "niveles": [
+    {
+     "nombre": "Nivel V, ciclo I",
+     "cursos": [
+      {
+       "sigla": "ETA520",
+       "nombre": "Liderazgo Estratégico en Recursos Humanos",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA521",
+       "nombre": "Remuneraciones",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA522",
+       "nombre": "Gestión por Competencias",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA523",
+       "nombre": "Auditoría Organizacional",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA524",
+       "nombre": "Trabajo Final de Graduación I",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel V, ciclo II",
+     "cursos": [
+      {
+       "sigla": "ETA525",
+       "nombre": "Seminario: Acreditaciones Internacionales en Recursos Humanos",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA526",
+       "nombre": "Métricas de Recursos Humanos",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "ETA527",
+       "nombre": "Marco Jurídico de las Relaciones Laborales",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel VI, ciclo I",
+     "cursos": [
+      {
+       "sigla": "ETA528",
+       "nombre": "Trabajo Final de Graduación II",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel VI, ciclo II",
+     "cursos": [
+      {
+       "sigla": "ETA529",
+       "nombre": "Trabajo final de graduación LICENCIATURA",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13601",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13601/LIC_ADMINISTRACION_GESTION_REC_HUM.pdf?sequence=12&isAllowed=y"
+  }
+ ],
+ "enfasisPorDefecto": {},
+ "huella": "c61f53b79b85"
+}

@@ -1,0 +1,900 @@
+{
+ "id": "809",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Electrónica",
+ "codigo": "809",
+ "nombre": "Plan 809 · LICENCIATURA EN INGENIERIA EN ELECTRONICA",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CA2125",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL1100",
+     "nombre": "Introducción a la ingeniería",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [
+      "CS1502"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2101",
+     "nombre": "Dibujo técnico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SO4604",
+     "nombre": "Seguridad y salud ocupacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CA3125",
+     "nombre": "Análisis y diseño de algoritmos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1407",
+     "nombre": "Habilidades de comunicación en ingeniería",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL1200",
+     "nombre": "Introducción a la electrónica",
+     "creditos": 0,
+     "requisitos": [
+      [
+       "EL1100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2110",
+     "nombre": "Laboratorio de mediciones eléctricas",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FI1201"
+      ],
+      [
+       "QU1102"
+      ]
+     ],
+     "correquisitos": [
+      "EL2113"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2113",
+     "nombre": "Circuitos eléctricos en corriente continua",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL1200"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [
+      "FI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1102",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1407"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2111",
+     "nombre": "Laboratorio de circuitos eléctricos",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "EL2110"
+      ]
+     ],
+     "correquisitos": [
+      "EL2114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2114",
+     "nombre": "Circuitos eléctricos en corriente alterna",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2113"
+      ],
+      [
+       "FI2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2207",
+     "nombre": "Elementos activos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2113"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "EL2114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4702",
+     "nombre": "Probabilidad y estadística",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA2104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2104",
+     "nombre": "Cálculo superior",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CM3207",
+     "nombre": "Métodos numéricos para ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA3125"
+      ]
+     ],
+     "correquisitos": [
+      "MA2105"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3404",
+     "nombre": "Seminario de ética para la ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL3212",
+     "nombre": "Circuitos discretos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2114"
+      ],
+      [
+       "EL2207"
+      ]
+     ],
+     "correquisitos": [
+      "EL3215"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL3215",
+     "nombre": "Laboratorio de electrónica analógica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "EL2111"
+      ]
+     ],
+     "correquisitos": [
+      "EL3212"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL3307",
+     "nombre": "Diseño lógico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA3125"
+      ],
+      [
+       "EL2207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2105",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "EL3216",
+     "nombre": "Circuitos integrados analógicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL3212"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL3310",
+     "nombre": "Diseño de sistemas digitales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL3307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4513",
+     "nombre": "Teoría electromagnética i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FI1102"
+      ],
+      [
+       "MA2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4703",
+     "nombre": "Señales y sistemas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2114"
+      ],
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [
+      "EL4513"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5516",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL4702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "EL3217",
+     "nombre": "Taller de diseño analógico",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EL3215"
+      ],
+      [
+       "EL3216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL3313",
+     "nombre": "Taller de diseño digital",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL3215"
+      ],
+      [
+       "EL3310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4201",
+     "nombre": "Procesamiento electrónico de potencia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL3216"
+      ],
+      [
+       "EL4513"
+      ]
+     ],
+     "correquisitos": [
+      "EL3217"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4419",
+     "nombre": "Análisis y control de sistemas lineales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CM3207"
+      ],
+      [
+       "EL4703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4514",
+     "nombre": "Teoría electromagnética ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL4513"
+      ],
+      [
+       "EL4702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI4001",
+     "nombre": "Dirección de personal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CS2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "EL4314",
+     "nombre": "Arquitectura de computadoras i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL3313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL4607",
+     "nombre": "Normalización técnica (estándares industriales)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI5516"
+      ],
+      [
+       "SO4604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5408",
+     "nombre": "Control automático",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL4419"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5409",
+     "nombre": "Laboratorio de control automático",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EL3217"
+      ]
+     ],
+     "correquisitos": [
+      "EL5408"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5513",
+     "nombre": "Comunicaciones eléctricas i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL4514"
+      ],
+      [
+       "EL4703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "EL5521",
+     "nombre": "Comunicaciones eléctricas ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL5513"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5522",
+     "nombre": "Taller de comunicaciones eléctricas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "EL5521"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5609",
+     "nombre": "Formulación de proyectos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EL4607"
+      ]
+     ],
+     "correquisitos": [
+      "EL5610"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5610",
+     "nombre": "Taller integrador",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL3313"
+      ],
+      [
+       "EL5409"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5800",
+     "nombre": "Teoría electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "EL5840",
+     "nombre": "Taller electivo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS5300",
+     "nombre": "Desarrollo tecnológico y sostenibilidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CS3404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5617",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "CI1231"
+      ],
+      [
+       "CS1502"
+      ],
+      [
+       "EL4201"
+      ],
+      [
+       "EL4314"
+      ],
+      [
+       "EL5408"
+      ],
+      [
+       "EL5521"
+      ],
+      [
+       "EL5522"
+      ],
+      [
+       "EL5609"
+      ],
+      [
+       "EL5610"
+      ],
+      [
+       "EL5800"
+      ],
+      [
+       "EL5840"
+      ],
+      [
+       "FH1000"
+      ],
+      [
+       "MI2101"
+      ],
+      [
+       "PI4001"
+      ],
+      [
+       "SE1100"
+      ],
+      [
+       "SE1200"
+      ],
+      [
+       "SE1400"
+      ]
+     ],
+     "correquisitos": [
+      "CS5300"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5830",
+     "nombre": "Teoría electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

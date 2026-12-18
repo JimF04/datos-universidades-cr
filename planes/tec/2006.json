@@ -1,0 +1,213 @@
+{
+ "id": "2006",
+ "universidad": "TEC",
+ "carrera": "Gerencia de Proyectos",
+ "codigo": "2006",
+ "nombre": "Plan 2006 · MAESTRIA PROFESIONAL EN GERENCIA DE PROYECTOS CON ENFASIS EN CONSTRUCCION",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "GP0101",
+     "nombre": "Contabilidad gerencial para proyectos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "GP1202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GP1202",
+     "nombre": "Administración de proyectos i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "GP0101"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "GP1201",
+     "nombre": "Formulación y evaluación de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0101"
+      ]
+     ],
+     "correquisitos": [
+      "GP1203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GP1203",
+     "nombre": "Administración de proyectos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP1202"
+      ]
+     ],
+     "correquisitos": [
+      "GP1201"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "GP1301",
+     "nombre": "Habilidades gerenciales para proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP1202"
+      ]
+     ],
+     "correquisitos": [
+      "GP1302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GP1302",
+     "nombre": "Herramientas para la administración en proyectos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP1203"
+      ]
+     ],
+     "correquisitos": [
+      "GP1301"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "GP2401",
+     "nombre": "Gerencia de recursos humanos en proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP1301"
+      ]
+     ],
+     "correquisitos": [
+      "GP2402"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GP2402",
+     "nombre": "Finanzas para proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP1201"
+      ]
+     ],
+     "correquisitos": [
+      "GP2401"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "GP2403",
+     "nombre": "Gerencia de calidad en proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP2402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GP2480",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP2402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "GP2521",
+     "nombre": "Plan de proyecto en construcción",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "GP2522"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GP2522",
+     "nombre": "Métodos de control de seguimiento",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "GP2521"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 7",
+   "cursos": [
+    {
+     "sigla": "GP2523",
+     "nombre": "Herramientas para proyectos de construcción",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GP3903",
+     "nombre": "Seminario de graduación",
+     "creditos": 12,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

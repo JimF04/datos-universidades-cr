@@ -1,0 +1,111 @@
+{
+ "id": "112",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Agropecuaria Administrativa (Licenciatura)",
+ "codigo": "112",
+ "nombre": "Plan 112 · LIC. EN ING. AGROPECUARIA ADMINISTRATIVA 1997...",
+ "grado": "Licenciatura",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "AA5338",
+     "nombre": "Acromática administrativa ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI5108",
+     "nombre": "Seminario de investigación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "AA5325",
+     "nombre": "Estrategias en las empresas agropecuarias",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5332",
+     "nombre": "Crédito y finanzas agropecuarias",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "AA5340",
+     "nombre": "Administración de proyectos agroindustriales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5341",
+     "nombre": "Investigación de mercados agroindustriales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "AA5333",
+     "nombre": "Electiva 1",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "AA5339",
+     "nombre": "Auditoría de empresas agropecuarias",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "AA6000",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

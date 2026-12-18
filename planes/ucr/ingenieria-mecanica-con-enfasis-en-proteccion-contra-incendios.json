@@ -1,0 +1,977 @@
+{
+ "id": "ingenieria-mecanica-con-enfasis-en-proteccion-contra-incendios",
+ "universidad": "UCR",
+ "carrera": "Ingeniería Mecánica con énfasis en protección contra incendios",
+ "nombre": "Plan 1 · Énfasis en protección contra incendios",
+ "codigo": "",
+ "grado": "Licenciatura",
+ "enfasis": "Énfasis en protección contra incendios",
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Sedes_Regionales/420404-1.pdf",
+ "pdf": "ingenieria-mecanica-con-enfasis-en-proteccion-contra-incendios.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Sedes_Regionales/420404-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0100",
+     "nombre": "Introducción a la ingeniería",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1002",
+     "nombre": "Cálculo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1210",
+       "MA0250"
+      ],
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1210",
+       "MA0250"
+      ],
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210",
+      "FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0113",
+     "nombre": "Química para la protección contra incendios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "IM0202",
+     "nombre": "Dibujo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Principios de informática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0205",
+       "MA0225",
+       "MA1001"
+      ],
+      [
+       "MA0230",
+       "MA1210",
+       "CA0151"
+      ],
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1003",
+     "nombre": "Cálculo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "MA1004",
+      "MA0307"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002"
+      ],
+      [
+       "MA2210",
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0210",
+       "FS0227"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002",
+       "MA2210",
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "IM0203",
+     "nombre": "Dibujo ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0202"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0207",
+     "nombre": "Mecánica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002"
+      ],
+      [
+       "IM0202",
+       "IM0101",
+       "IB0002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1005",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002+MA1004",
+       "MA1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0410",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA1003"
+      ],
+      [
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [
+      "FS0411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0411",
+     "nombre": "Laboratorio de física general iii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0310",
+       "FS0327"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA0450",
+       "MA1003"
+      ]
+     ],
+     "correquisitos": [
+      "FS0410",
+      "FS0427"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0313",
+     "nombre": "Termodinámica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1002"
+      ],
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "QU0100",
+       "QU0114"
+      ],
+      [
+       "QU0101"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "II0306",
+     "nombre": "Probabilidad y estadística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0307",
+     "nombre": "Mecánica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0315",
+     "nombre": "Mecánica del sólido i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0317",
+     "nombre": "Ciencia y tecnología de los materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0410"
+      ],
+      [
+       "FS0411"
+      ],
+      [
+       "IM0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0413",
+     "nombre": "Termodinámica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0533",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "IM0303",
+     "nombre": "Metrología e instrumentación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0203"
+      ],
+      [
+       "II0305",
+       "II0306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0300",
+     "nombre": "Análisis de sistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1005"
+      ],
+      [
+       "IM0307"
+      ]
+     ],
+     "correquisitos": [
+      "IM0415"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0329",
+     "nombre": "Mecanismos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0331",
+     "nombre": "Introducción a los sistemas de protección",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0413"
+      ]
+     ],
+     "correquisitos": [
+      "IM0332"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0332",
+     "nombre": "Análisis del riesgo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0413"
+      ]
+     ],
+     "correquisitos": [
+      "IM0331"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0423",
+     "nombre": "Mecánica de fluídos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0307"
+      ],
+      [
+       "IM0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "IM0400",
+     "nombre": "Elementos de máquinas i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0315"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0429",
+     "nombre": "Dinámica de máquinas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0329"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0401",
+     "nombre": "Principios de electromecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0461",
+     "nombre": "Sistemas de protección contra incendios i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0331"
+      ],
+      [
+       "IM0332"
+      ],
+      [
+       "IM0423"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0305",
+     "nombre": "Transferencia de calor",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0423"
+      ],
+      [
+       "IM0413"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "IM0407",
+     "nombre": "Elementos de máquinas ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0429"
+      ],
+      [
+       "IM0400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0439",
+     "nombre": "Dinámica del fuego i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0461"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0412",
+     "nombre": "Electrónica básica para ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0471",
+     "nombre": "Sistemas de protección contra incendios ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0461"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0409",
+     "nombre": "Máquinas hidráulicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0305"
+      ],
+      [
+       "IM0423"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "IM0410",
+     "nombre": "Proyecto de ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0414",
+     "nombre": "Principios de refrigeración y aire",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0512",
+     "nombre": "Instalaciones electromecánicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0307"
+      ],
+      [
+       "IM0303"
+      ],
+      [
+       "IM0401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0481",
+     "nombre": "Sistemas de protección contra incendios iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0471"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0761",
+     "nombre": "Sistemas de tuberías",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0305"
+      ],
+      [
+       "IM0423"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "IM0505",
+     "nombre": "Seguridad humana",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0461"
+      ],
+      [
+       "IM0471"
+      ],
+      [
+       "IM0481"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0764",
+     "nombre": "Alarmas y señales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0481"
+      ],
+      [
+       "IM0512"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 9,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos",
+   "cursos": [
+    {
+     "sigla": "IM0333",
+     "nombre": "Análisis de riesgo ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0332"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0491",
+     "nombre": "Protección contra incendios en la",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0481"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0762",
+     "nombre": "Equipos especiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0481"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0440",
+     "nombre": "Dinámica del fuego ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0439"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0730",
+     "nombre": "Diseño de instalaciones contra incendio",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0512"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0763",
+     "nombre": "Modelización",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0481"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0114",
+     "nombre": "Mantenimiento en sistemas de protección contra",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0409"
+      ],
+      [
+       "IM0471"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "df8b4c133f18"
+}

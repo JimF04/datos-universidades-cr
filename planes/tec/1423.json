@@ -1,0 +1,251 @@
+{
+ "id": "1423",
+ "universidad": "TEC",
+ "carrera": "Maestría en Salud Ocupacional",
+ "codigo": "1423",
+ "nombre": "Plan 1423 · MAESTRIA EN SALUD OCUPACIONAL (MODALIDAD PROFESIONAL)",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "MS1112",
+     "nombre": "Seguridad laboral",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS1113",
+     "nombre": "Legislación en salud ocupacional y ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS1114",
+     "nombre": "Ecología y problemática ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "MS1215",
+     "nombre": "Ergonomía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS1113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS1216",
+     "nombre": "Fisiología y medicina ocupacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS1112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS1217",
+     "nombre": "Prevención y gestión de los riesgos psicosociales en el trabajo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS1114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "MS1301",
+     "nombre": "Toxicología ocupacional y ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS1216"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS1302",
+     "nombre": "Epidemiologia ocupacional y ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS1215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS1303",
+     "nombre": "Seminario de investigación en salud ocupacional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MS1217"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "MS2101",
+     "nombre": "Agentes físicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS1303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2102",
+     "nombre": "Agentes químicos y biológicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS1302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2103",
+     "nombre": "Evaluación de emisiones industriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2105",
+     "nombre": "Trabajo final de graduación (práctica aplicada i)",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "MS2215",
+     "nombre": "Control de agentes físicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2216",
+     "nombre": "Control de agentes químicos y biológicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS2102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2217",
+     "nombre": "Control de emisiones industriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MS2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2219",
+     "nombre": "Trabajo final de graduación (práctica aplicada ii)",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "MS2301",
+     "nombre": "Diseño y evaluación de proyectos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2302",
+     "nombre": "Gerencia de salud ocupacional y ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MS2304",
+     "nombre": "Trabajo final de graduación (práctica aplicada iii)",
+     "creditos": 8,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

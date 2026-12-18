@@ -1,0 +1,120 @@
+{
+ "id": "13596-1",
+ "universidad": "UNA",
+ "carrera": "Administración Educativa",
+ "nombre": "Licenciatura en Administración Educativa",
+ "codigo": "LI-ADMEDU 2020-10",
+ "grado": "Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13596",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13596/LIC.EN%20ADMINISTRACIO%cc%81N%20EDUCATIVA.pdf?sequence=3&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "DTL501",
+     "nombre": "Teorías de la Administración Educativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DTL500",
+     "nombre": "Administración de los Recursos Institucionales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DTL502",
+     "nombre": "Legislación y Política Educativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "DTL503",
+     "nombre": "Gestión Curricular",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DTL505",
+     "nombre": "Investigación Educativa I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DTL504",
+     "nombre": "Liderazgo académico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "DTL506",
+     "nombre": "Gestión de Proyectos Transf Centros Educativos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DTL507",
+     "nombre": "Seminario de Práctica y Super. Educat.",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DTL508",
+     "nombre": "Investigación Educativa II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DTL509",
+     "nombre": "Trabajo final de graduación ADMINISTRACIÓN EDUCATIVA",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "04e63475442e"
+}

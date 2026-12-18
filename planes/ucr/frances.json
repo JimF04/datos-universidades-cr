@@ -1,0 +1,892 @@
+{
+ "id": "frances",
+ "universidad": "UCR",
+ "carrera": "Francés",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Otro",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Letras/Lenguas_Modernas/Frances/120304-2.pdf",
+ "pdf": "frances.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Letras/Lenguas_Modernas/Frances/120304-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "LM2111",
+     "nombre": "Francés integrado i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2160",
+     "nombre": "Gramática española para lenguas modernas",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "LM2121",
+     "nombre": "Francés integrado ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "LM2111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2162",
+     "nombre": "Literatura clásica para lenguas modernas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0315",
+     "nombre": "Expresión escrita en francés i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0316",
+     "nombre": "Gramática francesa i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM2121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1622",
+     "nombre": "Expresión oral en francés i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2121"
+      ]
+     ],
+     "correquisitos": [
+      "LM0316",
+      "LM1624"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1624",
+     "nombre": "Fonética y fonología en francés i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2121"
+      ]
+     ],
+     "correquisitos": [
+      "LM0316",
+      "LM1622"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0317",
+     "nombre": "Expresión escrita en francés ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0315"
+      ],
+      [
+       "LM0316",
+       "LM2231"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0318",
+     "nombre": "Gramática francesa ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0315"
+      ],
+      [
+       "LM0316",
+       "LM2231"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1623",
+     "nombre": "Expresión oral en francés ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2232",
+       "LM1622"
+      ],
+      [
+       "LM1624"
+      ]
+     ],
+     "correquisitos": [
+      "LM0318",
+      "LM1625"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1625",
+     "nombre": "Fonética y fonología en francés ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2232",
+       "LM1622"
+      ],
+      [
+       "LM1624"
+      ]
+     ],
+     "correquisitos": [
+      "LM0318",
+      "LM1623"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "LM2352",
+     "nombre": "Expresión oral iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0318"
+      ],
+      [
+       "LM2242",
+       "LM1623"
+      ],
+      [
+       "LM1625"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0319",
+     "nombre": "Expresión escrita en francés iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0317"
+      ],
+      [
+       "LM0318",
+       "LM2241"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0324",
+     "nombre": "Gramática francesa iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0317"
+      ],
+      [
+       "LM0318",
+       "LM2241"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0331",
+     "nombre": "Cultura francesa i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0317"
+      ],
+      [
+       "LM0318",
+       "LM2241"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0332",
+     "nombre": "Literatura francesa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0317"
+      ],
+      [
+       "LM0318",
+       "LM2241"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "LM0325",
+     "nombre": "Expresión escrita en francés iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0319"
+      ],
+      [
+       "LM0324",
+       "LM2351"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0326",
+     "nombre": "Gramática francesa iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0319"
+      ],
+      [
+       "LM0324",
+       "LM2351"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2362",
+     "nombre": "Expresión oral iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0324",
+       "LM2351"
+      ],
+      [
+       "LM2352"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0333",
+     "nombre": "Cultura francesa ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0331",
+       "LM2353"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0334",
+     "nombre": "Literatura francesa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0332",
+       "LM2353"
+      ],
+      [
+       "LM0319"
+      ],
+      [
+       "LM2351"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "LM0327",
+     "nombre": "Expresión escrita en francés v",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0325"
+      ],
+      [
+       "LM0326",
+       "LM2361"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0328",
+     "nombre": "Expresión oral en francés v",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0325",
+       "LM2361"
+      ],
+      [
+       "LM2362"
+      ]
+     ],
+     "correquisitos": [
+      "LM0327",
+      "LM0339"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0335",
+     "nombre": "Cultura francesa iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0333",
+       "LM2363"
+      ],
+      [
+       "LM0325"
+      ],
+      [
+       "LM0326",
+       "LM2361"
+      ],
+      [
+       "LM2362"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0336",
+     "nombre": "Literatura francesa iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0334",
+       "LM2363"
+      ],
+      [
+       "LM0325"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0339",
+     "nombre": "Teoría de la lengua en francés i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0326",
+       "LM2361"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "LM0329",
+     "nombre": "Expresión escrita en francés vi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0327"
+      ],
+      [
+       "LM0328",
+       "LM2472"
+      ]
+     ],
+     "correquisitos": [
+      "LM0330",
+      "LM0341"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0330",
+     "nombre": "Expresión oral en francés vi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM0327"
+      ],
+      [
+       "LM0328",
+       "LM2472"
+      ]
+     ],
+     "correquisitos": [
+      "LM0329",
+      "LM0341"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0337",
+     "nombre": "Literatura francesa iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2473"
+      ],
+      [
+       "LM0327",
+       "LM2472"
+      ]
+     ],
+     "correquisitos": [
+      "LM0338"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0338",
+     "nombre": "Cultura francesa iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM2473"
+      ],
+      [
+       "LM0327",
+       "LM2472"
+      ]
+     ],
+     "correquisitos": [
+      "LM0337"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0341",
+     "nombre": "Teoría de la lengua en francés ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2471"
+      ],
+      [
+       "LM0327",
+       "LM2472"
+      ]
+     ],
+     "correquisitos": [
+      "LM0329",
+      "LM0330"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Bloques de cursos optativos del bachillerato en francés",
+   "cursos": [
+    {
+     "sigla": "LM1051",
+     "nombre": "Inglés (para francés) i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1052",
+     "nombre": "Inglés (para francés) ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1051"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1053",
+     "nombre": "Inglés (para francés) iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1052"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1054",
+     "nombre": "Inglés (para francés) iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1053"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1440",
+     "nombre": "Introducción a la civilización y a la literatura británicas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1054"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1441",
+     "nombre": "Introducción a la civilización y a la",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1054"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2233",
+     "nombre": "Lexicología francesa",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM2121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0343",
+     "nombre": "Comprensión de lectura en francés",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM2121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0340",
+     "nombre": "Traducción en francés i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0343"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0342",
+     "nombre": "Traducción en francés ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0340"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0344",
+     "nombre": "Traducción en francés iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0342"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0345",
+     "nombre": "Traducción en francés iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0344"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2233",
+     "nombre": "Lexicología francesa",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM2121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0343",
+     "nombre": "Comprensión de lectura en francés",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM2121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2364",
+     "nombre": "Panorama del turismo en francés i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0343"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2474",
+     "nombre": "Panorama del turismo en francés ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2364"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0346",
+     "nombre": "Panorama del turismo en francés iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM2474"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0347",
+     "nombre": "Panorama del turismo en francés iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM0346"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "fcd761027319"
+}

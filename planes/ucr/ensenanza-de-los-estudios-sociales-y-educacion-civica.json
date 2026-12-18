@@ -1,0 +1,865 @@
+{
+ "id": "ensenanza-de-los-estudios-sociales-y-educacion-civica",
+ "universidad": "UCR",
+ "carrera": "Enseñanza de los Estudios Sociales y Educación Cívica",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://www.cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Formacion_Docente/Estudios_Sociales/320244-2.pdf",
+ "pdf": "ensenanza-de-los-estudios-sociales-y-educacion-civica.pdf",
+ "pdfOficial": "https://www.cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Formacion_Docente/Estudios_Sociales/320244-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "HA1001",
+     "nombre": "Historia de las instituciones de costa rica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA1004",
+     "nombre": "Introducción a la historia i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0548",
+     "nombre": "Introducción a la pedagogía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "HA1005",
+     "nombre": "Introducción a la historia ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "HA1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0122",
+     "nombre": "Introducción a la geografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativos de geografía regional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "HA2005",
+     "nombre": "Historia antigua de américa (precolombina)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA1013",
+     "nombre": "Historia antigua",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA3011",
+     "nombre": "Historia colonial de centroamérica y costa rica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "HA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5051",
+     "nombre": "Principios de currículum",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0548",
+       "EA0340"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0011",
+     "nombre": "Pensamiento geoespacial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0600",
+       "GF0122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "OE1103",
+     "nombre": "Procesos de desarrollo en la adolescencia y la vida adulta",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0548"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA2003",
+     "nombre": "Historia medieval",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "HA1013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA3013",
+     "nombre": "Historia colonial de américa latina",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "HA2005",
+       "HA3011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0110",
+     "nombre": "Geografía física i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0152",
+     "nombre": "Fundamentos de didáctica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0548"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "HA2021",
+     "nombre": "Formación ciudadana i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0117",
+     "nombre": "Geografía económica para estudios sociales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0119",
+     "nombre": "Geografía poblacional para estudios sociales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA3016",
+     "nombre": "Historia contemporánea de costa rica i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA3014",
+     "nombre": "Historia moderna",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "HA2003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "HA2022",
+     "nombre": "Formación ciudadana ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "HA2021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE1012",
+     "nombre": "Principios de psicopedagogía en la adolescencia y la vida adulta",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0152",
+       "FD0023"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA4000",
+     "nombre": "Historia contemporánea",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "HA3014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0028",
+     "nombre": "Metodología en la enseñanza de los estudios sociales y educación cívica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0152"
+      ],
+      [
+       "FD5051"
+      ]
+     ],
+     "correquisitos": [
+      "HA2022"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0012",
+     "nombre": "Taller de mediación geográfica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0110"
+      ],
+      [
+       "GF0111",
+       "GF0119"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0116",
+     "nombre": "Cartografía y sig educativo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0011",
+       "GF0117"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "OE0342",
+     "nombre": "Evaluación de los aprendizajes en el contexto educativo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0152"
+      ],
+      [
+       "FD5051"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA4008",
+     "nombre": "Historia contemporánea de américa latina",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "HA3013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EA0350",
+     "nombre": "Taller de materiales didácticos y medios audiovisuales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0152"
+      ],
+      [
+       "FD5051"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0120",
+     "nombre": "Geografía política para estudios sociales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0012",
+       "GF0113",
+       "GF0111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0026",
+     "nombre": "Didáctica de los estudios sociales y la educación cívica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FD0028"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0545",
+     "nombre": "Investigación para el mejoramiento del aprendizaje",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0535",
+       "FD0536"
+      ],
+      [
+       "FD0537",
+       "FD0538",
+       "FD0539"
+      ],
+      [
+       "FD0540",
+       "FD0541"
+      ],
+      [
+       "FD0542",
+       "FD0543",
+       "FD0028"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0027",
+     "nombre": "Práctica docente en los estudios sociales y la educación cívica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FD0026"
+      ],
+      [
+       "FD0028"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA4018",
+     "nombre": "Historia contemporánea de costa rica ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0544",
+     "nombre": "Teoría de la educación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD1046",
+       "FD0534",
+       "FD0535"
+      ],
+      [
+       "FD0536",
+       "FD0537",
+       "FD0026"
+      ],
+      [
+       "FD0538",
+       "FD0539"
+      ],
+      [
+       "FD0540",
+       "FD0541"
+      ],
+      [
+       "FD0542",
+       "FD0543",
+       "FD0547"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA0107",
+     "nombre": "Historia contemporánea de américa central",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "HA4008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0118",
+     "nombre": "Geografía física ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "FD5091",
+     "nombre": "Métodos de investigación educativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0112",
+     "nombre": "Geografía, ambiente y sustentabilidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0108",
+       "GF0109"
+      ],
+      [
+       "GF0308",
+       "GF0118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA0134",
+     "nombre": "Taller: conceptos fundamentales de la historia y la cívica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "HA2022"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0121",
+     "nombre": "Geografía y ciudadanía global",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0108",
+       "GF0109"
+      ],
+      [
+       "GF0308",
+       "GF0120"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA0098",
+     "nombre": "Métodos de investigación en historia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "HA1005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "FD8091",
+     "nombre": "Planeamiento y desarrollo curricular",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0114",
+     "nombre": "Producción e innovación geográfica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GF0108",
+       "GF0109"
+      ],
+      [
+       "GF0308",
+       "GF0118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5111",
+     "nombre": "Análisis cuantitativo paramétrico en educación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD5091",
+       "FD0587"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5100",
+     "nombre": "Seminario en la enseñanza",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD5091"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA0099",
+     "nombre": "Taller de investigación ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "HA0098"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos de geografía regional",
+   "cursos": [
+    {
+     "sigla": "GF0103",
+     "nombre": "Geografía mundial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0203",
+     "nombre": "Geografía de américa latina",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0207",
+     "nombre": "Geografía de américa central",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0123",
+     "nombre": "Geografía de norteamérica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0124",
+     "nombre": "Geografía de europa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0125",
+     "nombre": "Geografía de áfrica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0126",
+     "nombre": "Geografía de costa rica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos",
+   "cursos": [
+    {
+     "sigla": "GF0013",
+     "nombre": "Enfoques cualitativos en geografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0014",
+     "nombre": "Enfoques cuantitativos en geografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0029",
+     "nombre": "Ética, equidad y legislación en el sistema educativo costarricense",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0030",
+     "nombre": "Procesos educativos y contextos profesionales para la intervención pedagógica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA0128",
+     "nombre": "Museología, patrimonio y turismo histórico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA0129",
+     "nombre": "Seminario de historia y cultura popular",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "d07d264d2f2b"
+}

@@ -1,0 +1,136 @@
+{
+ "id": "907",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Forestal",
+ "codigo": "907",
+ "nombre": "Plan 907 · MAESTRIA EN INTEGRACION BOSQUE INDUSTRIAL, MOD. PROFESIONAL",
+ "grado": "Maestría",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "FM6101",
+     "nombre": "Métodos estadísticos i",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM6102",
+     "nombre": "Formulación y evaluación financiera de proyecto de inversión forestal",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM6103",
+     "nombre": "Manejo de información forestal",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM6104",
+     "nombre": "Seminario integración bosque-industria",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "FM6001",
+     "nombre": "Tópicos de investigación en administración y economía forestal",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "FM6002",
+     "nombre": "Tópicos de investigación en manejo de recursos naturales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "FM6003",
+     "nombre": "Tópico de investigación en industrias forestales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "FM6004",
+     "nombre": "Tópico de investigación en manejo de plantaciones forestales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 6",
+   "cursos": [
+    {
+     "sigla": "FM6005",
+     "nombre": "Tópico de investigación en bosques naturales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 7",
+   "cursos": [
+    {
+     "sigla": "FM7000",
+     "nombre": "Seminario de graduación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FM7001",
+     "nombre": "Seminario de graduación ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

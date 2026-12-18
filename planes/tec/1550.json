@@ -1,0 +1,181 @@
+{
+ "id": "1550",
+ "universidad": "TEC",
+ "carrera": "Maestría en Educación Técnica",
+ "codigo": "1550",
+ "nombre": "Plan 1550 · MAESTRIA EN EDUCACION TECNICA",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "ET1151",
+     "nombre": "Educación técnica y su entorno industrial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC0850",
+     "nombre": "Multimedios en software educativo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "ET1141",
+     "nombre": "Universidad sociedad y educación técnica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET5012",
+     "nombre": "Desarrollo industrial, sus causas y efectos ambientales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "AM2205",
+     "nombre": "Negociación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI1512",
+     "nombre": "Formulación y evaluación de proyectos industriales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "ET1142",
+     "nombre": "Diseño curricular para educación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET1141"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC0851",
+     "nombre": "Acceso y manejo de sistemas en línea",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC0850"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "ET1153",
+     "nombre": "Innovación de tecnología",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI1516",
+     "nombre": "Administración de proyectos industriales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "ET1143",
+     "nombre": "Taller diseño curricular para educación técnica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET1142"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 7",
+   "cursos": [
+    {
+     "sigla": "ET1144",
+     "nombre": "Evaluación de programas de educación técnica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET1143"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1154",
+     "nombre": "Gestión tecnológica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 8",
+   "cursos": [
+    {
+     "sigla": "PI2518",
+     "nombre": "Gestión de operaciones",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

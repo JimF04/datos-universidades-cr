@@ -1,0 +1,214 @@
+{
+ "id": "650",
+ "universidad": "TEC",
+ "carrera": "Analitica De Negocio",
+ "codigo": "650",
+ "nombre": "Plan 650 · MAESTRIA EN ANALITICA DE NEGOCIO (MODALIDAD PROFESIONAL)",
+ "grado": "Maestría",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "BA1001",
+     "nombre": "Programación para analítica de negocio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BA1002",
+     "nombre": "Introducción a la administración de datos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "BA2001",
+     "nombre": "Análisis exploratorio de datos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BA2002",
+     "nombre": "Visualización de datos y storytelling",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BA1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "BA3001",
+     "nombre": "Administración de proyectos de datos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BA3002",
+     "nombre": "Aprendizaje automático para analítica de negocios i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "BA4001",
+     "nombre": "Investigación práctica aplicada en aprendizaje automático",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BA3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BA4002",
+     "nombre": "Pronósticos de negocios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BA3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "BA5001",
+     "nombre": "Investigación práctica aplicada a pronósticos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BA4002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BA5002",
+     "nombre": "Big data para negocios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BA4001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 6",
+   "cursos": [
+    {
+     "sigla": "BA6001",
+     "nombre": "Electivo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "BA6002",
+     "nombre": "Investigación práctica aplicada a big data",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BA5002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 7",
+   "cursos": [
+    {
+     "sigla": "BA7001",
+     "nombre": "Trabajo final de graduación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "BA4001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BA7003",
+     "nombre": "Estrategia empresarial basada en datos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 8",
+   "cursos": [
+    {
+     "sigla": "BA7002",
+     "nombre": "Trabajo final de graduación ii",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "BA7001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

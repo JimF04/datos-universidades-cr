@@ -1,0 +1,203 @@
+{
+ "id": "823",
+ "universidad": "TEC",
+ "carrera": "Maestría en Electrónica",
+ "codigo": "823",
+ "nombre": "Plan 823 · MAESTRIA EN ELECTRONICA - ENFASIS EN MICROSISTEMAS",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "MP6157",
+     "nombre": "Técnicas de adquisición y procesamiento de datos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MP6158"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6158",
+     "nombre": "Integración de sistemas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MP6157"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6162",
+     "nombre": "Tecnología para microsistemas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "MP6109",
+     "nombre": "Técnicas de microfabricación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6159",
+     "nombre": "Interfases de comunicación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6157"
+      ]
+     ],
+     "correquisitos": [
+      "MP6160"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6160",
+     "nombre": "Diseño de alto nivel de sistemas electrónicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MP6159"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "MP6102",
+     "nombre": "Simulación y modelado de sistemas microelectromecánicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6109"
+      ],
+      [
+       "MP6162"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6138",
+     "nombre": "Técnicas de caracterización y prueba",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6109"
+      ],
+      [
+       "MP6162"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP8060",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "MP6163",
+     "nombre": "Diseño de microsistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP6402",
+     "nombre": "Seminario de investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MP8080",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MP6160"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "MP6503",
+     "nombre": "Investigación i - énfasis microsistemas",
+     "creditos": 13,
+     "requisitos": [
+      [
+       "MP6402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "MP6603",
+     "nombre": "Investigación ii - énfasis microsistemas",
+     "creditos": 13,
+     "requisitos": [
+      [
+       "MP6503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,191 @@
+{
+ "id": "471",
+ "universidad": "TEC",
+ "carrera": "Maestría en Computación",
+ "codigo": "471",
+ "nombre": "Plan 471 · MAESTRIA EN GERENCIA DE TECNOLOGIAS DE LA INFORMACION -MODALIDAD PROFESIONAL-",
+ "grado": "Maestría",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "MC6202",
+     "nombre": "Administración de proyectos i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6203",
+     "nombre": "Administración de la función de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7010",
+     "nombre": "Modelos de desarrollo de software",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MC7013"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7013",
+     "nombre": "Taller de modelos de desarrollo de software",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC7010"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MC6204",
+     "nombre": "Administración de proyectos ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7012",
+     "nombre": "Administración de procesos de negocios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6203"
+      ]
+     ],
+     "correquisitos": [
+      "MC7014"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7014",
+     "nombre": "Taller de administración de procesos de negocios",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC7012"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7206",
+     "nombre": "Planificación estratégica de tecnología de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "MC7008",
+     "nombre": "Proyecto de graduación i",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "MC6204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7011",
+     "nombre": "Adquisición de ti y administración de outsourcing",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MC7015"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7015",
+     "nombre": "Taller de adquisición de ti y administración de outsourcing",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC7011"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8890",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MC7009",
+     "nombre": "Proyecto de graduación ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "MC7008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7016",
+     "nombre": "Taller de negocios electrónicos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC7211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7211",
+     "nombre": "Negocios electrónicos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MC7016"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8891",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

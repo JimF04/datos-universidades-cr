@@ -1,0 +1,205 @@
+{
+ "id": "554",
+ "universidad": "TEC",
+ "carrera": "Maestría en Ingeniería Vial",
+ "codigo": "554",
+ "nombre": "Plan 554 · MAESTRIA EN INGENIERIA VIAL -MODALIDAD PROFESIONAL-MODALIDAD TRIMESTRAL",
+ "grado": "Maestría",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "IV1102",
+     "nombre": "Diseño vial urbano",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV1302",
+     "nombre": "Planificación y gestión vial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "IV1201",
+     "nombre": "Geotecnia aplicada a obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV2302",
+     "nombre": "Ingeniería económica aplicada a obras viales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV1302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "IV2102",
+     "nombre": "Diseño hidráulico en carreteras y obras viales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV2202",
+     "nombre": "Materiales avanzados, laboratorio y modelación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "IV3303",
+     "nombre": "Sistemas de información geográfica aplicada a obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV3401",
+     "nombre": "Taller de proyecto en ingeniería vial i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "IV3104",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IV4402",
+     "nombre": "Taller de proyecto en ingeniería vial ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 6",
+   "cursos": [
+    {
+     "sigla": "IV4203",
+     "nombre": "Rehabilitación y mantenimiento de carreteras",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV4304",
+     "nombre": "Evaluación y administración de obras viales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 7",
+   "cursos": [
+    {
+     "sigla": "IV5400",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IV5403",
+     "nombre": "Taller de proyecto en ingeniería vial iii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 8",
+   "cursos": [
+    {
+     "sigla": "IV5204",
+     "nombre": "Construcción, rehabilitación y mantenimiento de puentes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV4203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IV6409",
+     "nombre": "Informe final de proyecto",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IV3401"
+      ],
+      [
+       "IV4402"
+      ],
+      [
+       "IV5403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

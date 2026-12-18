@@ -1,0 +1,3984 @@
+{
+ "id": "ingenieria-electrica",
+ "universidad": "UCR",
+ "carrera": "Ingeniería Eléctrica",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://www.cea.ucr.ac.cr/images/planes/Ingenieria/Electrica/420201-1.pdf",
+ "pdf": "ingenieria-electrica.pdf",
+ "pdfOficial": "https://www.cea.ucr.ac.cr/images/planes/Ingenieria/Electrica/420201-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1101",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Principios de informática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0225",
+       "MA0230",
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1210",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1210",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210",
+      "FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1002",
+     "nombre": "Cálculo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "MA1005",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1004",
+       "MA1004+MA1023"
+      ],
+      [
+       "MA0292+MA0294",
+       "MA0232"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1003",
+     "nombre": "Cálculo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "MA1004",
+      "MA0307"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002",
+       "MA2210"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0227"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0209",
+     "nombre": "Circuitos lineales i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1004"
+      ],
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0311",
+      "MA1005"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0410",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0311"
+      ],
+      [
+       "MA1003",
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [
+      "FS0411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0411",
+     "nombre": "Laboratorio de física general iii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0327"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA1003"
+      ],
+      [
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [
+      "FS0410",
+      "FS0427"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0247",
+     "nombre": "Señales y sistemas i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI0202"
+      ],
+      [
+       "MA1005"
+      ],
+      [
+       "IE0209"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0309",
+     "nombre": "Circuitos lineales ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1005"
+      ],
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ]
+     ],
+     "correquisitos": [
+      "FS0410",
+      "FS0411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0313",
+     "nombre": "Electrónica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IE0209"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "IE0307",
+     "nombre": "Electromagnetismo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1003"
+      ],
+      [
+       "IE0313"
+      ],
+      [
+       "IE0305",
+       "IE0247"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0308",
+     "nombre": "Laboratorio de electrónica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IE0309"
+      ],
+      [
+       "IE0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0323",
+     "nombre": "Sistemas digitales i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IE0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0347",
+     "nombre": "Señales y sistemas ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IE0247"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0413",
+     "nombre": "Electrónica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IE0305",
+       "IE0247"
+      ],
+      [
+       "IE0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "IE0315",
+     "nombre": "Máquinas eléctricas i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IE0307"
+      ],
+      [
+       "IE0309"
+      ]
+     ],
+     "correquisitos": [
+      "IE0116",
+      "IE0316"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0316",
+     "nombre": "Laboratorio de máquinas eléctricas i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IE0307"
+      ],
+      [
+       "IE0309"
+      ]
+     ],
+     "correquisitos": [
+      "IE0315"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0405",
+     "nombre": "Modelos probabilísticos de señales y sistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IE0409",
+       "IE0347"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0501",
+     "nombre": "Responsabilidades en el ejercicio profesional de la ingeniería eléctrica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IE0307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0431",
+     "nombre": "Sistemas de control",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IE0409",
+       "IE0347"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "IE0479",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IE0501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE0499",
+     "nombre": "Proyecto eléctrico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IE0431"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "electronica-y-telecomunicaciones",
+   "nombre": "Énfasis en electrónica y telecomunicaciones",
+   "grupo": "principal",
+   "grado": "Bachillerato",
+   "niveles": [
+    {
+     "nombre": "III ciclo",
+     "cursos": [
+      {
+       "sigla": "IM0101",
+       "nombre": "Gráfica",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [
+        "MA1002"
+       ],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "IV ciclo",
+     "cursos": [
+      {
+       "sigla": "IM0207",
+       "nombre": "Mecánica i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "FS0211"
+        ],
+        [
+         "MA1002"
+        ],
+        [
+         "IM0101"
+        ],
+        [
+         "IM0202",
+         "IB0002"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "V ciclo",
+     "cursos": [
+      {
+       "sigla": "IM0307",
+       "nombre": "Mecánica ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IM0207"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VI ciclo",
+     "cursos": [
+      {
+       "sigla": "RP",
+       "nombre": "Repertorio",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "repertorio",
+       "espacio": true
+      },
+      {
+       "sigla": "IE0321",
+       "nombre": "Estructuras de computadoras digitales i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0423",
+         "IE0323"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0408",
+       "nombre": "Laboratorio de electrónica ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0308"
+        ],
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VII ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0513",
+       "nombre": "Electrónica iii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0527",
+       "nombre": "Ingeniería de comunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0405",
+         "II0305"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0615",
+       "nombre": "Máquinas eléctricas ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0347"
+        ],
+        [
+         "IE0315"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [
+        "IE0115",
+        "IE0616"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0616",
+       "nombre": "Laboratorio de máquinas eléctricas ii",
+       "creditos": 1,
+       "requisitos": [
+        [
+         "IE0116",
+         "IE0316"
+        ],
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [
+        "IE0615"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "VIII ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0425",
+       "nombre": "Redes de computadoras",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321",
+         "IE0503"
+        ],
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0471",
+       "nombre": "Diseño eléctrico industrial i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0315"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [
+    {
+     "nombre": "Electrónica y telecomunicaciones",
+     "cursos": [
+      {
+       "sigla": "IE0117",
+       "nombre": "Programación bajo plataformas abiertas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "CI0202"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0118",
+       "nombre": "Arquitecturas paralelas y compiladores",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0281",
+       "nombre": "Termofluidos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "FS0311"
+        ],
+        [
+         "QU0100"
+        ],
+        [
+         "QU0101"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0311",
+       "nombre": "Circuitos integrados digitales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "FS0410"
+        ],
+        [
+         "II0305",
+         "IE0323"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0365",
+       "nombre": "Transmisión de potencia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0416"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0407",
+       "nombre": "Electromagnetismo ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0435",
+       "nombre": "Inteligencia artificical aplicada a la ingeniería eléctrica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0347",
+         "IE0409"
+        ],
+        [
+         "CI0202"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0437",
+       "nombre": "Fotónica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0439",
+       "nombre": "Optoelectrónica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Ingeniería eléctrica",
+     "cursos": [
+      {
+       "sigla": "IE0445",
+       "nombre": "Metrología en la ingeniería eléctrica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0447",
+       "nombre": "Procesamiento digital de señales i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ],
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0449",
+       "nombre": "Visión por computador",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0305",
+         "IE0247"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0457",
+       "nombre": "Conservación de energía eléctrica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0315"
+        ],
+        [
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0467",
+       "nombre": "Distribución eléctrica subterránea",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0416",
+         "IE0315"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0505",
+       "nombre": "Técnicas de optimización",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0514",
+       "nombre": "Electrónica de potencia y control de máquinas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ],
+        [
+         "IE0315"
+        ],
+        [
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0521",
+       "nombre": "Estructuras de computadoras digitales ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321",
+         "IE0503"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0537",
+       "nombre": "Radiometría y fotometría",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0539",
+       "nombre": "Comunicaciones por fibra óptica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0545",
+       "nombre": "Mediciones ópticas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0559",
+       "nombre": "Energía solar fotovoltaica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0315"
+        ],
+        [
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0619",
+       "nombre": "Control eléctrico industrial",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0615",
+         "IE0516"
+        ],
+        [
+         "IE0323"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0623",
+       "nombre": "Microprocesadores",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321",
+         "IE0503"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0624",
+       "nombre": "Laboratorio de microcontroladores",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323",
+         "IE0423"
+        ],
+        [
+         "IE0308"
+        ],
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0628",
+       "nombre": "Laboratorio de microondas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0408"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0639",
+       "nombre": "Circuitos integrados fotónicos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0724",
+       "nombre": "Laboratorio de programación y microcomputadoras",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321",
+         "IE0503"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0739",
+       "nombre": "Redes ópticas en telecomunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1003",
+       "nombre": "Temas especiales i en ingeniería",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1014",
+       "nombre": "Temas especiales i en control",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1015",
+       "nombre": "Temas especiales i en telecomunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1017",
+       "nombre": "Temas especiales i en máquinas eléctricas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1018",
+       "nombre": "Temas especiales i en sistemas de potencia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1020",
+       "nombre": "Temas especiales i en electrónica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1021",
+       "nombre": "Temas especiales i en sistemas digitales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sistemas-de-energia",
+   "nombre": "Énfasis en sistemas de energía",
+   "grupo": "principal",
+   "grado": "Bachillerato",
+   "niveles": [
+    {
+     "nombre": "III ciclo",
+     "cursos": [
+      {
+       "sigla": "IM0101",
+       "nombre": "Gráfica",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [
+        "MA1002"
+       ],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "IV ciclo",
+     "cursos": [
+      {
+       "sigla": "IM0207",
+       "nombre": "Mecánica i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "FS0211"
+        ],
+        [
+         "MA1002"
+        ],
+        [
+         "IM0202"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "V ciclo",
+     "cursos": [
+      {
+       "sigla": "IM0307",
+       "nombre": "Mecánica ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IM0207"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VI ciclo",
+     "cursos": [
+      {
+       "sigla": "RP",
+       "nombre": "Repertorio",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "repertorio",
+       "espacio": true
+      },
+      {
+       "sigla": "IE0281",
+       "nombre": "Termofluídos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "FS0310"
+        ],
+        [
+         "FS0311"
+        ],
+        [
+         "QU0100"
+        ],
+        [
+         "QU0101"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0408",
+       "nombre": "Laboratorio de electrónica ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0308"
+        ],
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VII ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0365",
+       "nombre": "Transmisión de potencia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0416"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0381",
+       "nombre": "Ciencia de los materiales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "FS0411"
+        ],
+        [
+         "QU0100"
+        ],
+        [
+         "QU0101"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0615",
+       "nombre": "Máquinas eléctricas ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [
+        "IE0115",
+        "IE0616"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0616",
+       "nombre": "Laboratorio de máquinas eléctricas ii",
+       "creditos": 1,
+       "requisitos": [
+        [
+         "IE0116",
+         "IE0316"
+        ],
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [
+        "IE0615"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "VIII ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0469",
+       "nombre": "Sistemas de potencia i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0365",
+         "IE0665"
+        ],
+        [
+         "IE0615"
+        ],
+        [
+         "IE0516"
+        ],
+        [
+         "IE0616",
+         "IE0115"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0471",
+       "nombre": "Diseño eléctrico industrial i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0315"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [
+    {
+     "nombre": "Lista de cursos optativos del bachillerato en ingenierĺa eléctrica con énfasis en sistemas de energía",
+     "cursos": [
+      {
+       "sigla": "IE0117",
+       "nombre": "Programación bajo plataformas abiertas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "CI0202"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0311",
+       "nombre": "Circuitos integrados digitales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "FS0410"
+        ],
+        [
+         "IE0323",
+         "II0305"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0321",
+       "nombre": "Estructuras de computadoras digitales i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0423",
+         "IE0323"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0407",
+       "nombre": "Electromagnetismo ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0435",
+       "nombre": "Inteligencia artificial aplicada a la ingeniería eléctrica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0347",
+         "IE0409"
+        ],
+        [
+         "CI0202"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0437",
+       "nombre": "Fotónica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0439",
+       "nombre": "Optoelectrónica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0445",
+       "nombre": "Metrología en la ingeniería eléctrica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0447",
+       "nombre": "Procesamiento digital de señales i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ],
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0449",
+       "nombre": "Visión por computador",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0305",
+         "IE0247"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Ingeniería eléctrica",
+     "cursos": [
+      {
+       "sigla": "IE0457",
+       "nombre": "Conservación de energía eléctrica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0315"
+        ],
+        [
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0467",
+       "nombre": "Distribución eléctrica subterránea",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0416",
+         "IE0315"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0505",
+       "nombre": "Técnicas de optimización",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0513",
+       "nombre": "Electrónica iii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0514",
+       "nombre": "Electrónica de potencia y control de máquinas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0315"
+        ],
+        [
+         "IE0316"
+        ],
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0527",
+       "nombre": "Ingeniería de comunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0405",
+         "II0305"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0537",
+       "nombre": "Radiometría y fotometría",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0539",
+       "nombre": "Comunicaciones por fibra óptica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0545",
+       "nombre": "Mediciones ópticas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0559",
+       "nombre": "Energía solar fotovoltaica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0315"
+        ],
+        [
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0619",
+       "nombre": "Control eléctrico industrial",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0615",
+         "IE0516"
+        ],
+        [
+         "IE0323"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0624",
+       "nombre": "Laboratorio de microcontroladores",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323",
+         "IE0423"
+        ],
+        [
+         "IE0308"
+        ],
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0628",
+       "nombre": "Laboratorio de microondas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0408"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0639",
+       "nombre": "Circuitos integrados fotónicos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0739",
+       "nombre": "Redes ópticas en telecomunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1003",
+       "nombre": "Temas especiales i en ingeniería",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1014",
+       "nombre": "Temas especiales i en control",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1015",
+       "nombre": "Temas especiales i en telecomunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1017",
+       "nombre": "Temas especiales i en máquinas eléctricas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1018",
+       "nombre": "Temas especiales i en sistemas de potencia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1020",
+       "nombre": "Temas especiales i en electrónica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1021",
+       "nombre": "Temas especiales i en sistemas digitales con énfasis en",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "computadoras-y-redes",
+   "nombre": "Énfasis en computadoras y redes",
+   "grupo": "principal",
+   "grado": "Bachillerato",
+   "niveles": [
+    {
+     "nombre": "III ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0117",
+       "nombre": "Programación bajo plataformas abiertas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "CI0202"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "IV ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0217",
+       "nombre": "Estructuras abstractas de datos y algoritmos para ingeniería",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0117"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "V ciclo",
+     "cursos": [
+      {
+       "sigla": "IM0101",
+       "nombre": "Gráfica",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [
+        "MA1002"
+       ],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VI ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0311",
+       "nombre": "Circuitos integrados digitales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "FS0410"
+        ],
+        [
+         "IE0323",
+         "II0305"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0321",
+       "nombre": "Estructuras de computadoras digitales i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323",
+         "IE0423"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0523",
+       "nombre": "Sistemas digitales ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323",
+         "IE0423"
+        ],
+        [
+         "IE0117"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VII ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0424",
+       "nombre": "Laboratorio de diseño digital",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0523"
+        ],
+        [
+         "IE0321",
+         "IE0503"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo de ingeniería en computadoras",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "IE0527",
+       "nombre": "Ingeniería de comunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0405",
+         "II0305"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VIII ciclo",
+     "cursos": [
+      {
+       "sigla": "RP",
+       "nombre": "Repertorio",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "repertorio",
+       "espacio": true
+      },
+      {
+       "sigla": "IE0425",
+       "nombre": "Redes de computadoras",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321",
+         "IE0503"
+        ],
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo de microprocesadores espacio",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [
+    {
+     "nombre": "Espacio optativo de microprocesadores",
+     "cursos": [
+      {
+       "sigla": "IE0623",
+       "nombre": "Microprocesadores",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321",
+         "IE0503"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0624",
+       "nombre": "Laboratorio de microcontroladores",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323",
+         "IE0423"
+        ],
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Espacio optativo de ingeniería en computadoras",
+     "cursos": [
+      {
+       "sigla": "IE0118",
+       "nombre": "Arquitecturas paralelas y compiladores",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0301",
+       "nombre": "Laboratorio de sistemas incrustados",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321"
+        ],
+        [
+         "IE0117"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0411",
+       "nombre": "Diseño vlsi",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0311",
+         "IE0109"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0417",
+       "nombre": "Diseño de software para ingeniería",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0217"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0435",
+       "nombre": "Inteligencia artificial aplicada a la ingeniería eléctrica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0347",
+         "IE0409"
+        ],
+        [
+         "CI0202"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0449",
+       "nombre": "Visión por computador",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0305",
+         "IE0247"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0521",
+       "nombre": "Estructuras de computadoras digitales ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321",
+         "IE0503"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0621",
+       "nombre": "Verificación funcional del diseño de circuitos integrados",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0523"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0639",
+       "nombre": "Circuitos integrados fotónicos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0308"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0724",
+       "nombre": "Laboratorio de programación y microcomputadoras",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321",
+         "IE0503"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1003",
+       "nombre": "Temas especiales i en ingeniería",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1020",
+       "nombre": "Temas especiales i en electrónica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1021",
+       "nombre": "Temas especiales i en sistemas digitales con énfasis en control",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "control-electronico-digital",
+   "nombre": "Énfasis en control electrónico digital",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "IX ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0579",
+       "nombre": "Administración de sistemas",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0479",
+         "IE0470"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0599",
+       "nombre": "Anteproyecto de trabajo final de",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0499",
+         "IE0502"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0613",
+       "nombre": "Electrónica industrial",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0315",
+         "IE0416"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo opcional",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "X ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0541",
+       "nombre": "Seguridad ocupacional",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0501"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0679",
+       "nombre": "Ciencia de datos para la estimación y",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0405"
+        ],
+        [
+         "IE0579"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [
+    {
+     "nombre": "Lista de cursos optativos",
+     "cursos": [
+      {
+       "sigla": "IE0414",
+       "nombre": "Control y simulación de convertidores",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0432",
+       "nombre": "Laboratorio de control automático",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0433",
+       "nombre": "Instrumentación industrial",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0509",
+       "nombre": "Sistemas no lineales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0563",
+       "nombre": "Diseño de sistemas de iluminación",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0471",
+         "IE1071"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0571",
+       "nombre": "Diseño eléctrico industrial ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0471",
+         "IE1071"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0573",
+       "nombre": "Diseño de sistemas de señales en",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0471",
+         "IE1071"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0614",
+       "nombre": "Control e integración a la red de sistemas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ],
+        [
+         "IE0615"
+        ],
+        [
+         "IE0616"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0633",
+       "nombre": "Automatización industrial",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323"
+        ],
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0659",
+       "nombre": "Calidad de la energía eléctrica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0615"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0715",
+       "nombre": "Máquinas eléctricas iii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0516"
+        ],
+        [
+         "IE0115",
+         "IE0616"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0731",
+       "nombre": "Sistemas en tiempo discreto",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0733",
+       "nombre": "Control distribuido",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1103",
+       "nombre": "Temas especiales ii en ingeniería",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0499"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1114",
+       "nombre": "Temas especiales ii en control",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1115",
+       "nombre": "Temas especiales ii en telecomunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1116",
+       "nombre": "Temas especiales ii en electrónica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1117",
+       "nombre": "Temas especiales ii en máquinas eléctricas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0516"
+        ],
+        [
+         "IE0115",
+         "IE0616"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1119",
+       "nombre": "Temas especiales ii en sistemas digitales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321",
+         "IE0503"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Listado de cursos optativos opcionales",
+     "cursos": [
+      {
+       "sigla": "IE0321",
+       "nombre": "Estructuras de computadoras digitales i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323",
+         "IE0423"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0365",
+       "nombre": "Trasmisión de potencia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0416"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0469",
+       "nombre": "Sistemas de potencia i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0365",
+         "IE0665"
+        ],
+        [
+         "IE0615"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0471",
+       "nombre": "Diseño eléctrico industrial i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0315"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0527",
+       "nombre": "Ingeniería de comunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0405",
+         "II0305"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0615",
+       "nombre": "Máquinas eléctricas ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [
+        "IE0115",
+        "IE0616"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0616",
+       "nombre": "Laboratorio de maquinas eléctricas ii con énfasis en sistemas",
+       "creditos": 1,
+       "requisitos": [
+        [
+         "IE0116",
+         "IE0316"
+        ],
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [
+        "IE0615"
+       ],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sistemas-de-potencia",
+   "nombre": "Énfasis en sistemas de potencia",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "IX ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0579",
+       "nombre": "Administración de sistemas",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0479",
+         "IE0470"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0599",
+       "nombre": "Anteproyecto de trabajo final de graduación",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0499",
+         "IE0502"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0613",
+       "nombre": "Electrónica industrial",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0315",
+         "IE0416"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo opcional",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "X ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0541",
+       "nombre": "Seguridad ocupacional",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0501"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0679",
+       "nombre": "Ciencia de datos para la estimación y pronóstico de eventos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0405"
+        ],
+        [
+         "IE0579"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [
+    {
+     "nombre": "Lista de cursos optativos",
+     "cursos": [
+      {
+       "sigla": "IE0414",
+       "nombre": "Control y simulación de convertidores electrónicos de potencia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0432",
+       "nombre": "Laboratorio de control automático",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0433",
+       "nombre": "Instrumentación industrial",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0461",
+       "nombre": "Centrales y subestaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0516"
+        ],
+        [
+         "IE0115",
+         "IE0616"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0465",
+       "nombre": "Redes de distribución y transmisión",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0365",
+         "IE0665"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0509",
+       "nombre": "Sistemas no lineales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0563",
+       "nombre": "Diseño de sistemas de iluminación",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0471",
+         "IE1071"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0565",
+       "nombre": "Ingeniería de alta tensión",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0469",
+         "IE0669"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0569",
+       "nombre": "Sistemas de potencia ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0469",
+         "IE0669"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0571",
+       "nombre": "Diseño eléctrico industrial ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0471",
+         "IE1071"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0573",
+       "nombre": "Diseño de sistemas de señales en edificaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0471",
+         "IE1071"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Electrónicos de potencia",
+     "cursos": [
+      {
+       "sigla": "IE0614",
+       "nombre": "Control e integración a la red de sistemas de generación eólica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ],
+        [
+         "IE0615"
+        ],
+        [
+         "IE0616"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0633",
+       "nombre": "Automatización industrial",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323"
+        ],
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0659",
+       "nombre": "Calidad de la energía eléctrica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0615"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0715",
+       "nombre": "Máquinas eléctricas iii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0516"
+        ],
+        [
+         "IE0115",
+         "IE0616"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0731",
+       "nombre": "Sistemas en tiempo discreto",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0733",
+       "nombre": "Control distribuido",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0769",
+       "nombre": "Protección del sistema de potencia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0365"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0869",
+       "nombre": "Subestaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0365"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1103",
+       "nombre": "Temas especiales ii en ingeniería",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0499"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1114",
+       "nombre": "Temas especiales ii en control",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1117",
+       "nombre": "Temas especiales ii en máquinas eléctricas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0516"
+        ],
+        [
+         "IE0115",
+         "IE0616"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1118",
+       "nombre": "Temas especiales ii en sistemas de potencia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0365",
+         "IE0665"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1169",
+       "nombre": "Sobrevoltajes y coordinación de aislamiento",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0365"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Listado de cursos optativos opcionales",
+     "cursos": [
+      {
+       "sigla": "IE0321",
+       "nombre": "Estructuras de computadoras digitales i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323",
+         "IE0423"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0365",
+       "nombre": "Trasmisión de potencia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0416"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0469",
+       "nombre": "Sistemas de potencia i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0365",
+         "IE0665"
+        ],
+        [
+         "IE0615"
+        ],
+        [
+         "IE0516"
+        ],
+        [
+         "IE0616",
+         "IE0115"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0471",
+       "nombre": "Diseño eléctrico industrial i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0315"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0527",
+       "nombre": "Ingeniería de comunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0405",
+         "II0305"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0615",
+       "nombre": "Máquinas eléctricas ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [
+        "IE0115",
+        "IE0616"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0616",
+       "nombre": "Laboratorio de maquinas eléctricas ii con énfasis en sistemas",
+       "creditos": 1,
+       "requisitos": [
+        [
+         "IE0116",
+         "IE0316"
+        ],
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [
+        "IE0615"
+       ],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sistemas-de-comunicacion",
+   "nombre": "Énfasis en sistemas de comunicación",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "IX ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0579",
+       "nombre": "Administración de sistemas",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0479",
+         "IE0470"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0599",
+       "nombre": "Anteproyecto de trabajo final de graduación",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0499",
+         "IE0502"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0613",
+       "nombre": "Electrónica industrial",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0315",
+         "IE0416"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo opcional",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "X ciclo",
+     "cursos": [
+      {
+       "sigla": "IE0541",
+       "nombre": "Seguridad ocupacional",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0501"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0679",
+       "nombre": "Ciencia de datos para la estimación y pronóstico",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0405"
+        ],
+        [
+         "IE0579"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Bloque optativo",
+       "creditos": 6,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [
+    {
+     "nombre": "Lista de cursos optativos",
+     "cursos": [
+      {
+       "sigla": "IE0509",
+       "nombre": "Sistemas no lineales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0528",
+       "nombre": "Laboratorio de transmisión de datos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0529",
+       "nombre": "Sistemas móviles en comunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0530",
+       "nombre": "Laboratorio de telecomunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0573",
+       "nombre": "Diseño de sistemas de señales en edificaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0471",
+         "IE1071"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0627",
+       "nombre": "Conmutación telefónica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0629",
+       "nombre": "Sistemas de comunicación",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0633",
+       "nombre": "Automatización industrial",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323"
+        ],
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0727",
+       "nombre": "Ingeniería de radio",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0729",
+       "nombre": "Redes telefónicas",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0731",
+       "nombre": "Sistemas en tiempo discreto",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "IE0431"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0827",
+       "nombre": "Sistemas de transmisión en telecomunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Telecomunicaciones",
+     "cursos": [
+      {
+       "sigla": "IE0829",
+       "nombre": "Teoría de tráfico",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1103",
+       "nombre": "Temas especiales ii en ingeniería",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0499"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1115",
+       "nombre": "Temas especiales ii en telecomunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0527"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1116",
+       "nombre": "Temas especiales ii en electrónica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0413"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE1119",
+       "nombre": "Temas especiales ii en sistemas digitales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0321",
+         "IE0503"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Listado de cursos optativos opcionales",
+     "cursos": [
+      {
+       "sigla": "IE0321",
+       "nombre": "Estructuras de computadoras digitales i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0323",
+         "IE0423"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0365",
+       "nombre": "Trasmisión de potencia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0416"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0469",
+       "nombre": "Sistemas de potencia i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0365",
+         "IE0665"
+        ],
+        [
+         "IE0615"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0471",
+       "nombre": "Diseño eléctrico industrial i",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0315"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0527",
+       "nombre": "Ingeniería de comunicaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0307"
+        ],
+        [
+         "IE0405",
+         "II0305"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0615",
+       "nombre": "Máquinas eléctricas ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "IE0409",
+         "IE0347"
+        ],
+        [
+         "IE0116",
+         "IE0316"
+        ]
+       ],
+       "correquisitos": [
+        "IE0115",
+        "IE0616"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "IE0616",
+       "nombre": "Laboratorio de maquinas eléctricas ii",
+       "creditos": 1,
+       "requisitos": [
+        [
+         "IE0116",
+         "IE0316"
+        ],
+        [
+         "IE0409",
+         "IE0347"
+        ]
+       ],
+       "correquisitos": [
+        "IE0615"
+       ],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "enfasisPorDefecto": {
+  "principal": "electronica-y-telecomunicaciones"
+ },
+ "huella": "dcb3364f5541"
+}

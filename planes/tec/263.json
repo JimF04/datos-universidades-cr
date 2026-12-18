@@ -1,0 +1,248 @@
+{
+ "id": "263",
+ "universidad": "TEC",
+ "carrera": "Maestría Administración de Empresas",
+ "codigo": "263",
+ "nombre": "Plan 263 · MAESTRIA EN ADMINISTRACION DE EMPRESAS CON ENFASIS EN RECURSOS HUMANOS",
+ "grado": "Maestría",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "AM1001",
+     "nombre": "Teoría de la organización",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "AM1002",
+     "nombre": "Contabilidad gerencial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "AM2305",
+     "nombre": "Entorno económico",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "AM1003",
+     "nombre": "Estadística aplicada a los negocios",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "AM2401",
+     "nombre": "Gerencia de mercadeo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "AM1004",
+     "nombre": "Gerencia de talento humano",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "AM1102",
+     "nombre": "Gerencia financiera",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "AM1005",
+     "nombre": "Gerencia de la calidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "AM2203",
+     "nombre": "Estrategia empresarial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 10",
+   "cursos": [
+    {
+     "sigla": "AM2103",
+     "nombre": "Formulación y evaluación proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 11",
+   "cursos": [
+    {
+     "sigla": "AM1014",
+     "nombre": "Estrategia de talento humano",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 12",
+   "cursos": [
+    {
+     "sigla": "AM1015",
+     "nombre": "Comportamiento y desarrollo de la organización",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 13",
+   "cursos": [
+    {
+     "sigla": "AM1016",
+     "nombre": "Tendencias en talento humano",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1015"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 14",
+   "cursos": [
+    {
+     "sigla": "AM1017",
+     "nombre": "Seminario de investigación - recursos humanos",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "AM1016"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 15",
+   "cursos": [
+    {
+     "sigla": "AM1018",
+     "nombre": "Trabajo final de graduación recursos humanos",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "AM1017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

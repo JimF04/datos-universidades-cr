@@ -1,0 +1,238 @@
+{
+ "id": "1400",
+ "universidad": "TEC",
+ "carrera": "Supervisión de Producción",
+ "codigo": "1400",
+ "nombre": "Plan 1400 · SUPERVISION DE PRODUCCION",
+ "grado": "Asociado",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1102",
+     "nombre": "Comunicación oral y escrita",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1307",
+     "nombre": "Introducción al derecho laboral",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1109",
+     "nombre": "Matemática para técnicos i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2601",
+     "nombre": "Fundamentos de seguridad e higiene ocupacional",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP1401",
+     "nombre": "Administración de la producción",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MA2110",
+     "nombre": "Matemática para técnicos ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1110",
+     "nombre": "Dibujo técnico i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP2203",
+     "nombre": "Administración de personal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP2402",
+     "nombre": "Cálculo de costos y presupuestos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "QU1901",
+     "nombre": "Elementos de química",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP2301",
+     "nombre": "Manejo de materiales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP3404",
+     "nombre": "Estadística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA2110"
+      ],
+      [
+       "SP1401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MI1100",
+     "nombre": "Fundamentos de mantenimiento",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP3304",
+     "nombre": "Tiempos y movimientos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA2110"
+      ],
+      [
+       "SP3404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP3305",
+     "nombre": "Procesos físicos y químicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP3306",
+     "nombre": "Control de calidad",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "SP3404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "SP4000",
+     "nombre": "Proyecto",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP4305",
+     "nombre": "Distribución de planta",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI1110"
+      ],
+      [
+       "SP2301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP4306",
+     "nombre": "Control de inventarios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SP2402"
+      ],
+      [
+       "SP3304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP4307",
+     "nombre": "Programación y control de la producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SP3304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

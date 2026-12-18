@@ -1,0 +1,244 @@
+{
+ "id": "262",
+ "universidad": "TEC",
+ "carrera": "Maestría Administración de Empresas",
+ "codigo": "262",
+ "nombre": "Plan 262 · MAESTRIA EN ADMINISTRACION DE EMPRESAS CON ENFASIS EN MERCADEO",
+ "grado": "Maestría",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "AM1001",
+     "nombre": "Teoría de la organización",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "AM1002",
+     "nombre": "Contabilidad gerencial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "AM2305",
+     "nombre": "Entorno económico",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "AM1003",
+     "nombre": "Estadística aplicada a los negocios",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "AM2401",
+     "nombre": "Gerencia de mercadeo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "AM1004",
+     "nombre": "Gerencia de talento humano",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "AM1102",
+     "nombre": "Gerencia financiera",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "AM1005",
+     "nombre": "Gerencia de la calidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "AM2203",
+     "nombre": "Estrategia empresarial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 10",
+   "cursos": [
+    {
+     "sigla": "AM2103",
+     "nombre": "Formulación y evaluación proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 11",
+   "cursos": [
+    {
+     "sigla": "AM2405",
+     "nombre": "Investigación de mercados",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 12",
+   "cursos": [
+    {
+     "sigla": "AM1011",
+     "nombre": "Comunicación integrada de mercadeo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2405"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 13",
+   "cursos": [
+    {
+     "sigla": "AM2406",
+     "nombre": "Gerencia de ventas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 14",
+   "cursos": [
+    {
+     "sigla": "AM1012",
+     "nombre": "Seminario de investigación - mercadeo",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "AM2406"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 15",
+   "cursos": [
+    {
+     "sigla": "AM1013",
+     "nombre": "Trabajo final de graduación mercadeo",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "AM1012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

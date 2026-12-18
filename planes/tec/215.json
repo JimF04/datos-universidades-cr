@@ -1,0 +1,701 @@
+{
+ "id": "215",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Administración de Empresas",
+ "codigo": "215",
+ "nombre": "Plan 215 · LICENCIATURA AE ENFASIS RECURSOS HUMANOS 1988...",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AE1122",
+     "nombre": "Contabilidad i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE1217",
+     "nombre": "Teoría administrativa i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1301",
+     "nombre": "Matemática básica para administración",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AE1123",
+     "nombre": "Contabilidad ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE1122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE1218",
+     "nombre": "Teoría administrativa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE1217"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1105",
+     "nombre": "Comunicación ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1302",
+     "nombre": "Cálculo para administración",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AE1308",
+     "nombre": "Economía básica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE2124",
+     "nombre": "Contabilidad iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE1123"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE2219",
+     "nombre": "Comportamiento organizacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE1218"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AE2125",
+     "nombre": "Matemática financiera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE2309",
+     "nombre": "Microeconomía para administración",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE1308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE2505",
+     "nombre": "Estadística i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE2701",
+     "nombre": "Computación administrativa i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AE2126",
+     "nombre": "Contabilidad de costos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE1123"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE2310",
+     "nombre": "Macroeconomía para administración",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE1308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE2506",
+     "nombre": "Estadística ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE2505"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE2702",
+     "nombre": "Computación administrativa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE2701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AE2220",
+     "nombre": "Análisis administrativo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE2219"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE3127",
+     "nombre": "Administración financiera i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE2125"
+      ],
+      [
+       "AE2126"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1301",
+     "nombre": "Derecho administrativo y fiscal",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AE3128",
+     "nombre": "Administración financiera ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE3127"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4129",
+     "nombre": "Auditoría i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE2124"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4225",
+     "nombre": "Administración pública",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AE2220"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3307",
+     "nombre": "Investigación de operaciones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE2506"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AE3221",
+     "nombre": "Desarrollo organizacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE2219"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE3222",
+     "nombre": "Administración de recursos humanos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE2219"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE3411",
+     "nombre": "Mercadotecnia i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE2505"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE3601",
+     "nombre": "Metodología de la investigación para administración",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AE2506"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "AE3412",
+     "nombre": "Mercadotecnia ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3411"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4130",
+     "nombre": "Formulación y evaluación de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE3128"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4223",
+     "nombre": "Administración de recursos humanos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3222"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "AE4224",
+     "nombre": "Estrategia empresarial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE3128"
+      ],
+      [
+       "AE3412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5000",
+     "nombre": "Proyecto",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AE2702"
+      ],
+      [
+       "AE3221"
+      ],
+      [
+       "AE3601"
+      ],
+      [
+       "AE4129"
+      ],
+      [
+       "AE4130"
+      ],
+      [
+       "AE4223"
+      ],
+      [
+       "AE4225"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3510",
+     "nombre": "Administración de la producción",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "PI3307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 11",
+   "cursos": [
+    {
+     "sigla": "CS5301",
+     "nombre": "Seminario de derecho laboral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE4223"
+      ],
+      [
+       "CS2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5000",
+     "nombre": "Optativa i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE5000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "LA5225",
+     "nombre": "Psicosociología organizacional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE3221"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5301",
+     "nombre": "Políticas económicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 12",
+   "cursos": [
+    {
+     "sigla": "LA5001",
+     "nombre": "Optativa ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE5000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "LA5226",
+     "nombre": "Planificación desarrollo de recursos humanos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE4223"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5227",
+     "nombre": "Desarrollo gerencial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE4224"
+      ],
+      [
+       "LA5225"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5228",
+     "nombre": "Sistemas de compensación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CS5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 13",
+   "cursos": [
+    {
+     "sigla": "LA6005",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "LA5000"
+      ],
+      [
+       "LA5001"
+      ],
+      [
+       "LA5226"
+      ],
+      [
+       "LA5227"
+      ],
+      [
+       "LA5228"
+      ],
+      [
+       "LA5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

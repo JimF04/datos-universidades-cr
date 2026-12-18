@@ -1,0 +1,123 @@
+{
+ "id": "15029-1",
+ "universidad": "UNA",
+ "carrera": "Preparación y Readaptación Física Deportiva",
+ "nombre": "Licenciatura en Preparación y Readaptación Físico Deportiva",
+ "codigo": "LI-PRFIDE 2023-10",
+ "grado": "Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/15029",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/15029/Licenciatura%20en%20Preparacio%cc%81n%20y%20Readaptacio%cc%81n%20Fi%cc%81sico%20Deportiva.pdf?sequence=1&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "CDT500",
+     "nombre": "Métodos avanzados de entrenamiento",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDT501",
+     "nombre": "Modelos de planificación en deportes individuales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDT502",
+     "nombre": "Mecanismos y prevención de lesiones",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDT503",
+     "nombre": "Control de la carga de entrenamiento",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo libre",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CDT504",
+     "nombre": "Modalidades de Graduación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDT505",
+     "nombre": "Modelos de planificación en deportes colectivos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDT506",
+     "nombre": "Métodos y estrategias para la gestión de la fatiga",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDT507",
+     "nombre": "Determinación, selección y promoción del talento deportivo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDT508",
+     "nombre": "Valoración y control del proceso de readaptación físico-deportiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDT509",
+     "nombre": "Programación y metodología para la readaptación físico-deportiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "CDT510",
+     "nombre": "Trabajo final de Graduación",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "667779763ac5"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "2350",
+ "universidad": "TEC",
+ "carrera": "Maestría en Diseño y Construcción Sostenible",
+ "codigo": "2350",
+ "nombre": "Plan 2350 · MAESTRIA EN DISEÑO Y CONSTRUCCION SOSTENIBLE (MODALIDAD PROFESIONAL)",
+ "grado": "Maestría",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "DC1101",
+     "nombre": "Fundamentos de la sostenibilidad",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "DC1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1102",
+     "nombre": "Seminario: el diseño como hecho holístico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "DC1103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1103",
+     "nombre": "Taller 1: materiales y sistemas de construcción",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "DC1101"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "DC1201",
+     "nombre": "La sostenibilidad integral",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DC1101"
+      ]
+     ],
+     "correquisitos": [
+      "DC1203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1202",
+     "nombre": "Legislación, normativa y evaluación ambiental de las edificaciones",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1203",
+     "nombre": "Taller 2: insumos y herramientas aplicadas para la sostenibilidad de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DC1101"
+      ],
+      [
+       "DC1103"
+      ]
+     ],
+     "correquisitos": [
+      "DC1201"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "DC1301",
+     "nombre": "Seminario: sistemas sostenibles de equipamiento e instalaciones",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1302",
+     "nombre": "Seminario: la construcción como actividad socio-productiva",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1303",
+     "nombre": "Taller 3: diseño bioclimático para proyectos sostenibles",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DC1203"
+      ]
+     ],
+     "correquisitos": [
+      "DC1201"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "DC1401",
+     "nombre": "Principios de administración de proyectos sostenibles",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "DC1402"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DC1402",
+     "nombre": "Taller 4: construcción sostenible",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DC1303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "DC2501",
+     "nombre": "Taller 5: diseño y construcción de proyectos sostenibles",
+     "creditos": 14,
+     "requisitos": [
+      [
+       "DC1402"
+      ]
+     ],
+     "correquisitos": [
+      "DC1401"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 6",
+   "cursos": [
+    {
+     "sigla": "DC2602",
+     "nombre": "Trabajo final de maestria",
+     "creditos": 14,
+     "requisitos": [
+      [
+       "DC2501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

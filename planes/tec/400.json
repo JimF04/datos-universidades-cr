@@ -1,0 +1,506 @@
+{
+ "id": "400",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Computación",
+ "codigo": "400",
+ "nombre": "Plan 400 · COMPUTACION ADMINISTRATIVA 1979-1985",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CA1001",
+     "nombre": "Fundamentos de computación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA1107",
+     "nombre": "Programación 1",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CA2102",
+     "nombre": "Programación 2",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA1001"
+      ],
+      [
+       "CA1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA2105",
+     "nombre": "Estructura de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA1001"
+      ],
+      [
+       "CA1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AE3121",
+     "nombre": "Contabilidad básica i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE6301",
+     "nombre": "Economía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA3103",
+     "nombre": "Programación iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA3106",
+     "nombre": "Organización de archivos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2102"
+      ],
+      [
+       "CA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA3502",
+     "nombre": "Análisis estadístico i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AE4122",
+     "nombre": "Contabilidad básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4215",
+     "nombre": "Análisis administrativo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE4208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA4108",
+     "nombre": "Lenguajes de programación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA4401",
+     "nombre": "Estructura de computadoras i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA4501",
+     "nombre": "Métodos numéricos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA4503",
+     "nombre": "Análisis estadístico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA3502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AE5116",
+     "nombre": "Contabilidad de costos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE4122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA5201",
+     "nombre": "Sistemas de información 1",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE4215"
+      ],
+      [
+       "CA3103"
+      ]
+     ],
+     "correquisitos": [
+      "CA5303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA5204",
+     "nombre": "Análisis de operaciones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2105"
+      ],
+      [
+       "CA4503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA5303",
+     "nombre": "Bases de datos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA3106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA5404",
+     "nombre": "Estructura de computadoras ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA4401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AE5120",
+     "nombre": "Finanzas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE5116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA6202",
+     "nombre": "Sistemas de información 2",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA5201"
+      ],
+      [
+       "CA5303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA6301",
+     "nombre": "Sistemas de computo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA5404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA6402",
+     "nombre": "Arquitectura de computadoras",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA5404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI6203",
+     "nombre": "Análisis económico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE5116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CA7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "CA4108"
+      ],
+      [
+       "CA5204"
+      ],
+      [
+       "CA6202"
+      ],
+      [
+       "CA6301"
+      ],
+      [
+       "CA6402"
+      ],
+      [
+       "PI6203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AE6216",
+     "nombre": "Administración de recursos humanos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA8003",
+     "nombre": "Optativa i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CA8206",
+     "nombre": "Proyecto de sistemas de información",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "CA6202"
+      ],
+      [
+       "CA7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA8302",
+     "nombre": "Sistemas operativos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA6301"
+      ],
+      [
+       "CA6402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

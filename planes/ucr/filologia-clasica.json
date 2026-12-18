@@ -1,0 +1,1363 @@
+{
+ "id": "filologia-clasica",
+ "universidad": "UCR",
+ "carrera": "Filología Clásica",
+ "nombre": "Plan 1",
+ "codigo": "120102",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Letras/Filologia/120102-2.pdf",
+ "pdf": "filologia-clasica.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Letras/Filologia/120102-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FL1119",
+     "nombre": "Introducción a la filología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2019",
+     "nombre": "Introducción a los estudios clásicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2322",
+     "nombre": "Teoría literaria i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2318",
+     "nombre": "Latín básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FL1048",
+     "nombre": "Sintaxis española i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2021",
+     "nombre": "Introducción a la mitología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2308",
+     "nombre": "Teoría literaria ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL2322"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2319",
+     "nombre": "Latín básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL2318"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2320",
+     "nombre": "Latín intermedio i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL2319"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3005",
+     "nombre": "Griego básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2324",
+     "nombre": "Literatura griega i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2049",
+     "nombre": "Mitología griega",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "FL5276",
+     "nombre": "Preceptiva y retórica clásicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2321",
+     "nombre": "Latín intermedio ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL2320"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3006",
+     "nombre": "Griego básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL3005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2002",
+     "nombre": "Literatura griega ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2324"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2323",
+     "nombre": "Literatura latina i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL1021",
+     "nombre": "Mitología romana",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "FL3203",
+     "nombre": "Latín avanzado i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2321"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3105",
+     "nombre": "Griego intermedio i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3001",
+     "nombre": "Introducción a la lingüística i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL1048"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3023",
+     "nombre": "Seminario de literatura griega",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2324"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2004",
+     "nombre": "Literatura latina ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2323"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "FL3204",
+     "nombre": "Latín avanzado ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3106",
+     "nombre": "Griego intermedio ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3022",
+     "nombre": "Seminario de literatura latina",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3002",
+     "nombre": "Introducción a la lingüística ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL4000",
+     "nombre": "Seminario de teatro griego",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "FL3205",
+     "nombre": "Griego avanzado i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL1027",
+     "nombre": "Seminario de traducción grecolatina",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3106"
+      ],
+      [
+       "FL3203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3009",
+     "nombre": "Sánscrito básico i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F1008",
+     "nombre": "Filosofía clásica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "FL3206",
+     "nombre": "Griego avanzado ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3317",
+     "nombre": "Tradición clásica en la literatura occidental i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3010",
+     "nombre": "Sánscrito básico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5224",
+     "nombre": "Literatura sánscrita",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "FL5268",
+     "nombre": "Literatura en lengua latina",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5266",
+     "nombre": "Lingüística latina",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2321"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3318",
+     "nombre": "Tradición clásica en la literatura occidental ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "FL5270",
+     "nombre": "Literatura en lengua griega",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5267",
+     "nombre": "Lingüística griega",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3024",
+     "nombre": "Categorías míticas en la literatura greco-latina",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Cursos optativos",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos del bachillerato en filología clásica",
+   "cursos": [
+    {
+     "sigla": "FL1036",
+     "nombre": "Tecnología y producción textual i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL1041",
+     "nombre": "Mitología de la india",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2033",
+     "nombre": "La oratoria y el discurso político costarricense",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2047",
+     "nombre": "La mujer en la antigüedad griega",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2324"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2048",
+     "nombre": "Latín de conversación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2319"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2203",
+     "nombre": "Introducción a la oratoria",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2232",
+     "nombre": "Seminario de mitología indígena",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3025",
+     "nombre": "Filología de la edad media y el renacimiento",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3120",
+     "nombre": "Seminario de mitología griega",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3121",
+     "nombre": "Seminario de comedia antigua",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2323"
+      ],
+      [
+       "FL2324"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3157",
+     "nombre": "Rabindranath tagore y su obra",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3309",
+     "nombre": "Historia de la filología clásica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL4140",
+     "nombre": "Etimologías del léxico científico occidental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL4164",
+     "nombre": "La tragedia griega en el teatro occidental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2324"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5003",
+     "nombre": "Seminario sobre creta y micenas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5231",
+     "nombre": "Etruscología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cursos de otros departamentos",
+   "cursos": [
+    {
+     "sigla": "FL1049",
+     "nombre": "Sintaxis española ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL1048"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2224",
+     "nombre": "Literatura latinoamericana i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2225",
+     "nombre": "Literatura latinoamericana ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL2224"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2226",
+     "nombre": "Literatura latinoamericana iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL2225"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2227",
+     "nombre": "Literatura latinoamericana iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL2226"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2307",
+     "nombre": "Historiografía literaria",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3007",
+     "nombre": "Morfología española",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3013",
+     "nombre": "Expresión escrita i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3007"
+      ],
+      [
+       "FL1048"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3207",
+     "nombre": "Gramática histórica española i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL2319"
+      ],
+      [
+       "FL3001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3208",
+     "nombre": "Gramática histórica española ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FL3207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3212",
+     "nombre": "Expresión oral",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos de la licenciatura en filología clásica",
+   "cursos": [
+    {
+     "sigla": "FL2029",
+     "nombre": "Análisis del drama clásico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3109",
+     "nombre": "Sánscrito intermedio i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3110",
+     "nombre": "Sánscrito intermedio ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3123",
+     "nombre": "Estructura del pensamiento mítico en el texto literario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3213",
+     "nombre": "Latín vulgar",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2321"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3307",
+     "nombre": "Filología románica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3308",
+     "nombre": "Filología románica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL4016",
+     "nombre": "Seminario de métrica grecolatina",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2319"
+      ],
+      [
+       "FL3006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL4142",
+     "nombre": "Gramática histórica griega",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL4143",
+     "nombre": "Gramática histórica latina",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL4147",
+     "nombre": "Sánscrito avanzado i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5034",
+     "nombre": "Cicerón a través de sus cartas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2321"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5126",
+     "nombre": "Seminario de latín medieval",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2321"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5147",
+     "nombre": "Sánscrito avanzado ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL4147"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5269",
+     "nombre": "Seminario de la edad de augusto",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2323"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5271",
+     "nombre": "Seminario de la edad de pericles",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2324"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5284",
+     "nombre": "Lingüística indoeuropea",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cursos del departamento de filología clásica",
+   "cursos": [
+    {
+     "sigla": "FL1047",
+     "nombre": "Huellas culturales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2064",
+     "nombre": "Literatura y pragmática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2102",
+     "nombre": "Dialógica de la cultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2205",
+     "nombre": "Literatura comparada i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2206",
+     "nombre": "Literatura comparada ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3030",
+     "nombre": "Literatura y estética",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3032",
+     "nombre": "Semiótica general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3033",
+     "nombre": "Literatura latinoamericana e historia social",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL3034",
+     "nombre": "Literatura europea e historia social",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL4005",
+     "nombre": "Lectura de roland barthes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL4146",
+     "nombre": "Lingüística diacrónica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5023",
+     "nombre": "Análisis del discurso",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5026",
+     "nombre": "Lengua y cultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5030",
+     "nombre": "Sociocrítica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5031",
+     "nombre": "Sociocrítica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL5030"
+      ],
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5036",
+     "nombre": "Temas de retórica general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5133",
+     "nombre": "Sociolingüística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5165",
+     "nombre": "Traductología: teoría y práctica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5202",
+     "nombre": "Semántica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5206",
+     "nombre": "Escuelas gramaticales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5214",
+     "nombre": "Morfosintaxis",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FL3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL5235",
+     "nombre": "Lexicografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "4d4fc3910cca"
+}

@@ -1,0 +1,154 @@
+{
+ "id": "1402",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Seguridad Laboral e Higiene Ambiental",
+ "codigo": "1402",
+ "nombre": "Plan 1402 · SEGURIDAD E HIGIENE OCUPACIONAL",
+ "grado": "Asociado",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "MA1101",
+     "nombre": "Matemática general",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1110",
+     "nombre": "Dibujo técnico i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1560",
+     "nombre": "Procesos metalmecánicos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MI1110"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MI3112",
+     "nombre": "Dibujo técnico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI1110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SO2402",
+     "nombre": "Seguridad ocupacional ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "PI3301",
+     "nombre": "Fundamentos de programación de la producción",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "PI4109",
+     "nombre": "Procesos en la industria",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI4302",
+     "nombre": "Elementos de localización y distribución de planta",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MI3112"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO4406",
+     "nombre": "Administración en seguridad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO4408",
+     "nombre": "Proyecto",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "PI3301"
+      ]
+     ],
+     "correquisitos": [
+      "SO4406"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

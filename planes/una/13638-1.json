@@ -1,0 +1,109 @@
+{
+ "id": "13638-1",
+ "universidad": "UNA",
+ "carrera": "Biología - Énfasis en Biología Tropical",
+ "nombre": "Licenciatura en Biología Tropical",
+ "codigo": "",
+ "grado": "Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13638",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13638/EC%20LIC%20BIOLO%20TROPICAL.pdf?sequence=3&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "MAT001",
+     "nombre": "Matemática general Por Visualización de datos y comunicación asignar científica Por asignar Por asignar",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "MAT002",
+     "nombre": "Cálculo I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QUX103",
+     "nombre": "Fundamentos de Química",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QUX103L",
+     "nombre": "Laboratorio de Fundamentos de Química Por Introducción al Trabajo de Campo y asignar Recolecta de Datos Por asignar",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "FIY310L",
+     "nombre": "Laboratorio de Física para Otras Carreras",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QUX104",
+     "nombre": "Biorgánica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QUX104L",
+     "nombre": "Laboratorio de Biorgánica",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo Libre Por asignar Por Manejo y Visualización de Datos Biológicos asignar I Por asignar Por asignar Por asignar Por asignar",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo II",
+   "cursos": [
+    {
+     "sigla": "LIX410",
+     "nombre": "Inglés integrado para otras carreras I Por asignar Por asignar Por asignar Por asignar Por Manejo y Visualización de Datos Biológicos asignar II Por asignar Por asignar Por asignar Por asignar Por asignar Por asignar Por asignar Por Análisis de Datos Espaciales para Ciencias asignar Biológicas Por asignar Por asignar Por asignar Por asignar Gestión de Áreas de Conservación, Por asignar situ Por Monitoreo y Conservación de Ecosistemas asignar con Sensores Remotos Por asignar Por Gestión y Conservación de Ambientes asignar Acuáticos Por asignar Por asignar Por asignar Por asignar Por asignar Por Competencias Socioemocionales y Éticas asignar en Biología Por asignar Por Gestión de Empresas y Emprendimientos asignar Aplicados a la Biología Por Divulgación Científica y Liderazgo en asignar Ciencias Biológicas Por Participación Sociocomunitaria en la asignar Gestión Integral de los Recursos Naturales Por asignar Por asignar Por asignar",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "0b091f108e1b"
+}

@@ -1,0 +1,690 @@
+{
+ "id": "ciencias-actuariales",
+ "universidad": "UCR",
+ "carrera": "Ciencias Actuariales",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Basicas/Ciencias_Actuariales/210402-2.pdf",
+ "pdf": "ciencias-actuariales.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Basicas/Ciencias_Actuariales/210402-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "CA0151",
+     "nombre": "Cálculo diferencial e integral i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MA0001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0101",
+     "nombre": "Introducción a ciencias actuariales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RPI",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "EC1100",
+     "nombre": "Introducción a la economía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "CA0251",
+     "nombre": "Cálculo diferencial e integral ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0151"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0252",
+     "nombre": "Álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0151"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PC0200",
+     "nombre": "Contabilidad básica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DN0101",
+       "EC1100"
+      ],
+      [
+       "PC0170",
+       "XE0156"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "CI0112",
+     "nombre": "Programación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI0110",
+       "MA0250",
+       "CA0251"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0351",
+     "nombre": "Cálculo diferencial e integral en varias variables",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0251"
+      ],
+      [
+       "CA0252"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0352",
+     "nombre": "Introducción al análisis matemático en una variable",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0251"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EC2100",
+     "nombre": "Teoría microeconómica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EC1100"
+      ],
+      [
+       "MA1001",
+       "MA0250"
+      ],
+      [
+       "MA0213",
+       "CA0151"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "CA0203",
+     "nombre": "Teoría del interés",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0101"
+      ],
+      [
+       "CA0251"
+      ],
+      [
+       "PC0200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0204",
+     "nombre": "Herramientas de ciencia de datos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0101"
+      ],
+      [
+       "CI0112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0721",
+     "nombre": "Probabilidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0351"
+      ],
+      [
+       "CA0352"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EC3200",
+     "nombre": "Teoría macroeconómica i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EC2100",
+       "XE0160"
+      ],
+      [
+       "MA1023"
+      ],
+      [
+       "MA0450",
+       "CA0351"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "CA0303",
+     "nombre": "Estadística actuarial i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0720",
+       "CA0721"
+      ],
+      [
+       "CA0204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0305",
+     "nombre": "Herramientas de ciencia de datos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0821",
+     "nombre": "Procesos estocásticos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0721"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0306",
+     "nombre": "Contingencias de vida i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0721"
+      ],
+      [
+       "CA0203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "CA0307",
+     "nombre": "Estadística actuarial ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0303"
+      ],
+      [
+       "CA0305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0501",
+     "nombre": "Análisis numérico i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CI1101"
+      ],
+      [
+       "MA0450",
+       "CA0721"
+      ],
+      [
+       "CA0305"
+      ],
+      [
+       "MA0460",
+       "CA0821"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0308",
+     "nombre": "Valoración de instrumentos financieros i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0821"
+      ],
+      [
+       "CA0203"
+      ],
+      [
+       "EC3200"
+      ]
+     ],
+     "correquisitos": [
+      "CA0307"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0309",
+     "nombre": "Contingencias de vida ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "CA0411",
+     "nombre": "Análisis de datos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0412",
+     "nombre": "Pensiones i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0308"
+      ],
+      [
+       "CA0309"
+      ]
+     ],
+     "correquisitos": [
+      "CA0414"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0413",
+     "nombre": "Seguros de no-vida i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0307"
+      ],
+      [
+       "CA0309"
+      ],
+      [
+       "CA0821"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0414",
+     "nombre": "Modelos lineales y de sobrevivencia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0307"
+      ]
+     ],
+     "correquisitos": [
+      "CA0412"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "CA0415",
+     "nombre": "Series de tiempo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0414"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0416",
+     "nombre": "Seguros de no-vida ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0413"
+      ],
+      [
+       "CA0414"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0417",
+     "nombre": "Riesgos en entidades financieras i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0411"
+      ],
+      [
+       "CA0413"
+      ],
+      [
+       "CA0414"
+      ],
+      [
+       "CA0308"
+      ]
+     ],
+     "correquisitos": [
+      "CA0415"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0418",
+     "nombre": "Práctica actuarial",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "CA0412"
+      ]
+     ],
+     "correquisitos": [
+      "CA0416",
+      "CA0417"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "CA0513",
+     "nombre": "Valoración de instrumentos financieros ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0511",
+     "nombre": "Pensiones ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0412"
+      ],
+      [
+       "CA0417"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0514",
+     "nombre": "Temas avanzados de seguros",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0416"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0602",
+     "nombre": "Introducción a la optimización",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "CA0510",
+     "nombre": "Análisis de estados financieros",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0410",
+       "CA0417"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0515",
+     "nombre": "Riesgos en entidades financieras ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0417"
+      ],
+      [
+       "CA0513"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0516",
+     "nombre": "Seminario de investigación actuarial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0511"
+      ],
+      [
+       "CA0514"
+      ]
+     ],
+     "correquisitos": [
+      "CA0515"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA0512",
+     "nombre": "Análisis de datos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA0411"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "f2681591096c"
+}

@@ -1,0 +1,249 @@
+{
+ "id": "2012",
+ "universidad": "TEC",
+ "carrera": "Gerencia de Proyectos",
+ "codigo": "2012",
+ "nombre": "Plan 2012 · MAESTRIA PROFESIONAL EN GERENCIA DE PROYECTOS CON ENFASIS EN CONSTRUCCION",
+ "grado": "Maestría",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "GP0100",
+     "nombre": "Estrategia y gerencia de proyectos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "GP0102",
+     "nombre": "Formulación de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "GP0103",
+     "nombre": "Evaluación financiera de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "GP0201",
+     "nombre": "Gerencia de proyectos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "GP0202",
+     "nombre": "Gerencia de proyectos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "GP0203",
+     "nombre": "Gerencia de proyectos iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "GP0204",
+     "nombre": "Técnicas y herramientas para gerencia de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "GP0205",
+     "nombre": "Oficina de proyectos y portafolios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "GP0206",
+     "nombre": "Habilidades gerenciales para la administración de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 10",
+   "cursos": [
+    {
+     "sigla": "GP2524",
+     "nombre": "Electiva i énfasis en proyectos en construcción",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 11",
+   "cursos": [
+    {
+     "sigla": "GP2525",
+     "nombre": "Electiva ii énfasis en proyectos en construcción",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 12",
+   "cursos": [
+    {
+     "sigla": "GP3912",
+     "nombre": "Seminario de metodología de investigación en el énfasis en construcción",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "GP2525"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 13",
+   "cursos": [
+    {
+     "sigla": "GP3915",
+     "nombre": "Seminario de investigación i en el énfasis en contrucción",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "GP3912"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 14",
+   "cursos": [
+    {
+     "sigla": "GP3914",
+     "nombre": "Seminario de investigación ii en el énfasis en construcción",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "GP3915"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

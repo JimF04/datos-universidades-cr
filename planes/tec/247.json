@@ -1,0 +1,183 @@
+{
+ "id": "247",
+ "universidad": "TEC",
+ "carrera": "Maestría en Investigación Empresarial",
+ "codigo": "247",
+ "nombre": "Plan 247 · MAESTRIA EN INVESTIGACION EMPRESARIAL",
+ "grado": "Maestría",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "IE1101",
+     "nombre": "Análisis de redes en investigación empresarial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE1102",
+     "nombre": "Seminario de investigación empresarial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE1103",
+     "nombre": "Técnicas estadísticas para la investigación empresarial i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE1104",
+     "nombre": "Producción y divulgación científicas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "IE1201",
+     "nombre": "Investigación en emprendimiento y pymes",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE1202",
+     "nombre": "Seminario de investigación empresarial cualitativa",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IE1101"
+      ],
+      [
+       "IE1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE1203",
+     "nombre": "Técnicas estadísticas para la investigación empresarial ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IE1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE1204",
+     "nombre": "Investigación en innovación empresarial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "IE2101",
+     "nombre": "Investigación en alianzas estratégicas para la internacionalización de empresas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IE1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE2102",
+     "nombre": "Investigación en gestión del conocimiento y el talento humano",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IE1204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE2103",
+     "nombre": "Seminario de investigación experimental",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IE1203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IE2104",
+     "nombre": "Propuesta de investigación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IE1202"
+      ],
+      [
+       "IE1203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "IE2201",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 16,
+     "requisitos": [
+      [
+       "IE1101"
+      ],
+      [
+       "IE2101"
+      ],
+      [
+       "IE2102"
+      ],
+      [
+       "IE2103"
+      ],
+      [
+       "IE2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

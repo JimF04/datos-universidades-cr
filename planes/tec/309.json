@@ -1,0 +1,301 @@
+{
+ "id": "309",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Agronomía",
+ "codigo": "309",
+ "nombre": "Plan 309 · PLAN TRANSITORIO ESPECIAL-ECAG-2001",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "AG2303",
+     "nombre": "Estadística para agronomía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1201",
+     "nombre": "Botánica general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1202",
+     "nombre": "Laboratorio botánica general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "BI3409",
+     "nombre": "Fundamentos de ecología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "BI1201"
+      ],
+      [
+       "BI1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3102",
+     "nombre": "Sociología rural",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2402",
+     "nombre": "Laboratorio fundamentos química orgánica",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU2407"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2407",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU2402"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "AG2201",
+     "nombre": "Fisiología vegetal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1201"
+      ],
+      [
+       "BI1202"
+      ]
+     ],
+     "correquisitos": [
+      "AG2207"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG2207",
+     "nombre": "Patología vegetal",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "AG2201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3209",
+     "nombre": "Fitomejoramiento",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "AG2206",
+     "nombre": "Fertilizantes",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG2208",
+     "nombre": "Entomología económica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AG2207"
+      ],
+      [
+       "BI3409"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3206",
+     "nombre": "Agroquímicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2201"
+      ],
+      [
+       "QU2407"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "AG3210",
+     "nombre": "Malezas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG3206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3215",
+     "nombre": "Fruticultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2208"
+      ]
+     ],
+     "correquisitos": [
+      "AG3216"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3216",
+     "nombre": "Cultivos perennes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2206"
+      ],
+      [
+       "AG2208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "AG4212",
+     "nombre": "Olericultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG3215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG4213",
+     "nombre": "Granos básicos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 7",
+   "cursos": [
+    {
+     "sigla": "AG4503",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AG3215"
+      ],
+      [
+       "AG4212"
+      ],
+      [
+       "AG4213"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

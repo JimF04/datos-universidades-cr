@@ -1,0 +1,123 @@
+{
+ "id": "15030-1",
+ "universidad": "UNA",
+ "carrera": "Promoción de la Salud y Movimiento Humano",
+ "nombre": "Licenciatura en Promoción de la Salud y Movimiento Humano",
+ "codigo": "LI-PRSAMH 2023-10",
+ "grado": "Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/15030",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/15030/Licenciatura%20en%20Promocio%cc%81n%20Salud%20y%20Mov%20Hum.pdf?sequence=3&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "CDU500",
+     "nombre": "Prescripción clínica del ejercicio en ECNT",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDU501",
+     "nombre": "Actividad física y calidad de vida en PAM",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDU502",
+     "nombre": "Promoción de la salud en poblaciones especiales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDU503",
+     "nombre": "Entrenamiento en eventos individuales de resistencia para la salud",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo libre",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CDU504",
+     "nombre": "Modalidades de Graduación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "CDU505",
+     "nombre": "Técnicas psicoeducativas para la promoción de la salud y movimiento humano",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDU506",
+     "nombre": "Rehabilitación cardiaca y oncológica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDU507",
+     "nombre": "conductas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDU508",
+     "nombre": "Entrenamiento funcional para la salud",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDU509",
+     "nombre": "Elaboración y evaluación de proyectos en salud",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDU510",
+     "nombre": "Trabajo Final de Graduación",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "5e4c4078d686"
+}

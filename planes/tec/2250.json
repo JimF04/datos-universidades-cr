@@ -1,0 +1,192 @@
+{
+ "id": "2250",
+ "universidad": "TEC",
+ "carrera": "Agroforestal",
+ "codigo": "2250",
+ "nombre": "Plan 2250 · MAESTRIA EN GESTION DE RECURSOS NATURALES Y TECNOLOGIAS DE PRODUCCION",
+ "grado": "Maestría",
+ "modalidad": "Trimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Trimestre 1",
+   "cursos": [
+    {
+     "sigla": "MR1102",
+     "nombre": "Inferencia estadística",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MR1103",
+     "nombre": "Administración y manejo sostenible de recursos naturales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 2",
+   "cursos": [
+    {
+     "sigla": "MR1201",
+     "nombre": "Gerencia de recursos naturales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MR1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MR1202",
+     "nombre": "Sostenibilidad y desarrollo de sistemas naturales y productivos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MR1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 3",
+   "cursos": [
+    {
+     "sigla": "MR1301",
+     "nombre": "Formulación y evaluación de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MR1201"
+      ],
+      [
+       "MR1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MR2535",
+     "nombre": "Sistemas de información geográfica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 4",
+   "cursos": [
+    {
+     "sigla": "MR1401",
+     "nombre": "Administración de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MR1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MR1402",
+     "nombre": "Innovación en la producción y conservación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MR1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 5",
+   "cursos": [
+    {
+     "sigla": "MR2501",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MR2502",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 6",
+   "cursos": [
+    {
+     "sigla": "MR2601",
+     "nombre": "Electiva iii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MR2701",
+     "nombre": "Proyecto de graduación i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 7",
+   "cursos": [
+    {
+     "sigla": "MR2602",
+     "nombre": "Electiva iv",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Trimestre 8",
+   "cursos": [
+    {
+     "sigla": "MR2802",
+     "nombre": "Proyecto de graduación ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

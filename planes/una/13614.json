@@ -1,0 +1,290 @@
+{
+ "id": "13614",
+ "universidad": "UNA",
+ "carrera": "Educación Especial",
+ "nombre": "Bachillerato en Educación Especial",
+ "codigo": "BA-EDESPE 2017-10",
+ "grado": "Bachillerato y Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13614",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13614/BACH.%20EDUC.ESPECIAL.pdf?sequence=3&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel III, ciclo I",
+   "cursos": [
+    {
+     "sigla": "DBN400",
+     "nombre": "Pedagogía para la diversidad: principios y prácticas de la educación inclusiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBN401",
+     "nombre": "Fundamentos epistemológicos y pedagógicos de la discapacidad en la diversidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBN402",
+     "nombre": "Praxis 1: Apoyos educativos para la primera infancia (colegiado)",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo II",
+   "cursos": [
+    {
+     "sigla": "DBN403",
+     "nombre": "Fundamentos de Neurodesarrollo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBN404",
+     "nombre": "Pedagogía del conocimiento y apoyos educativos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBN405",
+     "nombre": "Praxis 2: Apoyos educativos para estudiantes en etapa escolar (colegiado)",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBN406",
+     "nombre": "Productos de apoyo en educación especial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBN407",
+     "nombre": "Discapacidad múltiple y educación de la Educación Básica.",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel VI, ciclo III",
+   "cursos": [
+    {
+     "sigla": "DBN408",
+     "nombre": "Expresión artística y recreación para las personas con discapacidad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBN409",
+     "nombre": "Pedagogía de la comunicación y apoyos educativos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBN410",
+     "nombre": "Praxis 3: Apoyos educativos para adolescentes (colegiado)",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel VI, ciclo IV",
+   "cursos": [
+    {
+     "sigla": "DBN411",
+     "nombre": "Calidad de vida: características, modelos y enfoques",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBN412",
+     "nombre": "Pedagogía de las emociones y apoyos educativos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DBN413",
+     "nombre": "Praxis 4. Apoyos educativos para adultos y adultos mayores (Colegiado)",
+     "creditos": 8,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo III disciplinar de la Educación Básica.",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "enfasis-en-proyectos-pedagogicos-en-contextos-inclusivos",
+   "nombre": "Énfasis en Proyectos Pedagógicos en Contextos Inclusivos",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "Nivel V, ciclo I",
+     "cursos": [
+      {
+       "sigla": "DBN500",
+       "nombre": "Entorno y diversidad para la inclusión social para la inclusión social",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "DBN501",
+       "nombre": "Incidencia en Políticas Públicas sobre diversidad",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "DBN502",
+       "nombre": "Investigación I",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "DBN503",
+       "nombre": "Diseño y Gestión de proyectos desde la pedagogía",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo IV",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel V, ciclo II",
+     "cursos": [
+      {
+       "sigla": "DBN504",
+       "nombre": "Ética e identidad profesional",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "DBN505",
+       "nombre": "Investigación II",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "DBN506",
+       "nombre": "Gestión de servicios alternativos para la diversidad",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "DBN507",
+       "nombre": "Autogestión de procesos para la atención de la diversidad",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo V",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "DBN508",
+       "nombre": "Trabajo final de graduación",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13614",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13614/LICENCIATURA%20EDUC.%20ESPECIAL.pdf?sequence=4&isAllowed=y"
+  }
+ ],
+ "enfasisPorDefecto": {},
+ "huella": "923090ced266"
+}

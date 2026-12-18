@@ -1,0 +1,132 @@
+{
+ "id": "915",
+ "universidad": "TEC",
+ "carrera": "Maestría en Ciencias y Tecnologías para la Sostenibilidad",
+ "codigo": "915",
+ "nombre": "Plan 915 · MAESTRIA ACADEMICA EN CIENCIA Y TECNOLOGIA PARA LA SOSTENIBILIDAD",
+ "grado": "Maestría",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CT1101",
+     "nombre": "Filosofía de la ciencia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CT1102",
+     "nombre": "Estrategias de sostenibilidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CT1103",
+     "nombre": "Electiva i",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CT1104",
+     "nombre": "Seminario de investigación",
+     "creditos": 7,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CT2101",
+     "nombre": "Diseño experimental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CT2102",
+     "nombre": "Tecnologías y sistemas de información",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CT2103",
+     "nombre": "Electiva ii",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CT2104",
+     "nombre": "Seminario de investigación ii",
+     "creditos": 7,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CT3101",
+     "nombre": "Fuentes de energía alternativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CT3102",
+     "nombre": "Electiva iii",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CT3103",
+     "nombre": "Seminario de investigación iii",
+     "creditos": 7,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CT4101",
+     "nombre": "Disertación de tesis",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

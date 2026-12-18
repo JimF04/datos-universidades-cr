@@ -1,0 +1,683 @@
+{
+ "id": "1002",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Agrícola",
+ "codigo": "1002",
+ "nombre": "Plan 1002 · LIC. EN INGENIERIA AGRICOLA",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1101",
+     "nombre": "Taller básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA2101",
+     "nombre": "Edafología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "IA2102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA2102",
+     "nombre": "Laboratorio de edafología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "IA2101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA2201",
+     "nombre": "Dibujo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AA4106",
+     "nombre": "Métodos estadísticos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA9120",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO3204",
+     "nombre": "Topografía i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA2201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1102",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1202",
+     "nombre": "Laboratorio física general ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA3103",
+     "nombre": "Sistemas técnicas producción agrícola i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CO4306",
+     "nombre": "Topografía ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO3204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA2001",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IA4104",
+     "nombre": "Sistemas técnicas producción agrícola ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4202",
+     "nombre": "Hidrología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4203",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4204",
+     "nombre": "Hidráulica i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CS3102",
+     "nombre": "Sociología rural",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3304",
+     "nombre": "Legislación agrícola",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5105",
+     "nombre": "Relación suelo-agua-planta",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA2101"
+      ],
+      [
+       "IA4202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5205",
+     "nombre": "Hidráulica ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA4204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5206",
+     "nombre": "Resistencia de materiales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA4203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI6210",
+     "nombre": "Electricidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AA9301",
+     "nombre": "Análisis económico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4301",
+     "nombre": "Conservación de suelos y agua",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA4202"
+      ],
+      [
+       "IA5205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AI2005",
+     "nombre": "Fundamentos de administración",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA2104",
+     "nombre": "Agrometeorología",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4303",
+     "nombre": "Riego i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA5105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4401",
+     "nombre": "Tractores",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "IA4402"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4402",
+     "nombre": "Motores de combustión interna",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5210",
+     "nombre": "Aplicación de software",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CA9120"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AE3103",
+     "nombre": "Contabilidad general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4302",
+     "nombre": "Drenaje i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IA4202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4305",
+     "nombre": "Riego ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA4204"
+      ],
+      [
+       "IA4303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4403",
+     "nombre": "Mecanización agrícola",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IA4401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4501",
+     "nombre": "Electrificación rural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI6210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "AA5311",
+     "nombre": "Diseños experimentales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA4106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5121",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA9301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5003",
+     "nombre": "Proyecto de graduación",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5004",
+     "nombre": "Tesis",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5209",
+     "nombre": "Concreto y estructuras",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA5206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5304",
+     "nombre": "Drenaje ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA4302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5406",
+     "nombre": "Relación suelo implemento",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA4403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "IA5306",
+     "nombre": "Operación y mantenimiento distritos riego",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "IA4305"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5307",
+     "nombre": "Aguas subterráneas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5309",
+     "nombre": "Diseño estructuras hidráulicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA5205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5404",
+     "nombre": "Operación y administración de máquinas agrícolas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "IA4403"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5502",
+     "nombre": "Construcción de obras rurales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA5209"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

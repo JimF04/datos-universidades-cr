@@ -1,0 +1,97 @@
+{
+ "id": "13627-1",
+ "universidad": "UNA",
+ "carrera": "Gestión de Negocios Turísticos Bilingüe",
+ "nombre": "Licenciatura en Gestión de Negocios Turísticos Bilingüe",
+ "codigo": "",
+ "grado": "Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13627",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13627/70.pdf?sequence=1&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo Planificación",
+   "cursos": [
+    {
+     "sigla": "SCD500",
+     "nombre": "Estratégica del Turismo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo Finanzas",
+   "cursos": [
+    {
+     "sigla": "SCD501",
+     "nombre": "Inversiones para Negocios Turísticos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "SCD502",
+     "nombre": "Internacional en el Turismo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SCD505",
+     "nombre": "Calidad Turística",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo Formulación",
+   "cursos": [
+    {
+     "sigla": "SCD503",
+     "nombre": "y Gestión de Proyectos Turísticos I",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SCD506",
+     "nombre": "y Gestión de Proyectos Turísticos II",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo Gestión",
+   "cursos": [
+    {
+     "sigla": "SCD504",
+     "nombre": "Emprendedora",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "41d8a2d5055f"
+}

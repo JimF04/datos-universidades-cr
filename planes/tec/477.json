@@ -1,0 +1,217 @@
+{
+ "id": "477",
+ "universidad": "TEC",
+ "carrera": "Maestría Ciberseguridad",
+ "codigo": "477",
+ "nombre": "Plan 477 · MAESTRIA EN CIBERSEGURIDAD",
+ "grado": "Maestría",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "MC1001",
+     "nombre": "Análisis de datos en ciberseguridad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MC1002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1002",
+     "nombre": "Taller de investigación práctica aplicada",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "MC1003",
+     "nombre": "Seguridad y criptografía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1004",
+     "nombre": "Investigación práctica aplicada i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "MC1005",
+     "nombre": "Principios de seguridad en sistemas operativos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "MC1006",
+     "nombre": "Políticas y gobernanza de ciberseguridad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1007",
+     "nombre": "Investigación práctica aplicada ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "MC1008",
+     "nombre": "Tópicos electivos en tendencia",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "MC1009",
+     "nombre": "Tópicos electivos profesionalizantes i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MC1010",
+     "nombre": "Investigación práctica aplicada avanzada i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "MC1011",
+     "nombre": "Tópicos electivos profesionalizantes ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MC1012",
+     "nombre": "Investigación práctica aplicada avanzada ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "MC1013",
+     "nombre": "Tópicos electivos profesionalizantes iii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MC1014",
+     "nombre": "Investigación práctica aplicada avanzada iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "MC1015",
+     "nombre": "Presentación de proyecto de investigación aplicada avanzada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1016",
+     "nombre": "Tópicos electivos profesionalizantes iv",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

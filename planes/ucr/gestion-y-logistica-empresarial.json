@@ -1,0 +1,576 @@
+{
+ "id": "gestion-y-logistica-empresarial",
+ "universidad": "UCR",
+ "carrera": "Gestión y Logística Empresarial",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://sededelsur.ucr.ac.cr/sites/default/files/2026-05/GESTIO%CC%81N%20Y%20LOGI%CC%81STICA%20EMPRESARIAL.pdf",
+ "pdf": "gestion-y-logistica-empresarial.pdf",
+ "pdfOficial": "https://sededelsur.ucr.ac.cr/sites/default/files/2026-05/GESTIO%CC%81N%20Y%20LOGI%CC%81STICA%20EMPRESARIAL.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0101",
+     "nombre": "Introducción al procesamiento de microcomputadoras",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0100",
+     "nombre": "Introducción a la logística y la cadena de suministro",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1021",
+     "nombre": "Cálculo para ciencias económicas i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0200",
+     "nombre": "Gestión de compras y abastecimiento",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GL0100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0300",
+     "nombre": "Contabilidad para logística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1022",
+     "nombre": "Cálculo para ciencias económicas ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0400",
+     "nombre": "Inglés para la gestión y la logística empresarial i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0301",
+     "nombre": "Contabilidad de costos y gestión en procesos logísticos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0101",
+     "nombre": "Logística de transporte global",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0276",
+     "nombre": "Estadística general i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0230+MA1001+MA1021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0401",
+     "nombre": "Inglés para la gestión y la logística empresarial ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0302",
+     "nombre": "Finanzas para logística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0102",
+     "nombre": "Procedimientos aduaneros en logística i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "GL0402",
+     "nombre": "Inglés para la gestión y la logística empresarial iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0103",
+     "nombre": "Procedimientos aduaneros en logística ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0201",
+     "nombre": "Gestión integral de almacenes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0277",
+     "nombre": "Estadística general ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0276"
+      ],
+      [
+       "MA1022",
+       "MA0230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "GL0403",
+     "nombre": "Inglés para la gestión y la logística empresarial iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0202",
+     "nombre": "Clasificación de mercancías y gestión arancelaria",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GL0103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0104",
+     "nombre": "Legislación de logística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0500",
+     "nombre": "Mercadeo internacional en la cadena de suministro",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0600",
+     "nombre": "Tecnologías y sistemas de información para logística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "GL0404",
+     "nombre": "Inglés para la gestión y la logística empresarial v",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0501",
+     "nombre": "Gestión de proyectos: teoría y práctica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GL0302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0203",
+     "nombre": "Gestión de inventarios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GL0201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0205",
+     "nombre": "Distribución en la cadena de suministro",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XE0156",
+     "nombre": "Introducción a la economía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "GL0405",
+     "nombre": "Inglés para la gestión y la logística empresarial vi",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0505",
+     "nombre": "Innovación y emprendimiento",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0700",
+     "nombre": "Práctica profesional",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "GL0203"
+      ],
+      [
+       "GL0501+GL0600"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0107",
+     "nombre": "Diseño e integración de la cadena de suministro",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0105",
+     "nombre": "Logística inversa y gestión de residuos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "GL0506",
+     "nombre": "Gestión de la calidad y excelencia organizacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0505"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0206",
+     "nombre": "Control de la demanda y pronósticos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GL0203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0509",
+     "nombre": "Metodología para la investigación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0510",
+     "nombre": "Ética en entornos organizacionales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0106",
+     "nombre": "Logística para el desarrollo de la ayuda humanitaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GL0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "GL0207",
+     "nombre": "Sistemas de producción",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GL0206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0507",
+     "nombre": "Gestión de riesgos: estrategias y aplicaciones globales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0508",
+     "nombre": "Gerencia estratégica organizacional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GL0506"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GL0601",
+     "nombre": "Gestión y análisis de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "XS0277"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "af5b5b4f825d"
+}

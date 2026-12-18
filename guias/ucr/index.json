@@ -1,0 +1,303 @@
+{
+  "universidad": "UCR",
+  "generado": "2026-12-17T17:39:32",
+  "recintos": [
+    {
+      "archivo": "1_1_3_2026_11.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "11 - CIUDAD UNIVERSITARIA RODRIGO FACIO / CIUDAD UNIVERSITARIA RODRIGO FACIO",
+      "cursos": 382,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_21.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "21 - SEDE REGIONAL DE OCCIDENTE / RECINTO DE SAN RAMON",
+      "cursos": 59,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_22.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "22 - SEDE REGIONAL DE OCCIDENTE / RECINTO DE GRECIA",
+      "cursos": 24,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_31.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "31 - SEDE REGIONAL DEL ATLANTICO / RECINTO DE TURRIALBA",
+      "cursos": 29,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_32.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "32 - SEDE REGIONAL DEL ATLANTICO / RECINTO DE PARAISO",
+      "cursos": 15,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_33.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "33 - SEDE REGIONAL DEL ATLANTICO / RECINTO DE GUAPILES",
+      "cursos": 13,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_41.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "41 - SEDE REGIONAL DE GUANACASTE / RECINTO DE LIBERIA",
+      "cursos": 62,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_42.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "42 - SEDE REGIONAL DE GUANACASTE / RECINTO DE SANTA CRUZ",
+      "cursos": 7,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_51.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "51 - SEDE REGIONAL DEL CARIBE / RECINTO DE LIMON",
+      "cursos": 48,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_52.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "52 - SEDE REGIONAL DEL CARIBE / RECINTO SIQUIRRES",
+      "cursos": 8,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_61.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "61 - SEDE REGIONAL DEL PACIFICO / RECINTO DE PUNTARENAS",
+      "cursos": 29,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_71.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "71 - SEDE DEL SUR / RECINTO DE GOLFITO",
+      "cursos": 25,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_1_3_2026_81.json",
+      "guia": "SEMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "81 - SEDE DE ALAJUELA - CONARE / RECINTO ALAJUELA",
+      "cursos": 16,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "2_1_3_2026_11.json",
+      "guia": "CUATRIMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "11 - CIUDAD UNIVERSITARIA RODRIGO FACIO / CIUDAD UNIVERSITARIA RODRIGO FACIO",
+      "cursos": 97,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "2_1_3_2026_21.json",
+      "guia": "CUATRIMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "21 - SEDE REGIONAL DE OCCIDENTE / RECINTO DE SAN RAMON",
+      "cursos": 20,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "2_1_3_2026_31.json",
+      "guia": "CUATRIMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "31 - SEDE REGIONAL DEL ATLANTICO / RECINTO DE TURRIALBA",
+      "cursos": 3,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "2_1_3_2026_61.json",
+      "guia": "CUATRIMESTRAL - ORDINARIA",
+      "ciclo": "3 - 2026",
+      "recinto": "61 - SEDE REGIONAL DEL PACIFICO / RECINTO DE PUNTARENAS",
+      "cursos": 7,
+      "visto": "2026-11-28",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_11.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "11 - CIUDAD UNIVERSITARIA RODRIGO FACIO / CIUDAD UNIVERSITARIA RODRIGO FACIO",
+      "cursos": 361,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_21.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "21 - SEDE REGIONAL DE OCCIDENTE / RECINTO DE SAN RAMON",
+      "cursos": 52,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_22.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "22 - SEDE REGIONAL DE OCCIDENTE / RECINTO DE GRECIA",
+      "cursos": 20,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_31.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "31 - SEDE REGIONAL DEL ATLANTICO / RECINTO DE TURRIALBA",
+      "cursos": 23,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_32.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "32 - SEDE REGIONAL DEL ATLANTICO / RECINTO DE PARAISO",
+      "cursos": 13,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_33.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "33 - SEDE REGIONAL DEL ATLANTICO / RECINTO DE GUAPILES",
+      "cursos": 14,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_41.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "41 - SEDE REGIONAL DE GUANACASTE / RECINTO DE LIBERIA",
+      "cursos": 55,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_42.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "42 - SEDE REGIONAL DE GUANACASTE / RECINTO DE SANTA CRUZ",
+      "cursos": 7,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_51.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "51 - SEDE REGIONAL DEL CARIBE / RECINTO DE LIMON",
+      "cursos": 48,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_52.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "52 - SEDE REGIONAL DEL CARIBE / RECINTO SIQUIRRES",
+      "cursos": 8,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_61.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "61 - SEDE REGIONAL DEL PACIFICO / RECINTO DE PUNTARENAS",
+      "cursos": 33,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_71.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "71 - SEDE DEL SUR / RECINTO DE GOLFITO",
+      "cursos": 23,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "1_2_3_2026_81.json",
+      "guia": "SEMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "81 - SEDE DE ALAJUELA - CONARE / RECINTO ALAJUELA",
+      "cursos": 14,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "2_2_3_2026_11.json",
+      "guia": "CUATRIMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "11 - CIUDAD UNIVERSITARIA RODRIGO FACIO / CIUDAD UNIVERSITARIA RODRIGO FACIO",
+      "cursos": 10,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "2_2_3_2026_21.json",
+      "guia": "CUATRIMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "21 - SEDE REGIONAL DE OCCIDENTE / RECINTO DE SAN RAMON",
+      "cursos": 14,
+      "visto": "2026-12-08",
+      "vigente": false
+    },
+    {
+      "archivo": "2_2_3_2026_61.json",
+      "guia": "CUATRIMESTRAL - INCLUSIONES",
+      "ciclo": "3 - 2026",
+      "recinto": "61 - SEDE REGIONAL DEL PACIFICO / RECINTO DE PUNTARENAS",
+      "cursos": 7,
+      "visto": "2026-12-08",
+      "vigente": false
+    }
+  ]
+}

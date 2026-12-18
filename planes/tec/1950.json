@@ -1,0 +1,409 @@
+{
+ "id": "1950",
+ "universidad": "TEC",
+ "carrera": "Maestría en Desarrollo Económico Local",
+ "codigo": "1950",
+ "nombre": "Plan 1950 · MAESTRÍA EN DESARROLLO ECONOMICO LOCAL ENFASIS TURISMO COMUNITARIO",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "MD3110",
+     "nombre": "Globalización y desarrollo económico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MD3121",
+      "MD3130",
+      "MD3141",
+      "MD3150"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3121",
+     "nombre": "Epistemología y crítica de los procesos de desarrollo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MD3110",
+      "MD3130",
+      "MD3141",
+      "MD3150"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3130",
+     "nombre": "Equidad y desarrollo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MD3110",
+      "MD3121",
+      "MD3141",
+      "MD3150"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3141",
+     "nombre": "Cultura y desarrollo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MD3110",
+      "MD3121",
+      "MD3130",
+      "MD3150"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3150",
+     "nombre": "Territorialidad y desarrollo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MD3110",
+      "MD3121",
+      "MD3130",
+      "MD3141"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "MD3210",
+     "nombre": "Principios de economía espacial",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MD3110"
+      ],
+      [
+       "MD3121"
+      ],
+      [
+       "MD3130"
+      ],
+      [
+       "MD3141"
+      ],
+      [
+       "MD3150"
+      ]
+     ],
+     "correquisitos": [
+      "MD3221",
+      "MD3261",
+      "MD3270"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3221",
+     "nombre": "Modelo de desarrollo local",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MD3110"
+      ],
+      [
+       "MD3121"
+      ],
+      [
+       "MD3130"
+      ],
+      [
+       "MD3141"
+      ],
+      [
+       "MD3150"
+      ]
+     ],
+     "correquisitos": [
+      "MD3210",
+      "MD3261",
+      "MD3270"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3261",
+     "nombre": "Metodología de investigación en las ciencias sociales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MD3110"
+      ],
+      [
+       "MD3121"
+      ],
+      [
+       "MD3130"
+      ],
+      [
+       "MD3141"
+      ],
+      [
+       "MD3150"
+      ]
+     ],
+     "correquisitos": [
+      "MD3210",
+      "MD3221",
+      "MD3270"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3270",
+     "nombre": "Electivo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MD3110"
+      ],
+      [
+       "MD3121"
+      ],
+      [
+       "MD3130"
+      ],
+      [
+       "MD3141"
+      ],
+      [
+       "MD3150"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "MD3241",
+     "nombre": "Turismo: desarrollo y políticas (énfasis turismo comunitario)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MD3210"
+      ],
+      [
+       "MD3221"
+      ],
+      [
+       "MD3261"
+      ],
+      [
+       "MD3270"
+      ]
+     ],
+     "correquisitos": [
+      "MD3311",
+      "MD3321",
+      "MD3332",
+      "MD3411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3311",
+     "nombre": "Localidad y turismo (énfasis turismo comunitario)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MD3210"
+      ],
+      [
+       "MD3221"
+      ],
+      [
+       "MD3261"
+      ],
+      [
+       "MD3270"
+      ]
+     ],
+     "correquisitos": [
+      "MD3241",
+      "MD3321",
+      "MD3332",
+      "MD3411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3321",
+     "nombre": "Diseño de estrategias y planificación de proyectos de turismo comunitario (énfasis turismo comunitario)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MD3210"
+      ],
+      [
+       "MD3221"
+      ],
+      [
+       "MD3261"
+      ],
+      [
+       "MD3270"
+      ]
+     ],
+     "correquisitos": [
+      "MD3241",
+      "MD3311",
+      "MD3332",
+      "MD3411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3332",
+     "nombre": "Economías para la vida y el bien común",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MD3210"
+      ],
+      [
+       "MD3221"
+      ],
+      [
+       "MD3261"
+      ],
+      [
+       "MD3270"
+      ]
+     ],
+     "correquisitos": [
+      "MD3241",
+      "MD3311",
+      "MD3321",
+      "MD3411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3411",
+     "nombre": "Investigación i",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "MD3210"
+      ],
+      [
+       "MD3221"
+      ],
+      [
+       "MD3261"
+      ],
+      [
+       "MD3270"
+      ]
+     ],
+     "correquisitos": [
+      "MD3241",
+      "MD3311",
+      "MD3321",
+      "MD3332"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "MD3331",
+     "nombre": "Práctica de especialidad en turismo comunitario",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MD3241"
+      ],
+      [
+       "MD3311"
+      ],
+      [
+       "MD3321"
+      ],
+      [
+       "MD3332"
+      ],
+      [
+       "MD3411"
+      ]
+     ],
+     "correquisitos": [
+      "MD3422"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MD3422",
+     "nombre": "Investigación 2 en turismo comunitario",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "MD3241"
+      ],
+      [
+       "MD3311"
+      ],
+      [
+       "MD3321"
+      ],
+      [
+       "MD3332"
+      ],
+      [
+       "MD3411"
+      ]
+     ],
+     "correquisitos": [
+      "MD3331"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "MD3511",
+     "nombre": "Desarrollo de tesis",
+     "creditos": 16,
+     "requisitos": [
+      [
+       "MD3331"
+      ],
+      [
+       "MD3422"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

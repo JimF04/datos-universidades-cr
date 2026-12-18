@@ -1,0 +1,708 @@
+{
+ "id": "educacion-matematica",
+ "universidad": "UCR",
+ "carrera": "Educación Matemática",
+ "nombre": "Plan 01",
+ "codigo": "210403-01",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Basicas/Educacion_Matematica/210403-1.pdf",
+ "pdf": "educacion-matematica.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Basicas/Educacion_Matematica/210403-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0018",
+     "nombre": "Tecnología en el aula de matemática i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0002",
+     "nombre": "Álgebra elemental",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MA0003"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0003",
+     "nombre": "Fundamentos de la matemática",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MA0002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0004",
+     "nombre": "Didáctica de la matemática i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0002"
+      ],
+      [
+       "MA0003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0005",
+     "nombre": "Introducción a las funciones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0002"
+      ],
+      [
+       "MA0003"
+      ]
+     ],
+     "correquisitos": [
+      "MA0006"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0006",
+     "nombre": "Conjuntos numéricos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0002"
+      ],
+      [
+       "MA0003"
+      ]
+     ],
+     "correquisitos": [
+      "MA0005"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0007",
+     "nombre": "Matemáticas en el currículum escolar",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0018"
+      ],
+      [
+       "MA0004"
+      ]
+     ],
+     "correquisitos": [
+      "PS1081"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PS1081",
+     "nombre": "Cognición y matemática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0004"
+      ]
+     ],
+     "correquisitos": [
+      "MA0007"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0008",
+     "nombre": "Geometría euclidiana i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0018"
+      ],
+      [
+       "MA0005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0009",
+     "nombre": "Números reales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0005"
+      ],
+      [
+       "MA0006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "MA0010",
+     "nombre": "Didáctica del álgebra",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PS1082",
+     "nombre": "Psicología del desarrollo humano para educación matemática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PS1081"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0011",
+     "nombre": "Evaluación de los aprendizajes matemáticos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0012",
+     "nombre": "Funciones derivables",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0013",
+     "nombre": "Geometría euclidiana ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "PS1080",
+     "nombre": "Métodos y diseños de investigación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0010"
+      ]
+     ],
+     "correquisitos": [
+      "MA0016"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0014",
+     "nombre": "Didáctica de la geometría",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0007"
+      ],
+      [
+       "MA0008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0015",
+     "nombre": "Álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0016",
+     "nombre": "Estadística y probabilidad i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0002"
+      ],
+      [
+       "MA0003"
+      ]
+     ],
+     "correquisitos": [
+      "PS1080"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa de idioma",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "HA0117",
+     "nombre": "Historia de la educación costarricense (siglos xix - xxi)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0017",
+     "nombre": "Didáctica de las funciones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0012"
+      ],
+      [
+       "MA0010",
+       "MA0014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0036",
+     "nombre": "Tecnología en el aula de matemática ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0005"
+      ],
+      [
+       "MA0014"
+      ]
+     ],
+     "correquisitos": [
+      "MA0017"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0019",
+     "nombre": "Funciones riemann integrables",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0020",
+     "nombre": "Didáctica de la matemática ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "PS1080"
+      ],
+      [
+       "MA0017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0021",
+     "nombre": "Comunicación matemática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PS1080"
+      ],
+      [
+       "MA0017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0022",
+     "nombre": "Geometría analítica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0013"
+      ],
+      [
+       "MA0019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0023",
+     "nombre": "Estadística y probabilidad ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0016"
+      ],
+      [
+       "MA0019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0024",
+     "nombre": "Didáctica de la estadística y la probabilidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0020"
+      ],
+      [
+       "MA0023"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2002",
+     "nombre": "Filosofía de la matemática",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0032",
+     "nombre": "Funciones en varias variables",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0015"
+      ],
+      [
+       "MA0019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0025",
+     "nombre": "Teoría de números",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0009"
+      ],
+      [
+       "MA0020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "MA0026",
+     "nombre": "Didáctica de los números",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0025"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0027",
+     "nombre": "Investigación en educación matemática i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0020"
+      ],
+      [
+       "F2002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0028",
+     "nombre": "Estructuras algebraicas",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0015"
+      ],
+      [
+       "MA0025"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0030",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0032"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "MA0033",
+     "nombre": "Seminario en educación matemática",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA0026"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0031",
+     "nombre": "Investigación en educación matemática ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0027"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0029",
+     "nombre": "Métodos numéricos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa en matemática",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos en matemática",
+   "cursos": [
+    {
+     "sigla": "MA0035",
+     "nombre": "Topología básica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0032"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0034",
+     "nombre": "Aplicaciones del álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0015"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos de idiomas",
+   "cursos": [
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2030",
+     "nombre": "Comprensión de lectura en francés i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "db9b6ad79842"
+}

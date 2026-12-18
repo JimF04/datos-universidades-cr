@@ -1,0 +1,831 @@
+{
+ "id": "2053",
+ "universidad": "TEC",
+ "carrera": "Administración de Tecnologías de Información",
+ "codigo": "2053",
+ "nombre": "Plan 2053 · Licenciatura en Administración de Tecnología de Información",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1403",
+     "nombre": "Matemática discreta",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "TI1102",
+     "nombre": "Información contable",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI1103",
+     "nombre": "Modelos organizacionales y gestión de ti",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI1400",
+     "nombre": "Introducción a la programación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI1401",
+     "nombre": "Taller de programación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "TI1400"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "TI1201",
+     "nombre": "Comportamiento organizacional y talento humano",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI2402",
+     "nombre": "Algoritmos y estructuras de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TI1400"
+      ],
+      [
+       "TI1401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI2404",
+     "nombre": "Organización y arquitectura de computadoras",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI1401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI4500",
+     "nombre": "Ingeniería de requerimientos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI1400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CI3400",
+     "nombre": "Inglés 1 (ati)",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "TI2800",
+     "nombre": "Administración de proyectos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI4500"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI3103",
+     "nombre": "Costos en ambientes informáticos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI3600",
+     "nombre": "Bases de datos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1403"
+      ],
+      [
+       "TI2402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI4200",
+     "nombre": "Economía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CI4401",
+     "nombre": "Inglés ii (ati)",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI3400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2404",
+     "nombre": "Probabilidades",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI2201",
+     "nombre": "Programación orientada a objetos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI3600"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI3801",
+     "nombre": "Administración de proyectos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI2800"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI4101",
+     "nombre": "Planificación y presupuesto",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TI3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI4601",
+     "nombre": "Bases de datos avanzados",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TI3600"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CS3404",
+     "nombre": "Seminario de ética para la ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TI3801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA3405",
+     "nombre": "Estadística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA2404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI3500",
+     "nombre": "Mercadeo en la era digital",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA2404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI3501",
+     "nombre": "Fundamentos de sistemas operativos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI2201"
+      ],
+      [
+       "TI2404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI5100",
+     "nombre": "Gestión y toma de decisiones financieras",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI4101"
+      ],
+      [
+       "TI4200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI5501",
+     "nombre": "Diseño de software",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI2201"
+      ],
+      [
+       "TI4500"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CS2304",
+     "nombre": "Derecho laboral",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI3601",
+     "nombre": "Modelo de toma de decisiones",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MA3405"
+      ],
+      [
+       "TI5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI3602",
+     "nombre": "Producción, logística y calidad",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MA3405"
+      ],
+      [
+       "TI5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI3603",
+     "nombre": "Calidad en sistemas de información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI3801"
+      ],
+      [
+       "TI5501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI3604",
+     "nombre": "Fundamentos de redes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI3501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI6900",
+     "nombre": "Inteligencia de negocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI4601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI9003",
+     "nombre": "Computación y sociedad",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3404"
+      ],
+      [
+       "TI1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CS3405",
+     "nombre": "Derecho informático y mercantil",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI4701",
+     "nombre": "Seguridad en sistemas de información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI3604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI5000",
+     "nombre": "Electiva 1",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "TI7503",
+     "nombre": "Arquitectura de aplicaciones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI3604"
+      ],
+      [
+       "TI5501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI7901",
+     "nombre": "Negocios electrónicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI3603"
+      ],
+      [
+       "TI6900"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI8109",
+     "nombre": "Formulación y evaluación de proyectos de ti",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI3500"
+      ],
+      [
+       "TI3601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "TI6000",
+     "nombre": "Electiva 2",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "TI8902",
+     "nombre": "Adquisición de ti",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI7503"
+      ],
+      [
+       "TI8109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI8904",
+     "nombre": "Administración de procesos de negocios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI7503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI8905",
+     "nombre": "Administración de servicios de tecnologías de información i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI4701"
+      ],
+      [
+       "TI7901"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI9805",
+     "nombre": "Auditoría de ti",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI4701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI9905",
+     "nombre": "Sistemas de información empresarial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI7901"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "TI5901",
+     "nombre": "Espíritu emprendedor y creación de empresas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI8109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI5902",
+     "nombre": "Analítica empresarial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI9905"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI5903",
+     "nombre": "Planificación estratégica de tecnología de información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI8902"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI5904",
+     "nombre": "Investigación en sistemas de información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI8904"
+      ],
+      [
+       "TI9905"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI5905",
+     "nombre": "Fundamentos de arquitectura empresarial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI8904"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TI9004",
+     "nombre": "Administración de servicios de tecnologías de información ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TI8905"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "TI9000",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "TI5901"
+      ],
+      [
+       "TI5902"
+      ],
+      [
+       "TI5903"
+      ],
+      [
+       "TI5904"
+      ],
+      [
+       "TI5905"
+      ],
+      [
+       "TI9004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

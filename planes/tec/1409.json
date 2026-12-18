@@ -1,0 +1,399 @@
+{
+ "id": "1409",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Seguridad Laboral e Higiene Ambiental",
+ "codigo": "1409",
+ "nombre": "Plan 1409 · SEGURIDAD E HIGIENE OCUPACIONAL",
+ "grado": "Diplomado",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1301",
+     "nombre": "Fundamentos de física i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SO1402",
+     "nombre": "Introducción a la seguridad e higiene ocupacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1105",
+     "nombre": "Comunicación ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SO1202",
+     "nombre": "Taller igneología y riesgos eléctricos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "SO1203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO1203",
+     "nombre": "Igneología y riesgos eléctricos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SO1402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO1501",
+     "nombre": "Fundamentos de anatomía y fisiología humana",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "MI2101",
+     "nombre": "Dibujo técnico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2105",
+     "nombre": "Maquinaria industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI2407",
+     "nombre": "Aplicaciones computacionales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SO2301",
+     "nombre": "Agentes físicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SO1501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2302",
+     "nombre": "Taller agentes físicos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "SO2301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2502",
+     "nombre": "Psicosociología de la prevención",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SO1402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI2608",
+     "nombre": "Análisis estadístico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI2407"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2204",
+     "nombre": "Taller riesgos en instalaciones de maquinaria y equipo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "SO2205"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2205",
+     "nombre": "Riesgos en instalaciones maquinaria y equipos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2304",
+     "nombre": "Taller agentes químicos y biológicos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "SO2305"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2305",
+     "nombre": "Agentes químicos y biológicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ],
+      [
+       "SO1501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "SO2403",
+     "nombre": "Riesgos en actividades especificas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SO2205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2504",
+     "nombre": "Ámbito sociojurídico de la prevención",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO3406",
+     "nombre": "Administración de la prevención",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "PI2608"
+      ],
+      [
+       "SO2502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO3503",
+     "nombre": "Fundamentos de medicina y toxicología laboral",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "SO2305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO4411",
+     "nombre": "Práctica dirigida",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CS2101"
+      ],
+      [
+       "MI2101"
+      ],
+      [
+       "PI2608"
+      ],
+      [
+       "SO2204"
+      ],
+      [
+       "SO2205"
+      ],
+      [
+       "SO2304"
+      ],
+      [
+       "SO2305"
+      ]
+     ],
+     "correquisitos": [
+      "SO3406"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

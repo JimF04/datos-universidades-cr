@@ -1,0 +1,249 @@
+{
+ "id": "2010",
+ "universidad": "TEC",
+ "carrera": "Gerencia de Proyectos",
+ "codigo": "2010",
+ "nombre": "Plan 2010 · MAESTRIA PROFESIONAL EN GERENCIA DE PROYECTOS CON ENFASIS EN PROYECTOS EMPRESARIALES",
+ "grado": "Maestría",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "GP0100",
+     "nombre": "Estrategia y gerencia de proyectos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "GP0102",
+     "nombre": "Formulación de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "GP0103",
+     "nombre": "Evaluación financiera de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "GP0201",
+     "nombre": "Gerencia de proyectos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "GP0202",
+     "nombre": "Gerencia de proyectos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "GP0203",
+     "nombre": "Gerencia de proyectos iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "GP0204",
+     "nombre": "Técnicas y herramientas para gerencia de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "GP0205",
+     "nombre": "Oficina de proyectos y portafolios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "GP0206",
+     "nombre": "Habilidades gerenciales para la administración de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 10",
+   "cursos": [
+    {
+     "sigla": "GP2490",
+     "nombre": "Electiva i énfasis en proyectos empresariales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 11",
+   "cursos": [
+    {
+     "sigla": "GP2500",
+     "nombre": "Electiva ii énfasis en proyectos empresariales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 12",
+   "cursos": [
+    {
+     "sigla": "GP3906",
+     "nombre": "Seminario de metodología de investigación en el énfasis en proyectos empresariales",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "GP2500"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 13",
+   "cursos": [
+    {
+     "sigla": "GP3907",
+     "nombre": "Seminario de investigación i en el énfasis en proyectos empresariales",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "GP3906"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 14",
+   "cursos": [
+    {
+     "sigla": "GP3908",
+     "nombre": "Seminario de investigación ii en el énfasis en proyectos empresariales",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "GP3907"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,1242 @@
+{
+ "id": "musica-con-enfasis-en-canto",
+ "universidad": "UCR",
+ "carrera": "Música con énfasis en Canto",
+ "nombre": "Plan 02 · Énfasis en canto",
+ "codigo": "110310-02",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": "Énfasis en canto",
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Artes/Artes_Musicales/110310-2.pdf",
+ "pdf": "musica-con-enfasis-en-canto.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Artes/Artes_Musicales/110310-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AM0116",
+     "nombre": "Fundamentos teórico-musicales i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1041",
+     "nombre": "Piano complementario i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1071",
+     "nombre": "Solfeo i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1133",
+     "nombre": "Canto i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0148",
+     "nombre": "Repertorio y fonética de la canción en italiano",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AM0117",
+     "nombre": "Fundamentos teórico-musicales ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1134",
+     "nombre": "Canto ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1133"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1142",
+     "nombre": "Piano complementario ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1041"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1172",
+     "nombre": "Solfeo ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1071"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0149",
+     "nombre": "Repertorio y fonética de la canción en alemán",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "AM0146",
+     "nombre": "Actuación para cantantes i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1134"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0027",
+     "nombre": "Técnicas de investigación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1093",
+     "nombre": "Armonía i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM0117"
+      ]
+     ],
+     "correquisitos": [
+      "AM2195",
+      "AM3197"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2133",
+     "nombre": "Canto iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1134"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2195",
+     "nombre": "Análisis i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0117"
+      ]
+     ],
+     "correquisitos": [
+      "AM3197",
+      "AM1093"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2109",
+     "nombre": "Historia de la música i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3197",
+     "nombre": "Contrapunto i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0117"
+      ]
+     ],
+     "correquisitos": [
+      "AM2195",
+      "AM1093"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Optativa: ópera i / coral i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "AM0147",
+     "nombre": "Actuación para cantantes ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0150",
+     "nombre": "Repertorio y fonética de la canción en francés",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "AM1094",
+     "nombre": "Armonía ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM1093"
+      ]
+     ],
+     "correquisitos": [
+      "AM2196",
+      "AM3198"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2134",
+     "nombre": "Canto iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2133"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2196",
+     "nombre": "Análisis ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2195"
+      ]
+     ],
+     "correquisitos": [
+      "AM1094",
+      "AM3198"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2110",
+     "nombre": "Historia de la música ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3198",
+     "nombre": "Contrapunto ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3197"
+      ]
+     ],
+     "correquisitos": [
+      "AM1094",
+      "AM2196"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Optativa: ópera ii / coral ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AM0297",
+     "nombre": "Teoría musical del siglo xx",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1094"
+      ],
+      [
+       "AM2196"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3109",
+     "nombre": "Historia de la música iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3133",
+     "nombre": "Canto v",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2134"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4121",
+     "nombre": "Música de cámara i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2141",
+     "nombre": "Piano complementario iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1142"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Optativa: ópera iii / coral iii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3110",
+     "nombre": "Historia de la música iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2142",
+     "nombre": "Piano complementario iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2141"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3134",
+     "nombre": "Canto vi",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM3133"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4122",
+     "nombre": "Música de cámara ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM4121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0001",
+     "nombre": "Tecnologías de la música i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1007",
+       "AM1071"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Optativa: ópera iv / coral iv",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "AM4133",
+     "nombre": "Canto vii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM3134"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0151",
+     "nombre": "Repertorio y fonética de la canción en inglés",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "AM0140",
+     "nombre": "Seminario de músicas tradicionales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Optativa: ópera v / coral v",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "AM0118",
+     "nombre": "Gestión cultural",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0027"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0119",
+     "nombre": "Historia de la música en américa latina",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4134",
+     "nombre": "Canto viii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM4133"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Optativa: ópera vi / coral vi",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "AM0139",
+     "nombre": "Seminario de interpretación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0228",
+     "nombre": "Canto ix",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AM4134"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM5121",
+     "nombre": "Música de cámara iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM4122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Optativa: ópera vii / coral vii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "AM0229",
+     "nombre": "Canto x",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AM0228"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM5122",
+     "nombre": "Música de cámara iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM5121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Optativa: ópera viii / coral viii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Sigla t p l tp",
+   "cursos": [
+    {
+     "sigla": "AM0126",
+     "nombre": "Taller de ópera i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0127",
+     "nombre": "Taller de ópera ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0126"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0128",
+     "nombre": "Taller de ópera iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0127"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0129",
+     "nombre": "Taller de ópera iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0128"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0130",
+     "nombre": "Taller de ópera v",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0129"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0131",
+     "nombre": "Taller de ópera vi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0130"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0230",
+     "nombre": "Taller de ópera vii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0131"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0231",
+     "nombre": "Taller de ópera viii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1003",
+     "nombre": "Práctica coral i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1004",
+     "nombre": "Práctica coral ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2103",
+     "nombre": "Práctica coral iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2104",
+     "nombre": "Práctica coral iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3103",
+     "nombre": "Práctica coral v",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3104",
+     "nombre": "Práctica coral vi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4103",
+     "nombre": "Práctica coral vii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4104",
+     "nombre": "Práctica coral viii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM4103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Manera:",
+   "cursos": [
+    {
+     "sigla": "AM0002",
+     "nombre": "Tecnologías de la música ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0003",
+     "nombre": "Introducción a la etnomusicología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM0027"
+      ],
+      [
+       "AM3109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0004",
+     "nombre": "Dirección complementaria ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM5105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0006",
+     "nombre": "Introducción a la música popular",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0081",
+     "nombre": "Técnica de instrumentos (voz)",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1094"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0087",
+     "nombre": "Entrenamiento auditivo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1172"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0114",
+     "nombre": "Enfoques tradicionales de la educación musical",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM0116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0141",
+     "nombre": "Introducción al paisaje sonoro",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0142",
+     "nombre": "Tecnologías digitales para música interactiva",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0143",
+     "nombre": "Introducción a la composición con",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0292",
+     "nombre": "Música, sociedad y cultura",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4000",
+     "nombre": "Jazz complementario",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4125",
+     "nombre": "Instrumentación y orquestación i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4126",
+     "nombre": "Instrumentación y orquestación ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM4125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM5105",
+     "nombre": "Dirección complementaria i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1172"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM5129",
+     "nombre": "Principios de síntesis de audio",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM0002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM5130",
+     "nombre": "Edición avanzada de partituras",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM0001"
+      ],
+      [
+       "AM2195"
+      ],
+      [
+       "AM1093"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1000",
+     "nombre": "Teoría del arte i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1009",
+     "nombre": "Introducción a la historia del arte",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2025",
+     "nombre": "Arte costarricense",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP1009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2031",
+     "nombre": "Arte del siglo xx",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP1009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CC0009",
+     "nombre": "Seminario de comunicación básica para otras",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2334",
+     "nombre": "Filosofía de la ciencia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4444",
+     "nombre": "Filosofía del arte i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5504",
+     "nombre": "Introducción a la ética",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6544",
+     "nombre": "Historia de las ideas estéticas i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0548",
+     "nombre": "Introducción a la pedagogía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Carreras",
+   "cursos": [
+    {
+     "sigla": "HA2015",
+     "nombre": "Historia de centroamérica con énfasis en",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "0822f467ae01"
+}

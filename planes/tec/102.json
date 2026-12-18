@@ -1,0 +1,526 @@
+{
+ "id": "102",
+ "universidad": "TEC",
+ "carrera": "Agronegocios",
+ "codigo": "102",
+ "nombre": "Plan 102 · AGROINDUSTRIA 1985-1988",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AA2120",
+     "nombre": "Introducción a los procesos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE3103",
+     "nombre": "Contabilidad general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AA3122",
+     "nombre": "Microbiología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3316",
+     "nombre": "Contabilidad costos aplicada empresas agropecuarias",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4102",
+     "nombre": "Análisis económico agrícola",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4106",
+     "nombre": "Métodos estadísticos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AA4116",
+     "nombre": "Abastecimiento i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4121",
+     "nombre": "Bioquímica y nutrición",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3122"
+      ]
+     ],
+     "correquisitos": [
+      "AA4116"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4123",
+     "nombre": "Control de calidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4304",
+     "nombre": "Administración rural i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4102"
+      ]
+     ],
+     "correquisitos": [
+      "AA4316"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4316",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AA4304"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA6215",
+     "nombre": "Organizaciones rurales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AA5117",
+     "nombre": "Abastecimiento ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5118",
+     "nombre": "Post - cosecha i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA4123"
+      ],
+      [
+       "AA6125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5124",
+     "nombre": "Procesado i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA4121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5306",
+     "nombre": "Administración rural ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4304"
+      ],
+      [
+       "AA4316"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE6114",
+     "nombre": "Administración financiera i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4304"
+      ]
+     ],
+     "correquisitos": [
+      "AA5306"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AA6119",
+     "nombre": "Post - cosecha ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA5118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA6125",
+     "nombre": "Procesado ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA5117"
+      ],
+      [
+       "AA5124"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA6212",
+     "nombre": "Prepacion y evaluación proyectos agropecuarios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA5306"
+      ],
+      [
+       "AE6114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8308",
+     "nombre": "Mercadeo de productos agropecuarios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA5306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8314",
+     "nombre": "Administración de la producción",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "AA6212"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AA7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AA6119"
+      ],
+      [
+       "AA6125"
+      ],
+      [
+       "AA6212"
+      ],
+      [
+       "AA6311"
+      ],
+      [
+       "AA8314"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AA4111",
+     "nombre": "Procesado iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA6125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA6311",
+     "nombre": "Mercadeo de productos agroindustriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA6125"
+      ],
+      [
+       "AA8308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8126",
+     "nombre": "Agroindustrias no alimenticias",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA6125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8312",
+     "nombre": "Comercio internacional productos agropecuarios",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AA6311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8313",
+     "nombre": "Administración de proyectos agroindustriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA6125"
+      ],
+      [
+       "AA6212"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8315",
+     "nombre": "Análisis de casos agroindustriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4218",
+     "nombre": "Administración de personal",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AA6125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5201",
+     "nombre": "Recursos humanos en la producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA6125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI8306",
+     "nombre": "Diagnóstico industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA6125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO2601",
+     "nombre": "Fundamentos de seguridad e higiene ocupacional",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "AA6125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,211 @@
+{
+ "id": "1555",
+ "universidad": "TEC",
+ "carrera": "Maestría en Educación Técnica",
+ "codigo": "1555",
+ "nombre": "Plan 1555 · MAESTRIA EN EDUCACION TECNICA MODALIDAD ACADEMICA",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "ET1001",
+     "nombre": "Educación técnica, formación profesional, cultura y sociedad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1002",
+     "nombre": "Educación técnica, entorno y desarrollo sostenible",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET1003",
+     "nombre": "Educación técnica vocacional y formación profesional para adultos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "ET2001",
+     "nombre": "Planificación estratégica, políticas y tendencias de la educación técnica y formación profesional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET2002",
+     "nombre": "Administración gerencial de la educación técnica y formación profesional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET2003",
+     "nombre": "Metodología para la investigación en educación técnica y formación profesional",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "ET1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "ET3001",
+     "nombre": "Planificación y tendencias del diseño curricular en educación técnica y formación profesional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET2002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET3002",
+     "nombre": "Gestión del talento humano y clima organizacional en educación técnica y formación profesional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET2001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET3020",
+     "nombre": "Seminario de investigación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET2003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "ET4001",
+     "nombre": "Evaluación institucional y programas de la educación técnica y formación profesional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET3002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET4003",
+     "nombre": "Formulación y evaluación de proyectos en educación técnica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET3001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET4004",
+     "nombre": "Seminario de investigación ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "ET3020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "ET5001",
+     "nombre": "Ética, equidad, administración y legislación en educación técnica y formación profesional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ET4001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ET5020",
+     "nombre": "Seminario de investigación iii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "ET4004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "ET6020",
+     "nombre": "Seminario de tesis",
+     "creditos": 12,
+     "requisitos": [
+      [
+       "ET5020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

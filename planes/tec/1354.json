@@ -1,0 +1,264 @@
+{
+ "id": "1354",
+ "universidad": "TEC",
+ "carrera": "Maestría en Administración de la Ingeniería Electromecánica",
+ "codigo": "1354",
+ "nombre": "Plan 1354 · MAESTRIA CON ENFASIS EN ADMINISTRACION DE ENERGIA, MODALIDAD PROFESIONAL",
+ "grado": "Maestría",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "GE1001",
+     "nombre": "Gestión del conocimiento e innovación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "GE1002",
+     "nombre": "Gestión del riesgo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "GE1003",
+     "nombre": "Formulación y evaluación de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "GE1004",
+     "nombre": "Administración de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "GE1005",
+     "nombre": "Transformación digital",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "GE1006",
+     "nombre": "Ciencia de los datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "GE1007",
+     "nombre": "Teoría de diseño e integración de sistemas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "GE1100",
+     "nombre": "Regulaciones y normativas energéticas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "GE1101",
+     "nombre": "Utilización recurso energético",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 10",
+   "cursos": [
+    {
+     "sigla": "GE1102",
+     "nombre": "Generación y almacenamiento de energía",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 11",
+   "cursos": [
+    {
+     "sigla": "GE1103",
+     "nombre": "Energía eólica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 12",
+   "cursos": [
+    {
+     "sigla": "GE1104",
+     "nombre": "Sistemas térmicos y fotovaltaicos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 13",
+   "cursos": [
+    {
+     "sigla": "GE1105",
+     "nombre": "Gestión sistemas de climatización",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 14",
+   "cursos": [
+    {
+     "sigla": "GE1008",
+     "nombre": "Seminario de graduación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 15",
+   "cursos": [
+    {
+     "sigla": "GE1009",
+     "nombre": "Proyecto de graduación con énfasis en administración de la energía",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GE1008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

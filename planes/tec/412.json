@@ -1,0 +1,604 @@
+{
+ "id": "412",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Computación",
+ "codigo": "412",
+ "nombre": "Plan 412 · INGENIERIA EN COMPUTACION-2022",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1400",
+     "nombre": "Fundamentos de organización de computadoras",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1403"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1802",
+     "nombre": "Introducción a la programación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1803",
+     "nombre": "Taller de programación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1403",
+     "nombre": "Matemática discreta",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "IC2001",
+     "nombre": "Estructuras de datos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "IC2101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC2101",
+     "nombre": "Programación orientada a objetos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC1802"
+      ],
+      [
+       "IC1803"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC3101",
+     "nombre": "Arquitectura de computadores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC1400"
+      ],
+      [
+       "IC1803"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC3002",
+     "nombre": "Análisis de algoritmos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC2001"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC4301",
+     "nombre": "Bases de datos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC2001"
+      ]
+     ],
+     "correquisitos": [
+      "MA1103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC5821",
+     "nombre": "Requerimientos de software",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "IC4301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC4302",
+     "nombre": "Bases de datos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC4301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC4700",
+     "nombre": "Lenguajes de programación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC3002"
+      ],
+      [
+       "IC3101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC6821",
+     "nombre": "Diseño de software",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC5821"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2404",
+     "nombre": "Probabilidades",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC4810",
+     "nombre": "Administración de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC5821"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC5701",
+     "nombre": "Compiladores e interpretes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC4700"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC6831",
+     "nombre": "Aseguramiento de la calidad del software",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC6821"
+      ]
+     ],
+     "correquisitos": [
+      "IC4810"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA3405",
+     "nombre": "Estadística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA2404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC4003",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IC6400",
+     "nombre": "Investigación de operaciones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA3405"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC6600",
+     "nombre": "Principios de sistemas operativos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC5701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC7900",
+     "nombre": "Computación y sociedad",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IC4810"
+      ]
+     ],
+     "correquisitos": [
+      "CS4402"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC8071",
+     "nombre": "Seguridad del software",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC4810"
+      ],
+      [
+       "IC6831"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "IC7841"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC5001",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "IC6200",
+     "nombre": "Inteligencia artificial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC5701"
+      ],
+      [
+       "IC6400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC7602",
+     "nombre": "Redes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC6600"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC7841",
+     "nombre": "Proyecto de ingeniería de software",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC4302"
+      ],
+      [
+       "IC6831"
+      ],
+      [
+       "IC8071"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "IC8842",
+     "nombre": "Práctica profesional",
+     "creditos": 12,
+     "requisitos": [
+      [
+       "AE4208"
+      ],
+      [
+       "FH1000"
+      ],
+      [
+       "IC4003"
+      ],
+      [
+       "IC5001"
+      ],
+      [
+       "IC6200"
+      ],
+      [
+       "IC7602"
+      ],
+      [
+       "IC7841"
+      ],
+      [
+       "SE1100"
+      ],
+      [
+       "SE1200"
+      ],
+      [
+       "SE1400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

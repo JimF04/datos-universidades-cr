@@ -1,0 +1,361 @@
+{
+ "id": "gestion-de-los-recursos-naturales",
+ "universidad": "UCR",
+ "carrera": "Gestión de los Recursos Naturales",
+ "nombre": "Plan 1",
+ "codigo": "600123-1",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://portal.so.ucr.ac.cr/sites/default/files/planes/bach-en-gestion-de-los-recursos-naturales-plan-1.pdf",
+ "pdf": "gestion-de-los-recursos-naturales.pdf",
+ "pdfOficial": "https://portal.so.ucr.ac.cr/sites/default/files/planes/bach-en-gestion-de-los-recursos-naturales-plan-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otr",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0114",
+     "nombre": "Química general intensiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0115",
+     "nombre": "Laboratorio de química general intensiva",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0001",
+     "nombre": "Introducción a los recursos naturales bió",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "LM1032",
+     "nombre": "Estrategias de lectura en inglés ii (para otr",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LM1030"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0015",
+     "nombre": "Laboratorio de introducción a la química b",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0016",
+     "nombre": "Introducción a la química biorgánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0114"
+      ],
+      [
+       "QU0115"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1210",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0002",
+     "nombre": "Gestión y conservación del agua, suelo y ai",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "RN0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0003",
+     "nombre": "Módulo de diversidad biológica",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "RN0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0204",
+     "nombre": "Laboratorio de física para ciencias de la vid",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0208",
+     "nombre": "Física para ciencias médicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0004",
+     "nombre": "Módulo manejo y conservación de ecosiste",
+     "creditos": 11,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "RN0005",
+     "nombre": "Módulo gestión de la vida silvestre",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "RN0003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0006",
+     "nombre": "Sistemas de información geográfica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP1",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "RN0007",
+     "nombre": "Diseño experimental y análisis de datos par",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0008",
+     "nombre": "Evaluación y mitigación del impacto ambien",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "RN0002"
+      ],
+      [
+       "RN0005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0009",
+     "nombre": "Manejo y gestión de áreas silvestres y espa",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "RN0002"
+      ],
+      [
+       "RN0003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0010",
+     "nombre": "Planificación para la gestión ambiental de",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "RN0011",
+     "nombre": "Diseño experimental y análisis de datos par",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0012",
+     "nombre": "Módulo de problemas ambientales y soluci",
+     "creditos": 13,
+     "requisitos": [
+      [
+       "RN0008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "RN0013",
+     "nombre": "Formulación de propuestas y evaluación de",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RN0014",
+     "nombre": "Práctica dirigida para la gestión de los rec",
+     "creditos": 8,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "e3d5e09def66"
+}

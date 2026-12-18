@@ -1,0 +1,139 @@
+{
+ "id": "252",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Administración de Empresas",
+ "codigo": "252",
+ "nombre": "Plan 252 · LICENCIATURA ADMINISTRACION DE EMPRESAS ENFASIS MERCADEO 2016 (EGRESADOS)",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "LA5301",
+     "nombre": "Políticas económicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5413",
+     "nombre": "Sistemas de información de mercadeo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5418",
+     "nombre": "Estrategias publicitarias",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA7001",
+     "nombre": "Electiva i mercadeo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "LA5416",
+     "nombre": "Mercadeo gerencial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5413"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5417",
+     "nombre": "Mercadeo de exportación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5419",
+     "nombre": "Estrategia de ventas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5418"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA7002",
+     "nombre": "Electiva ii mercadeo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "LA6014",
+     "nombre": "Trabajo final de graduación énfasis mercadeo",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "LA5301"
+      ],
+      [
+       "LA5413"
+      ],
+      [
+       "LA5416"
+      ],
+      [
+       "LA5417"
+      ],
+      [
+       "LA5418"
+      ],
+      [
+       "LA5419"
+      ],
+      [
+       "LA7001"
+      ],
+      [
+       "LA7002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

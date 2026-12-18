@@ -1,0 +1,156 @@
+{
+ "id": "482",
+ "universidad": "TEC",
+ "carrera": "Maestría en Computación",
+ "codigo": "482",
+ "nombre": "Plan 482 · MAESTRIA EN CIENCIA DE LA COMPUTACION (ACADEMICA)",
+ "grado": "Maestría",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "MC6102",
+     "nombre": "Análisis de algoritmos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7201",
+     "nombre": "Introducción a la investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8890",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MC8891",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MC6004",
+     "nombre": "Sistemas operativos avanzados",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6103",
+     "nombre": "Seminario de investigación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC7201"
+      ]
+     ],
+     "correquisitos": [
+      "MC6104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6104",
+     "nombre": "Diseño de experimentos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8893",
+     "nombre": "Electiva iii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "MC6003",
+     "nombre": "Teoría de autómatas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6105",
+     "nombre": "Seminario de investigación ii",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "MC6103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8894",
+     "nombre": "Electiva iv",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MC6106",
+     "nombre": "Seminario de investigación iii",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "MC6105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8895",
+     "nombre": "Electiva v",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,917 @@
+{
+ "id": "2200",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Mecatrónica",
+ "codigo": "2200",
+ "nombre": "Plan 2200 · INGENIERIA MECATRONICA",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0205",
+     "nombre": "Prueba avanzada inglés",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CA2125",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "CS1502"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "CI1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CA3125",
+     "nombre": "Análisis y diseño de algoritmos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS1502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI1102",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [
+      "FI1202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1202",
+     "nombre": "Laboratorio física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [
+      "FI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT2001",
+     "nombre": "Circuitos eléctricos en cc y ca",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [
+      "MT2002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT2002",
+     "nombre": "Laboratorio de circuitos de corriente continua y corriente alterna",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "MT2001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2104",
+     "nombre": "Cálculo superior",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2101",
+     "nombre": "Dibujo técnico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT3001",
+     "nombre": "Electrónica analógica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MT2001"
+      ]
+     ],
+     "correquisitos": [
+      "MT3002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT3002",
+     "nombre": "Laboratorio de electrónica analógica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MT2001"
+      ]
+     ],
+     "correquisitos": [
+      "MA2104",
+      "MT3001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT3003",
+     "nombre": "Máquinas eléctricas para mecatrónica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1102"
+      ],
+      [
+       "MT2001"
+      ]
+     ],
+     "correquisitos": [
+      "MT3004"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT3004",
+     "nombre": "Laboratorio de máquinas eléctricas para mecatrónica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FI1102"
+      ]
+     ],
+     "correquisitos": [
+      "MT3003"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MA2105",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3208",
+     "nombre": "Tecnología de materiales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MI2101"
+      ]
+     ],
+     "correquisitos": [
+      "ME3209"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME3209",
+     "nombre": "Laboratorio de tecnología de materiales",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "ME3208"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2106",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MI2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3103",
+     "nombre": "Procesos de manufactura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2101"
+      ]
+     ],
+     "correquisitos": [
+      "MI3104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3104",
+     "nombre": "Laboratorio procesos de manufactura",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MI3103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT4001",
+     "nombre": "Electrónica digital",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA3125"
+      ],
+      [
+       "MT3001"
+      ]
+     ],
+     "correquisitos": [
+      "MT4002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT4002",
+     "nombre": "Laboratorio electrónica digital",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "MT4001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CI3202",
+     "nombre": "Inglés para mecatrónica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CI0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3115",
+     "nombre": "Resistencia de materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2106"
+      ]
+     ],
+     "correquisitos": [
+      "ME3208"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3117",
+     "nombre": "Dinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT5002",
+     "nombre": "Modelos de sistemas para mecatrónica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA2105"
+      ],
+      [
+       "MT4001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT5003",
+     "nombre": "Electrónica de potencia aplicada",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MT3003"
+      ]
+     ],
+     "correquisitos": [
+      "MT5004"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT5004",
+     "nombre": "Laboratorio de electrónica de potencia aplicada",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MT3004"
+      ]
+     ],
+     "correquisitos": [
+      "MT5003"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CM3207",
+     "nombre": "Métodos numéricos para ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MT5002"
+      ]
+     ],
+     "correquisitos": [
+      "MT6001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ],
+      [
+       "FH1000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3124",
+     "nombre": "Dibujo industrial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT6001",
+     "nombre": "Probabilidad y procesos estocásticos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA2105"
+      ],
+      [
+       "MT5002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT6002",
+     "nombre": "Termofluidos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3117"
+      ]
+     ],
+     "correquisitos": [
+      "MT6003"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT6003",
+     "nombre": "Laboratorio de termofluidos",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "MT6002"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "MT7001",
+     "nombre": "Análisis y simulación de sistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MT5002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT7002",
+     "nombre": "Sensores y actuadores",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MT4001"
+      ]
+     ],
+     "correquisitos": [
+      "MT7001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT7003",
+     "nombre": "Microprocesadores y microcontroladores",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MT5003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT7004",
+     "nombre": "Neumática y oleohidráulica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MT6002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT7006",
+     "nombre": "Diseño máquinas y mecanismos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3115"
+      ],
+      [
+       "MI3124"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO4604",
+     "nombre": "Seguridad y salud ocupacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MT6001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "SO4604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT8001",
+     "nombre": "Teoría de comunicación y procesamiento de señales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MT7001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT8002",
+     "nombre": "Automatización y redes industriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MT7002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT8003",
+     "nombre": "Sistemas de manufactura",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI3103"
+      ]
+     ],
+     "correquisitos": [
+      "MT8002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT8004",
+     "nombre": "Electiva",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MT7003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "EL5408",
+     "nombre": "Control automático",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MT7001"
+      ]
+     ],
+     "correquisitos": [
+      "EL5409"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL5409",
+     "nombre": "Laboratorio de control automático",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "EL5408"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT7005",
+     "nombre": "Formulación de proyectos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MT8004"
+      ]
+     ],
+     "correquisitos": [
+      "MT9001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT9001",
+     "nombre": "Diseño de sistemas mecatrónicos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MT8003"
+      ]
+     ],
+     "correquisitos": [
+      "MT9002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT9002",
+     "nombre": "Mantenimiento de sistemas mecatrónicos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MT8003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "MT9003",
+     "nombre": "Proyecto final de graduación",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AE4208"
+      ],
+      [
+       "EL5408"
+      ],
+      [
+       "EL5409"
+      ],
+      [
+       "MT9001"
+      ],
+      [
+       "MT9002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MT9004",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MT8004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

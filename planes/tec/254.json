@@ -1,0 +1,185 @@
+{
+ "id": "254",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Administración de Empresas",
+ "codigo": "254",
+ "nombre": "Plan 254 · LICENCIATURA AE ENFASIS ADMON.FINANCIERA (BIMESTRAL) 2016",
+ "grado": "Licenciatura",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "LA5131",
+     "nombre": "Administración financiera iii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "LA5125",
+     "nombre": "Contabilidad iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LA5131"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "LA5301",
+     "nombre": "Políticas económicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LA5125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "LA8001",
+     "nombre": "Electiva i administración financiera",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "LA5134",
+     "nombre": "Decisiones de inversión",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "LA5132",
+     "nombre": "Modelos de decisiones financieras",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5134"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "LA5133",
+     "nombre": "Banca y desarrollo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5132"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "LA8002",
+     "nombre": "Electiva ii administración financiera",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5133"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "LA6015",
+     "nombre": "Trabajo final de graduación énfasis administración financiera",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "LA5125"
+      ],
+      [
+       "LA5131"
+      ],
+      [
+       "LA5132"
+      ],
+      [
+       "LA5133"
+      ],
+      [
+       "LA5134"
+      ],
+      [
+       "LA5301"
+      ],
+      [
+       "LA8001"
+      ],
+      [
+       "LA8002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

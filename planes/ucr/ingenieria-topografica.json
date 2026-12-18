@@ -1,0 +1,1013 @@
+{
+ "id": "ingenieria-topografica",
+ "universidad": "UCR",
+ "carrera": "Ingeniería Topográfica",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://www.cea.ucr.ac.cr/images/planes/Ingenieria/Ing_Topografica/420904-1.pdf",
+ "pdf": "ingenieria-topografica.pdf",
+ "pdfOficial": "https://www.cea.ucr.ac.cr/images/planes/Ingenieria/Ing_Topografica/420904-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precáculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GF0215",
+     "nombre": "Cartografía básica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT1000",
+     "nombre": "Introducción a la ingeniería topográfica",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT1002",
+     "nombre": "Dibujo básico para topografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1110"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1110",
+     "nombre": "Trigonometría plana y esférica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "IT1003",
+     "nombre": "Principios de topografía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT1002"
+      ],
+      [
+       "MA1110"
+      ],
+      [
+       "GF0215"
+      ]
+     ],
+     "correquisitos": [
+      "IT1004"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT1004",
+     "nombre": "Práctica de principios de topografía",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IT1002"
+      ],
+      [
+       "MA1110"
+      ],
+      [
+       "GF0215"
+      ]
+     ],
+     "correquisitos": [
+      "IT1003"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "IT2005",
+     "nombre": "Legislación para topografía",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IT1000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "IT2002",
+     "nombre": "Dibujo topográfico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT1003"
+      ],
+      [
+       "IT1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT2003",
+     "nombre": "Ajustes e instrumentos topográficos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT1003"
+      ],
+      [
+       "IT1004"
+      ],
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [
+      "IT2002",
+      "IT2004"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT2004",
+     "nombre": "Práctica de ajustes e instrumentos topográficos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IT1003"
+      ],
+      [
+       "IT1004"
+      ],
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [
+      "IT2003"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0250",
+       "MA1210"
+      ],
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0250",
+       "MA1210"
+      ],
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210",
+      "FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "G0114",
+     "nombre": "Geología para topógrafos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "GM0301",
+       "IT1003"
+      ],
+      [
+       "IT1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT3005",
+     "nombre": "Levantamiento topográfico de vías",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT2004"
+      ],
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ]
+     ],
+     "correquisitos": [
+      "IT3006"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT3006",
+     "nombre": "Práctica de levantamiento topográfico de vías",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IT2004"
+      ],
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ]
+     ],
+     "correquisitos": [
+      "IT3005"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT4002",
+     "nombre": "Principios de geodesia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT2003"
+      ]
+     ],
+     "correquisitos": [
+      "IT3005"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT4004",
+     "nombre": "Levantamiento catastral",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT2003"
+      ],
+      [
+       "IT2004"
+      ]
+     ],
+     "correquisitos": [
+      "IT4002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1002",
+     "nombre": "Cálculo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT3002",
+     "nombre": "Elementos de hidrología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001"
+      ],
+      [
+       "IT2002"
+      ],
+      [
+       "IT3005"
+      ],
+      [
+       "IT3006"
+      ],
+      [
+       "IT4002"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT4005",
+     "nombre": "Replanteo topográfico y construcción de vías",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT3006"
+      ],
+      [
+       "IT4004"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "IT4006"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT4006",
+     "nombre": "Práctica de replanteo topográfico y construcción de vías",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IT3006"
+      ],
+      [
+       "IT4004"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "IT4005"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002"
+      ],
+      [
+       "MA0350",
+       "MA2210"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0210",
+       "FS0227"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002",
+       "MA0350",
+       "MA2210"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "IT4003",
+     "nombre": "Hidrometría",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT3002"
+      ],
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT5001",
+     "nombre": "Fotogrametría y fotointerpretación básica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT3005"
+      ],
+      [
+       "IT3006"
+      ],
+      [
+       "IT4002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT5004",
+     "nombre": "Ingeniería del terreno",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT4005"
+      ],
+      [
+       "IT4006"
+      ],
+      [
+       "IT3002"
+      ]
+     ],
+     "correquisitos": [
+      "IT5005"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT5005",
+     "nombre": "Práctica de ingeniería del terreno",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IT4005"
+      ],
+      [
+       "IT4006"
+      ],
+      [
+       "IT3002"
+      ]
+     ],
+     "correquisitos": [
+      "IT5004"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0217",
+     "nombre": "Probabilidades e inferencia estadística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1004",
+       "MA0303"
+      ],
+      [
+       "MA0325",
+       "MA1005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2210",
+     "nombre": "Ecuaciones diferenciales aplicadas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0230",
+       "MA0225"
+      ],
+      [
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "IT5003",
+     "nombre": "Errores y ajustes geodésicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT4002"
+      ],
+      [
+       "MA1004"
+      ],
+      [
+       "XS0217"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT5002",
+     "nombre": "Urbanismo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IT5004"
+      ],
+      [
+       "IT4003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT5007",
+     "nombre": "Administración para ingeniería topográfica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT4003"
+      ],
+      [
+       "MA2210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT6002",
+     "nombre": "Fotogrametría y fotointerpretación aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT5001"
+      ],
+      [
+       "IT5004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Principios de informática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0205",
+       "MA1101"
+      ],
+      [
+       "MA0225",
+       "MA0230",
+       "MA1210"
+      ],
+      [
+       "CA0151",
+       "MA0155"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "IT5006",
+     "nombre": "Control de obras e instrumentación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT5003"
+      ],
+      [
+       "IT5004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT6001",
+     "nombre": "Avalúo y peritaje de bienes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT5007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT6003",
+     "nombre": "Ingeniería municipal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT5002"
+      ],
+      [
+       "XS0217"
+      ]
+     ],
+     "correquisitos": [
+      "IT5006"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT6004",
+     "nombre": "Diseño topográfico de urbanizaciones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IT5002"
+      ],
+      [
+       "IT5003"
+      ]
+     ],
+     "correquisitos": [
+      "IT5006"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0312",
+     "nombre": "Óptica geométrica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311",
+       "FS0099"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "IT7006",
+     "nombre": "Métodos y técnicas de comunicación e investigación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "XS0217"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT7001",
+     "nombre": "Aplicación de sistemas cad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IT6004"
+      ],
+      [
+       "FS0312"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT7002",
+     "nombre": "Hidrología subterránea",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT6004"
+      ],
+      [
+       "XS0217"
+      ]
+     ],
+     "correquisitos": [
+      "IT7003"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT7003",
+     "nombre": "Sistemas de información territorial y geográfica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IT6003"
+      ],
+      [
+       "XS0217"
+      ]
+     ],
+     "correquisitos": [
+      "IT7001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT7004",
+     "nombre": "Legislación aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT6001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT7005",
+     "nombre": "Catastro municipal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT6003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "IT8001",
+     "nombre": "Sistemas de posicionamiento global (gps)",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IT7001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT8003",
+     "nombre": "Fotogrametría digital",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IT7003"
+      ],
+      [
+       "IT7001"
+      ]
+     ],
+     "correquisitos": [
+      "IT8001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT8004",
+     "nombre": "Metodologías de avalúos de terrenos y edificaciones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT7005"
+      ]
+     ],
+     "correquisitos": [
+      "IT8005"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT8005",
+     "nombre": "Geodesia superior",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT7005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos",
+   "cursos": [
+    {
+     "sigla": "IT8006",
+     "nombre": "Elementos de ingeniería ambiental para topografía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT7002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IT8007",
+     "nombre": "Taller diagnóstico y diseño de procesos de capacitación en ingeniería topográfica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IT7006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "5b6f88484751"
+}

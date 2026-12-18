@@ -1,0 +1,1276 @@
+{
+ "id": "1802",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Ambiental",
+ "codigo": "1802",
+ "nombre": "Plan 1802 · INGENIERIA AMBIENTAL",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AI1100",
+     "nombre": "Introducción a la ingeniería ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1106",
+     "nombre": "Laboratorio de biología general para ingeniería ambiental",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1107",
+     "nombre": "Biología para ingenieria ambiental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AI2101",
+     "nombre": "Análisis estadístico para ingeniería ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1201",
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1104",
+     "nombre": "Laboratorio de química básica ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1107",
+     "nombre": "Química básica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1104"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AI3104",
+     "nombre": "Ecosaneamiento ambiental",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA2125",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI1100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2604",
+     "nombre": "Química ambiental y analítica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "QU2605"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2605",
+     "nombre": "Laboratorio de química ambiental y analítica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI2101"
+      ],
+      [
+       "QU1104"
+      ]
+     ],
+     "correquisitos": [
+      "QU2604"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AI2401",
+     "nombre": "Análisis topográfico en ingeniería ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI3208",
+     "nombre": "Hidráulica para ingeniería ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI3212",
+     "nombre": "Termodinámica y cinética ambiental",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FI2103"
+      ],
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS1502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4108",
+     "nombre": "Derecho ambiental",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "AI3104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2409",
+     "nombre": "Química orgánica y bioquímica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1107"
+      ]
+     ],
+     "correquisitos": [
+      "QU2410"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2410",
+     "nombre": "Laboratorio de química orgánica y bioquímica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU1104"
+      ]
+     ],
+     "correquisitos": [
+      "QU2409"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AI3105",
+     "nombre": "Laboratorio de microbiología ambiental",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "QU2410"
+      ]
+     ],
+     "correquisitos": [
+      "AI3106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI3106",
+     "nombre": "Microbiología ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU2409"
+      ]
+     ],
+     "correquisitos": [
+      "AI3105"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI3107",
+     "nombre": "Operaciones unitarias",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI3208"
+      ],
+      [
+       "QU2604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI3108",
+     "nombre": "Dibujo e interpretación de planos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI2401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3401",
+     "nombre": "Sistemas de información geográfica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI2401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2104",
+     "nombre": "Cálculo superior",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AI3109",
+     "nombre": "Laboratorio de tratamiento de agua potable y residual",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AI3105"
+      ]
+     ],
+     "correquisitos": [
+      "AI3110",
+      "AI3112"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI3110",
+     "nombre": "Diseño de sistemas de potabilización de agua",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI3107"
+      ],
+      [
+       "AI3108"
+      ]
+     ],
+     "correquisitos": [
+      "AI3109"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI3111",
+     "nombre": "Administración de proyectos de infraestructura ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI3108"
+      ],
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI3112",
+     "nombre": "Diseño y tratamiento de aguas residuales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI3106"
+      ],
+      [
+       "QU2604"
+      ]
+     ],
+     "correquisitos": [
+      "AI3109"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI3209",
+     "nombre": "Hidrología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2105",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AE5121",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI3111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI4101",
+     "nombre": "Gestión y diseño en tratamiento de residuos sólidos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI3112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI4102",
+     "nombre": "Ingeniería en emisiones atmosféricas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI3107"
+      ],
+      [
+       "AI3212"
+      ]
+     ],
+     "correquisitos": [
+      "AI4103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI4103",
+     "nombre": "Laboratorio de ingeniería en emisiones atmosféricas",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "AI4102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI4104",
+     "nombre": "Administración de la energía en la industria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI3212"
+      ]
+     ],
+     "correquisitos": [
+      "AE5121"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA3106",
+     "nombre": "Métodos numéricos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA2125"
+      ],
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE5121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI5104",
+     "nombre": "Análisis y diseño experimental para ingeniería ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA3106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI5105",
+     "nombre": "Consumo y producción sostenible",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI4101"
+      ]
+     ],
+     "correquisitos": [
+      "AI5106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI5106",
+     "nombre": "Gestión ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI4102"
+      ],
+      [
+       "AI4104"
+      ]
+     ],
+     "correquisitos": [
+      "AI5105"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI5107",
+     "nombre": "Mecánica de suelos para ingeniería ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI3209"
+      ],
+      [
+       "AI3212"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3404",
+     "nombre": "Seminario de ética para la ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AI3111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "AI4304",
+     "nombre": "Formulación y evaluación de proyectos ambientales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE5121"
+      ],
+      [
+       "AI5106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI5903",
+     "nombre": "Práctica profesional",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE4208"
+      ],
+      [
+       "AE5121"
+      ],
+      [
+       "AI1100"
+      ],
+      [
+       "AI2101"
+      ],
+      [
+       "AI3104"
+      ],
+      [
+       "AI3105"
+      ],
+      [
+       "AI3106"
+      ],
+      [
+       "AI3107"
+      ],
+      [
+       "AI3108"
+      ],
+      [
+       "AI3109"
+      ],
+      [
+       "AI3110"
+      ],
+      [
+       "AI3111"
+      ],
+      [
+       "AI3112"
+      ],
+      [
+       "AI3208"
+      ],
+      [
+       "AI3209"
+      ],
+      [
+       "AI3212"
+      ],
+      [
+       "AI4101"
+      ],
+      [
+       "AI4102"
+      ],
+      [
+       "AI4103"
+      ],
+      [
+       "AI4104"
+      ],
+      [
+       "AI5104"
+      ],
+      [
+       "AI5105"
+      ],
+      [
+       "AI5106"
+      ],
+      [
+       "AI5107"
+      ],
+      [
+       "BI1106"
+      ],
+      [
+       "BI1107"
+      ],
+      [
+       "CA2125"
+      ],
+      [
+       "CI1106"
+      ],
+      [
+       "CI1107"
+      ],
+      [
+       "CI1230"
+      ],
+      [
+       "CI1231"
+      ],
+      [
+       "CS1502"
+      ],
+      [
+       "CS2101"
+      ],
+      [
+       "CS3404"
+      ],
+      [
+       "CS4108"
+      ],
+      [
+       "FH1000"
+      ],
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ],
+      [
+       "FI2103"
+      ],
+      [
+       "FO3401"
+      ],
+      [
+       "MA0101"
+      ],
+      [
+       "MA1102"
+      ],
+      [
+       "MA1103"
+      ],
+      [
+       "MA2104"
+      ],
+      [
+       "MA2105"
+      ],
+      [
+       "MA3106"
+      ],
+      [
+       "QU1102"
+      ],
+      [
+       "QU1104"
+      ],
+      [
+       "QU1106"
+      ],
+      [
+       "QU1107"
+      ],
+      [
+       "QU2409"
+      ],
+      [
+       "QU2410"
+      ],
+      [
+       "QU2604"
+      ],
+      [
+       "QU2605"
+      ],
+      [
+       "SE1100"
+      ],
+      [
+       "SE1200"
+      ],
+      [
+       "SE1400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI6101",
+     "nombre": "Metodología de la investigación ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI5104"
+      ]
+     ],
+     "correquisitos": [
+      "AI6102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI6102",
+     "nombre": "Huellas y métricas ambientales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI5105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI6103",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CS2404",
+     "nombre": "Seminario de problemática urbana",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "AI5106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "AI6104",
+     "nombre": "Seguridad y salud ocupacional en ingeniería ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI4104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI6105",
+     "nombre": "Evaluación de impacto ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI6102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AI6106",
+     "nombre": "Proyecto de graduación",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AE4208"
+      ],
+      [
+       "AE5121"
+      ],
+      [
+       "AI1100"
+      ],
+      [
+       "AI2101"
+      ],
+      [
+       "AI3104"
+      ],
+      [
+       "AI3105"
+      ],
+      [
+       "AI3106"
+      ],
+      [
+       "AI3107"
+      ],
+      [
+       "AI3108"
+      ],
+      [
+       "AI3109"
+      ],
+      [
+       "AI3110"
+      ],
+      [
+       "AI3111"
+      ],
+      [
+       "AI3112"
+      ],
+      [
+       "AI3208"
+      ],
+      [
+       "AI3209"
+      ],
+      [
+       "AI3212"
+      ],
+      [
+       "AI4101"
+      ],
+      [
+       "AI4102"
+      ],
+      [
+       "AI4103"
+      ],
+      [
+       "AI4104"
+      ],
+      [
+       "AI4304"
+      ],
+      [
+       "AI5104"
+      ],
+      [
+       "AI5105"
+      ],
+      [
+       "AI5106"
+      ],
+      [
+       "AI5107"
+      ],
+      [
+       "AI5903"
+      ],
+      [
+       "AI6101"
+      ],
+      [
+       "AI6102"
+      ],
+      [
+       "AI6103"
+      ],
+      [
+       "BI1106"
+      ],
+      [
+       "BI1107"
+      ],
+      [
+       "CA2125"
+      ],
+      [
+       "CI1106"
+      ],
+      [
+       "CI1107"
+      ],
+      [
+       "CI1230"
+      ],
+      [
+       "CI1231"
+      ],
+      [
+       "CS1502"
+      ],
+      [
+       "CS2101"
+      ],
+      [
+       "CS2404"
+      ],
+      [
+       "CS3404"
+      ],
+      [
+       "CS4108"
+      ],
+      [
+       "FH1000"
+      ],
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ],
+      [
+       "FI2103"
+      ],
+      [
+       "FO3401"
+      ],
+      [
+       "MA0101"
+      ],
+      [
+       "MA1102"
+      ],
+      [
+       "MA1103"
+      ],
+      [
+       "MA2104"
+      ],
+      [
+       "MA2105"
+      ],
+      [
+       "MA3106"
+      ],
+      [
+       "QU1102"
+      ],
+      [
+       "QU1104"
+      ],
+      [
+       "QU1106"
+      ],
+      [
+       "QU1107"
+      ],
+      [
+       "QU2409"
+      ],
+      [
+       "QU2410"
+      ],
+      [
+       "QU2604"
+      ],
+      [
+       "QU2605"
+      ],
+      [
+       "SE1100"
+      ],
+      [
+       "SE1200"
+      ],
+      [
+       "SE1400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

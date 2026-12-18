@@ -1,0 +1,126 @@
+{
+ "id": "521",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Ingeniería en Construcción",
+ "codigo": "521",
+ "nombre": "Plan 521 · LICENCIATURA ING, EN CONST. CARNET 2000-2001-2002",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AE5121",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5012",
+     "nombre": "Diseño de procesos constructivos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5023",
+     "nombre": "Estructuras temporales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5032",
+     "nombre": "Construcción de pavimentos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5051",
+     "nombre": "Control de costos de construcción",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5056",
+     "nombre": "Taller de diseño",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CO5022",
+     "nombre": "Procesos constructivos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CO5012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5024",
+     "nombre": "Normativa en la construcción",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5031",
+     "nombre": "Administración de empresas constructoras",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5057",
+     "nombre": "Proyecto de graduación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE5121"
+      ],
+      [
+       "CO5012"
+      ],
+      [
+       "CO5023"
+      ],
+      [
+       "CO5032"
+      ],
+      [
+       "CO5051"
+      ],
+      [
+       "CO5056"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,312 @@
+{
+ "id": "111",
+ "universidad": "TEC",
+ "carrera": "Agronegocios",
+ "codigo": "111",
+ "nombre": "Plan 111 · ESPECIAL PARA EGRESADOS DE LA ETA 1994...",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "AA1000",
+     "nombre": "Optativa matemática",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "AA1302",
+     "nombre": "Fundamentos de administración agropecuaria",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "AA3307",
+     "nombre": "Agromática administrativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1102",
+     "nombre": "Comunicación oral y escrita",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "AA2316",
+     "nombre": "Administración rural i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA1302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE3103",
+     "nombre": "Contabilidad general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "AA2302",
+     "nombre": "Contabilidad de costos aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA2304",
+     "nombre": "Análisis económico agrícola",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "AA2309",
+     "nombre": "Bioestadística i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3317",
+     "nombre": "Administración rural ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2316"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "AA3318",
+     "nombre": "Contabilidad agrícola",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "AA3305",
+     "nombre": "Economía de la producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3308",
+     "nombre": "Organizaciones rurales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "AA3310",
+     "nombre": "Bioestadística ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2309"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3328",
+     "nombre": "Mercadeo agropecuario",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "AE3146",
+     "nombre": "Finanzas i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2302"
+      ],
+      [
+       "AA2316"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 10",
+   "cursos": [
+    {
+     "sigla": "AA3319",
+     "nombre": "Métodos cuantitativos administración rural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3305",
+     "nombre": "Legislación agrícola",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 11",
+   "cursos": [
+    {
+     "sigla": "AA4329",
+     "nombre": "Mercadeo productos agroindustriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3328"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4312",
+     "nombre": "Macroeconomía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 12",
+   "cursos": [
+    {
+     "sigla": "AA2000",
+     "nombre": "Proyecto final",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4310",
+     "nombre": "Preparación y evaluación de proyectos agropecuarios y agroindustriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3317"
+      ],
+      [
+       "AE3146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4335",
+     "nombre": "Seminario de realidad nacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,510 @@
+{
+ "id": "modelacion-matematica",
+ "universidad": "UCR",
+ "carrera": "Modelación Matemática",
+ "nombre": "Plan 1",
+ "codigo": "600130-1",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://portal.so.ucr.ac.cr/sites/default/files/planes/Plan_Estudios_Modelacion_Matematica_RG-UCR.pdf",
+ "pdf": "modelacion-matematica.pdf",
+ "pdfOficial": "https://portal.so.ucr.ac.cr/sites/default/files/planes/Plan_Estudios_Modelacion_Matematica_RG-UCR.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0001",
+     "nombre": "Introducción a la programación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP1",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0002",
+     "nombre": "Programación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MO0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "MA1002",
+     "nombre": "Cálculo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1003",
+     "nombre": "Cálculo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "MA1004"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0003",
+     "nombre": "Estructuras de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MO0002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0006",
+     "nombre": "Ecuaciones diferenciales ordinarias con m",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002"
+      ],
+      [
+       "MA1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "MA0350"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0004",
+     "nombre": "Probabilidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0005",
+     "nombre": "Análisis de algoritmos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MO0003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0007",
+     "nombre": "Análisis real",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "MO0008",
+     "nombre": "Estadística",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MO0004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0009",
+     "nombre": "Ecuaciones diferenciales parciales con mo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1003"
+      ],
+      [
+       "MO0006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0010",
+     "nombre": "Análisis funcional",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MO0007"
+      ]
+     ],
+     "correquisitos": [
+      "MO0009",
+      "MO0011"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0011",
+     "nombre": "Análisis numérico",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MO0001"
+      ],
+      [
+       "MO0007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "MO0012",
+     "nombre": "Procesos estocásticos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MO0004"
+      ],
+      [
+       "MO0008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0013",
+     "nombre": "Optimización",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MO0011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0014",
+     "nombre": "Álgebra lineal numérica",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MO0011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "MO0015",
+     "nombre": "Mecánica de medios continuos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "MO0014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0016",
+     "nombre": "Gestión y administración de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MO0013"
+      ],
+      [
+       "MO0014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0017",
+     "nombre": "Simulación matemática",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MO0013"
+      ],
+      [
+       "MO0014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0018",
+     "nombre": "Métodos numéricos para ecuaciones en der",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MO0009"
+      ],
+      [
+       "MO0014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "MO0019",
+     "nombre": "Práctica profesional",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "MO0016"
+      ],
+      [
+       "MO0017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MO0020",
+     "nombre": "Modelos estadísticos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MO0008"
+      ],
+      [
+       "MO0017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "c279a7a4cb26"
+}

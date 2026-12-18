@@ -1,0 +1,1186 @@
+{
+ "id": "informatica-y-tecnologia-multimedia",
+ "universidad": "UCR",
+ "carrera": "Informática y Tecnología Multimedia",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://orientacion.ucr.ac.cr/wp-content/uploads/2025/07/Plan-de-estudios-Informatica-y-Tecnologia-Multimedia.pdf",
+ "pdf": "informatica-y-tecnologia-multimedia.pdf",
+ "pdfOficial": "https://orientacion.ucr.ac.cr/wp-content/uploads/2025/07/Plan-de-estudios-Informatica-y-Tecnologia-Multimedia.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "TM1100",
+     "nombre": "Introducción a la informática y",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "TM1500"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM1200",
+     "nombre": "Taller de experimentación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM1300",
+     "nombre": "Fundamentos de diseño",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM1400",
+     "nombre": "Fundamentos de dibujo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM1500",
+     "nombre": "Lógica matemática para computación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "TM1100"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "TM2100",
+     "nombre": "Fundamentos de programación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM1100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM2200",
+     "nombre": "Medios digitales para diseñar",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TM1200"
+      ],
+      [
+       "TM1300"
+      ]
+     ],
+     "correquisitos": [
+      "TM2400"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM2300",
+     "nombre": "Expresión artística a través del dibujo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TM1400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM2400",
+     "nombre": "Captura de imágenes digitales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TM1300"
+      ],
+      [
+       "TM1400"
+      ]
+     ],
+     "correquisitos": [
+      "TM2200"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "TM3100",
+     "nombre": "Programación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM2100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM3200",
+     "nombre": "Diseño de bases de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM2100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM3300",
+     "nombre": "Redes y comunicaciones de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM1500"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM3400",
+     "nombre": "Manipulación de la imagen",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TM2400"
+      ],
+      [
+       "TM2200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM3500",
+     "nombre": "Historia de las artes visuales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM4100",
+     "nombre": "Desarrollo de aplicaciones interactivas i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM3100"
+      ],
+      [
+       "TM3200"
+      ]
+     ],
+     "correquisitos": [
+      "TM4200"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM4200",
+     "nombre": "Seguridad en las aplicaciones interactivas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM3300"
+      ]
+     ],
+     "correquisitos": [
+      "TM4100"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM4300",
+     "nombre": "Inglés oral para informática",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM4400",
+     "nombre": "Imagen en movimiento",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM3400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM4500",
+     "nombre": "Diseño gráfico para tecnología multimedia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM3400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM5100",
+     "nombre": "Desarrollo de aplicaciones interactivas ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM4100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM5200",
+     "nombre": "Manipulación de audio y video",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "TM4400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM5300",
+     "nombre": "Lectura en inglés para informática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM4300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM5400",
+     "nombre": "Ingeniería de aplicaciones interactivas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM4100"
+      ]
+     ],
+     "correquisitos": [
+      "TM5500"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM5500",
+     "nombre": "Diseño de sitios web",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM4500"
+      ],
+      [
+       "TM4100"
+      ]
+     ],
+     "correquisitos": [
+      "TM5400"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "TM6100",
+     "nombre": "Taller de multimedia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM5100"
+      ],
+      [
+       "TM5500"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6200",
+     "nombre": "Desarrollo empresarial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6300",
+     "nombre": "Gramática y composición inglesa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM5300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6400",
+     "nombre": "Comunicación escrita",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "TM7100",
+     "nombre": "Gramática y composición inglesa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM6300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM7200",
+     "nombre": "Desarrollo rápido de aplicaciones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM6100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM7300",
+     "nombre": "Comercio electrónico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM6100"
+      ],
+      [
+       "TM6200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "TM8100",
+     "nombre": "Práctica profesional supervisada",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "TM7200"
+      ],
+      [
+       "TM7300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM8200",
+     "nombre": "Responsabilidad social de la informática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "TM7300"
+      ]
+     ],
+     "correquisitos": [
+      "TM8100"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Sigla t p l tp",
+   "cursos": [
+    {
+     "sigla": "TM6101",
+     "nombre": "Manejo de bases de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6102",
+     "nombre": "Programación avanzada con asp.net",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6103",
+     "nombre": "Introducción al desarrollo de videojuegos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6104",
+     "nombre": "Administración de servidores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6106",
+     "nombre": "Introducción a la animación 2d",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM4500"
+      ],
+      [
+       "TM5200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6107",
+     "nombre": "Animación aplicada al diseño gráfico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM4500"
+      ],
+      [
+       "TM5200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6108",
+     "nombre": "Diseño tridimensional para animación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM4500"
+      ],
+      [
+       "TM5200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM7103",
+     "nombre": "Desarrollo para dispositivos móviles",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6101",
+     "nombre": "Manejo de bases de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6103",
+     "nombre": "Introducción al desarrollo de videojuegos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6104",
+     "nombre": "Administración de servidores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6106",
+     "nombre": "Introducción a la animación 2d",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM4500"
+      ],
+      [
+       "TM5200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6107",
+     "nombre": "Animación aplicada al diseño gráfico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM4500"
+      ],
+      [
+       "TM5200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6108",
+     "nombre": "Diseño tridimensional para animación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM4500"
+      ],
+      [
+       "TM5200"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM7101",
+     "nombre": "Programación en drupal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM7102",
+     "nombre": "Programación en ruby on rails",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM7103",
+     "nombre": "Desarrollo para dispositivos móviles",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM5100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0101",
+     "nombre": "Diseño de personajes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0103",
+     "nombre": "Narrativa y guión para medios multimedia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0113",
+     "nombre": "Métodos de investigación aplicados a la experiencia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM6105",
+     "nombre": "Animación 2d",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM8300",
+     "nombre": "Introducción a la experiencia de usuario",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM8400",
+     "nombre": "Diseño de juegos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM8401",
+     "nombre": "Modelado básico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM8500",
+     "nombre": "Animación 3d",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM8600",
+     "nombre": "Creación de historias transmedia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM8700",
+     "nombre": "Lenguaje visual de la imagen en movimiento",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM8800",
+     "nombre": "Implicaciones legales en los videojuegos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM8900",
+     "nombre": "Administración de proyectos en desarrollo de juegos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "De usuario",
+   "cursos": [
+    {
+     "sigla": "TM0100",
+     "nombre": "Producción de juegos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0102",
+     "nombre": "Ambientes y efectos artificiales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0104",
+     "nombre": "Diseño interactivo y prototipos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0105",
+     "nombre": "Desarrollo de juegos con participantes múltiples",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0106",
+     "nombre": "Gestión y comercialización multimedia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0107",
+     "nombre": "Producción de videojuegos casuales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8400"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0108",
+     "nombre": "Renderizado e iluminación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0109",
+     "nombre": "Rigging",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8500"
+      ]
+     ],
+     "correquisitos": [
+      "TM1003"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0110",
+     "nombre": "Portproducción",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8500"
+      ]
+     ],
+     "correquisitos": [
+      "TM1003",
+      "TM0109"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0111",
+     "nombre": "Diseño centrado en usuarios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0112",
+     "nombre": "Visualización de la información",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0114",
+     "nombre": "Evaluación de la usabilidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0115",
+     "nombre": "Social media y mercadeo digital",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM0116",
+     "nombre": "Analítica y experimentación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8100"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "TM1003",
+     "nombre": "Animación 3d avanzada",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "TM8500"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "761ec404c51c"
+}

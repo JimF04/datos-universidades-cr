@@ -1,0 +1,1567 @@
+{
+ "id": "musica-con-enfasis-en-instrumentos-de-viento-y-percusion",
+ "universidad": "UCR",
+ "carrera": "Música con énfasis en Instrumentos de Viento y Percusión",
+ "nombre": "Plan 1 · Énfasis en instrumentos de cuerda (violín, viola, violoncello o contrabajo)",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": "Énfasis en instrumentos de cuerda (violín, viola, violoncello o contrabajo)",
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Artes/Artes_Musicales/110311-2.pdf",
+ "pdf": "musica-con-enfasis-en-instrumentos-de-viento-y-percusion.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Artes/Artes_Musicales/110311-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AM0027",
+     "nombre": "Técnicas de investigación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1001",
+     "nombre": "Orquesta i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1071",
+     "nombre": "Solfeo i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Énfasis (*)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1135",
+     "nombre": "Violín i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1137",
+     "nombre": "Viola i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1145",
+     "nombre": "Violoncello i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1183",
+     "nombre": "Contrabajo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AM0001",
+     "nombre": "Tecnologías de la música i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1071",
+       "AM1007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1002",
+     "nombre": "Orquesta ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1041",
+     "nombre": "Piano complementario i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1172",
+     "nombre": "Solfeo ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1071"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Énfasis (*)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1136",
+     "nombre": "Violín ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1138",
+     "nombre": "Viola ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1146",
+     "nombre": "Violoncello ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1145"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1184",
+     "nombre": "Contrabajo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1183"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "LM1031",
+     "nombre": "Inglés intensivo i (oral)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0116",
+     "nombre": "Fundamentos teórico-musicales i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0118",
+     "nombre": "Gestión cultural",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0027"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1142",
+     "nombre": "Piano complementario ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1041"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2101",
+     "nombre": "Orquesta iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2109",
+     "nombre": "Historia de la música i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Énfasis (*)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2135",
+     "nombre": "Violín iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2137",
+     "nombre": "Viola iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1138"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2145",
+     "nombre": "Violoncello iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2183",
+     "nombre": "Contrabajo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1184"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "AM0117",
+     "nombre": "Fundamentos teórico-musicales ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2102",
+     "nombre": "Orquesta iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2110",
+     "nombre": "Historia de la música ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2141",
+     "nombre": "Piano complementario iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1142"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4121",
+     "nombre": "Música de cámara i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM5105",
+     "nombre": "Dirección complementaria i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1172"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Énfasis (*)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2136",
+     "nombre": "Violín iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2138",
+     "nombre": "Viola iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2146",
+     "nombre": "Violoncello iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2145"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2184",
+     "nombre": "Contrabajo iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2183"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "AM1093",
+     "nombre": "Armonía i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM0117"
+      ]
+     ],
+     "correquisitos": [
+      "AM2195",
+      "AM3197"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2142",
+     "nombre": "Piano complementario iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2141"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2195",
+     "nombre": "Análisis i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0117"
+      ]
+     ],
+     "correquisitos": [
+      "AM3197",
+      "AM1093"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3101",
+     "nombre": "Orquesta v",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3109",
+     "nombre": "Historia de la música iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3197",
+     "nombre": "Contrapunto i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0117"
+      ]
+     ],
+     "correquisitos": [
+      "AM2195",
+      "AM1093"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4122",
+     "nombre": "Música de cámara ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM4121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Énfasis (*)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3135",
+     "nombre": "Violín v",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3137",
+     "nombre": "Viola v",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2138"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3145",
+     "nombre": "Violoncello v",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3183",
+     "nombre": "Contrabajo v",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2184"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "AM1094",
+     "nombre": "Armonía ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM1093"
+      ]
+     ],
+     "correquisitos": [
+      "AM2196",
+      "AM3198"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM2196",
+     "nombre": "Análisis ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2195"
+      ]
+     ],
+     "correquisitos": [
+      "AM1094",
+      "AM3198"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3102",
+     "nombre": "Orquesta vi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3110",
+     "nombre": "Historia de la música iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3141",
+     "nombre": "Piano complementario v",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM2142"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3198",
+     "nombre": "Contrapunto ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3197"
+      ]
+     ],
+     "correquisitos": [
+      "AM1094",
+      "AM2196"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM5121",
+     "nombre": "Música de cámara iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM4122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Énfasis (*)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3136",
+     "nombre": "Violín vi",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM3135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3138",
+     "nombre": "Viola vi",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM3137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3146",
+     "nombre": "Violoncello vi",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM3145"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3184",
+     "nombre": "Contrabajo vi",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM3183"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0297",
+     "nombre": "Teoría musical del siglo xx",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1094"
+      ],
+      [
+       "AM2196"
+      ],
+      [
+       "AM3198"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM3142",
+     "nombre": "Piano complementario vi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3141"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4101",
+     "nombre": "Orquesta vii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM5122",
+     "nombre": "Música de cámara iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM5121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Énfasis (*)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4135",
+     "nombre": "Violín vii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM3136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4137",
+     "nombre": "Viola vii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM3138"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4145",
+     "nombre": "Violoncello vii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM3146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4183",
+     "nombre": "Contrabajo vii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM3184"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "AM0119",
+     "nombre": "Historia de la música en américa latina",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM3109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0132",
+     "nombre": "Pedagogía de instrumentos de cuerda",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM5121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4102",
+     "nombre": "Orquesta viii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM4101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Énfasis (*)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4136",
+     "nombre": "Violín viii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM4135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4138",
+     "nombre": "Viola viii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM4137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4146",
+     "nombre": "Violoncello viii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM4145"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4184",
+     "nombre": "Contrabajo viii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM4183"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "AM0139",
+     "nombre": "Seminario de interpretación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0240",
+     "nombre": "Orquesta ix",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM4102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM6121",
+     "nombre": "Música de cámara v",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM5122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Énfasis (*)",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0232",
+     "nombre": "Violín ix",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AM4136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0238",
+     "nombre": "Viola ix",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AM4138"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0234",
+     "nombre": "Violoncello ix",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AM4146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0236",
+     "nombre": "Contrabajo ix",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AM4184"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "AM0241",
+     "nombre": "Orquesta x",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0240"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM6122",
+     "nombre": "Música de cámara vi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM6121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "AM",
+     "nombre": "Énfasis (*)",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0233",
+     "nombre": "Violín x énfasis",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AM0232"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0239",
+     "nombre": "Viola x",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AM0238"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0235",
+     "nombre": "Violoncello x",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AM0234"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0237",
+     "nombre": "Contrabajo x",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AM0236"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos para el bachillerato y licenciatura",
+   "cursos": [
+    {
+     "sigla": "AM0002",
+     "nombre": "Tecnologías de la música ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0003",
+     "nombre": "Introducción a la etnomusicología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM0027"
+      ],
+      [
+       "AM3109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0004",
+     "nombre": "Dirección complementaria ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM5105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0006",
+     "nombre": "Introducción a la música popular",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0087",
+     "nombre": "Entrenamiento auditivo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1172"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0103",
+     "nombre": "Técnica de instrumentos (cuerdas)",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM1094"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0114",
+     "nombre": "Enfoques tradicionales de la educación musical",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM0116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0140",
+     "nombre": "Seminario de músicas tradicionales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0141",
+     "nombre": "Introducción al paisaje sonoro",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0142",
+     "nombre": "Tecnologías digitales para música interactiva",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0292",
+     "nombre": "Música, sociedad y cultura",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM0143",
+     "nombre": "Introducción a la composición",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AM0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1028",
+     "nombre": "Viola complementaria i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1069",
+     "nombre": "Violín complementario i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1075",
+     "nombre": "Violoncello complementario i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM1079",
+     "nombre": "Contrabajo complementario i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4000",
+     "nombre": "Jazz complementario",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4125",
+     "nombre": "Instrumentación y orquestación i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM4126",
+     "nombre": "Instrumentación y orquestación ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM4125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM5129",
+     "nombre": "Principios de síntesis de audio",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM0002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AM5130",
+     "nombre": "Edición avanzada de partituras",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AM0001"
+      ],
+      [
+       "AM2195"
+      ],
+      [
+       "AM1093"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1000",
+     "nombre": "Teoría del arte i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1009",
+     "nombre": "Introducción a la historia del arte",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2025",
+     "nombre": "Arte costarricense",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP1009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Con nuevas tecnologías",
+   "cursos": [
+    {
+     "sigla": "AP2031",
+     "nombre": "Arte del siglo xx",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP1009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CC0009",
+     "nombre": "Seminario de comunicación básica para otras",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F2334",
+     "nombre": "Filosofía de la ciencia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F4444",
+     "nombre": "Filosofía del arte i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5504",
+     "nombre": "Introducción a la ética",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F6544",
+     "nombre": "Historia de las ideas estéticas i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0548",
+     "nombre": "Introducción a la pedagogía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0114",
+     "nombre": "Física de la música",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HA2015",
+     "nombre": "Historia de centroamérica con énfasis en costa ric",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "675fbec01058"
+}

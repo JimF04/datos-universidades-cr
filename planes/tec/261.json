@@ -1,0 +1,251 @@
+{
+ "id": "261",
+ "universidad": "TEC",
+ "carrera": "Maestría Administración de Empresas",
+ "codigo": "261",
+ "nombre": "Plan 261 · MAESTRIA EN ADMINISTRACIÓN DE EMPRESAS CON ENFASIS EN FINANZAS",
+ "grado": "Maestría",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "AM1001",
+     "nombre": "Teoría de la organización",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "AM1002",
+     "nombre": "Contabilidad gerencial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "AM2305",
+     "nombre": "Entorno económico",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "AM1003",
+     "nombre": "Estadística aplicada a los negocios",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "AM2401",
+     "nombre": "Gerencia de mercadeo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "AM1004",
+     "nombre": "Gerencia de talento humano",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "AM1102",
+     "nombre": "Gerencia financiera",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "AM1005",
+     "nombre": "Gerencia de la calidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "AM2203",
+     "nombre": "Estrategia empresarial",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 10",
+   "cursos": [
+    {
+     "sigla": "AM2103",
+     "nombre": "Formulación y evaluación proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1102"
+      ],
+      [
+       "AM2401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 11",
+   "cursos": [
+    {
+     "sigla": "AM1006",
+     "nombre": "Finanzas corporativas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 12",
+   "cursos": [
+    {
+     "sigla": "AM1007",
+     "nombre": "Gerencia de inversiones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1006"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 13",
+   "cursos": [
+    {
+     "sigla": "AM1008",
+     "nombre": "Finanzas internacionales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AM1007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 14",
+   "cursos": [
+    {
+     "sigla": "AM1009",
+     "nombre": "Seminario de investigación - finanzas",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "AM1008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 15",
+   "cursos": [
+    {
+     "sigla": "AM1010",
+     "nombre": "Trabajo final de graduación finanzas",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "AM1009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,1491 @@
+{
+ "universidad": "UNA",
+ "generado": "2026-11-27T14:39:30",
+ "carreras": [
+  {
+   "id": "acuicultura",
+   "nombre": "Acuicultura",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13583-1",
+     "nombre": "Diplomado en Acuicultura",
+     "grado": "Diplomado",
+     "codigo": "",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13583-1.json"
+    }
+   ],
+   "codigo": ""
+  },
+  {
+   "id": "administracion",
+   "nombre": "Administración",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13601",
+     "nombre": "Bachillerato en Administración",
+     "grado": "Bachillerato y Licenciatura y Especialidad",
+     "codigo": "BA-ADMINI 2024-10",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "especialidad-en-gestion-financiera",
+       "nombre": "Especialidad en Gestión Financiera",
+       "grupo": "continuacion"
+      },
+      {
+       "id": "especialidad-en-gestion-de-los-recursos-humanos",
+       "nombre": "Especialidad en Gestión de los Recursos Humanos",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13601.json"
+    }
+   ],
+   "codigo": "ADMINI"
+  },
+  {
+   "id": "administracion-de-oficinas",
+   "nombre": "Administración de Oficinas",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13642-1",
+     "nombre": "Bachillerato en Administración de Oficinas con Salida Lateral al Diplomado, Ba-admofi 2023-10",
+     "grado": "Diplomado y Bachillerato",
+     "codigo": "BA-ADMOFI 2023-10 / LI-ADMOFI 2023-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13642-1.json"
+    }
+   ],
+   "codigo": "ADMOFI"
+  },
+  {
+   "id": "administracion-educativa",
+   "nombre": "Administración Educativa",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13596-1",
+     "nombre": "Licenciatura en Administración Educativa",
+     "grado": "Licenciatura",
+     "codigo": "LI-ADMEDU 2020-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13596-1.json"
+    }
+   ],
+   "codigo": "ADMEDU"
+  },
+  {
+   "id": "arte-y-comunicacion-visual",
+   "nombre": "Arte y Comunicación Visual",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13629-1",
+     "nombre": "Bachillerato y Licenciatura en Arte y Comunicación Visual",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-ARTCOV 2012-10 / LI-ARTCOV 2012-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13629-1.json"
+    }
+   ],
+   "codigo": "ARTCOV"
+  },
+  {
+   "id": "artes-escenicas",
+   "nombre": "Artes Escénicas",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13590-1",
+     "nombre": "Bachillerato y Licenciatura en Arte Escénico",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-ARTESC 2020-10 / LI-ARTESC 2020-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13590-1.json"
+    }
+   ],
+   "codigo": "ARTESC"
+  },
+  {
+   "id": "bibliotecologia-pedagogica",
+   "nombre": "Bibliotecología Pedagógica",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13605-1",
+     "nombre": "Bachillerato en Bibliotecología Pedagógica con Salida Lateral de Diplomado",
+     "grado": "Diplomado y Bachillerato",
+     "codigo": "",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13605-1.json"
+    }
+   ],
+   "codigo": ""
+  },
+  {
+   "id": "bibliotecologia-y-documentacion",
+   "nombre": "Bibliotecología y Documentación",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13612-1",
+     "nombre": "Bachillerato y Licenciatura en Bibliotecología y Gestión de la Información",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-BIGEIN 2019-10 / LI-BIGEIN 2019-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13612-1.json"
+    }
+   ],
+   "codigo": "BIGEIN"
+  },
+  {
+   "id": "biologia---enfasis-en-biologia-marina",
+   "nombre": "Biología - Énfasis en Biología Marina",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13593-1",
+     "nombre": "Licenciatura en Biología Marina",
+     "grado": "Licenciatura",
+     "codigo": "",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13593-1.json"
+    }
+   ],
+   "codigo": ""
+  },
+  {
+   "id": "biologia---enfasis-en-biologia-tropical",
+   "nombre": "Biología - Énfasis en Biología Tropical",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13638-1",
+     "nombre": "Licenciatura en Biología Tropical",
+     "grado": "Licenciatura",
+     "codigo": "",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13638-1.json"
+    }
+   ],
+   "codigo": ""
+  },
+  {
+   "id": "biotecnologia",
+   "nombre": "Biotecnología",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13589-1",
+     "nombre": "Licenciatura en Biotecnología",
+     "grado": "Licenciatura",
+     "codigo": "LI-BIOTEC 2018-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13589-1.json"
+    }
+   ],
+   "codigo": "BIOTEC"
+  },
+  {
+   "id": "cartografia-y-diseno-digital",
+   "nombre": "Cartografía y Diseño Digital",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13621-1",
+     "nombre": "Diplomado en Cartografía y Diseño Digital",
+     "grado": "Diplomado",
+     "codigo": "DI-CARTOG 2014-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13621-1.json"
+    }
+   ],
+   "codigo": "CARTOG"
+  },
+  {
+   "id": "ciencias-del-movimiento-humano",
+   "nombre": "Ciencias del Movimiento Humano",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "14541-1",
+     "nombre": "Bachillerato en Ciencias del Movimiento Humano",
+     "grado": "Bachillerato",
+     "codigo": "BA-CIEMOHU 2021-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "14541-1.json"
+    }
+   ],
+   "codigo": "CIEMOHU"
+  },
+  {
+   "id": "ciencias-geograficas",
+   "nombre": "Ciencias Geográficas",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13630-1",
+     "nombre": "Bachillerato y Licenciatura en Ciencias Geográficas",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-GEOGRA 2022-10 / LI-GEOGRA 2022-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13630-1.json"
+    }
+   ],
+   "codigo": "GEOGRA"
+  },
+  {
+   "id": "comercio-y-negocios-internacionales",
+   "nombre": "Comercio y Negocios Internacionales",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13620",
+     "nombre": "Bachillerato en Comercio y Negocios Internacionales",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-CONEIN 2026-10",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "licenciatura-en-comercio-y-negocios-internacionales-con-enfasis-en",
+       "nombre": "Licenciatura en Comercio y Negocios Internacionales con Énfasis En:",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13620.json"
+    }
+   ],
+   "codigo": "CONEIN"
+  },
+  {
+   "id": "danza",
+   "nombre": "Danza",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13643-1",
+     "nombre": "Bachillerato en Danza",
+     "grado": "Bachillerato",
+     "codigo": "BA-DANZA 2023-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13643-1.json"
+    }
+   ],
+   "codigo": "DANZA"
+  },
+  {
+   "id": "deporte",
+   "nombre": "Deporte",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13618-1",
+     "nombre": "Licenciatura en Ciencias del Deporte con Énfasis en Salud",
+     "grado": "Licenciatura",
+     "codigo": "LI-DEPORT 2016-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13618-1.json"
+    }
+   ],
+   "codigo": "DEPORT"
+  },
+  {
+   "id": "direccion-coral",
+   "nombre": "Dirección Coral",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13585-1",
+     "nombre": "Bachillerato y Licenciatura en Música con Énfasis en Interpretación y Enseñanza de la Dirección Coral",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-MUDICO 2019-10 / LI-MUDICO 2019-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13585-1.json"
+    }
+   ],
+   "codigo": "MUDICO"
+  },
+  {
+   "id": "economia",
+   "nombre": "Economía",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13625",
+     "nombre": "Bachillerato en Economía",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-ECONOMI 2022-10",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "licenciatura-en-economia",
+       "nombre": "Licenciatura en Economía",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13625.json"
+    }
+   ],
+   "codigo": "ECONOMI"
+  },
+  {
+   "id": "educacion-comercial",
+   "nombre": "Educación Comercial",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13639-1",
+     "nombre": "Diplomado, Bachillerato y Licenciatura en Educación Comercial",
+     "grado": "Diplomado y Bachillerato",
+     "codigo": "BA-EDUCOM 2023-10 / LI-EDUCOM 2023-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13639-1.json"
+    }
+   ],
+   "codigo": "EDUCOM"
+  },
+  {
+   "id": "educacion-especial",
+   "nombre": "Educación Especial",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13614",
+     "nombre": "Bachillerato en Educación Especial",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-EDESPE 2017-10",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "enfasis-en-proyectos-pedagogicos-en-contextos-inclusivos",
+       "nombre": "Énfasis en Proyectos Pedagógicos en Contextos Inclusivos",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13614.json"
+    }
+   ],
+   "codigo": "EDESPE"
+  },
+  {
+   "id": "educacion-musical",
+   "nombre": "Educación Musical",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13619-1",
+     "nombre": "Bachillerato y Licenciatura en Música con Énfasis en Educación Musical",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-MUEDMU 2019-10 / LI-MUEDMU 2019-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13619-1.json"
+    }
+   ],
+   "codigo": "MUEDMU"
+  },
+  {
+   "id": "educacion-rural-i-y-ii-ciclos",
+   "nombre": "Educación Rural I y II Ciclos",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13580-1",
+     "nombre": "Licenciatura en Educación Rural I y Ii Ciclos",
+     "grado": "Licenciatura",
+     "codigo": "BA-ERURAL 2025-10 / LI-ERURAL 2025-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13580-1.json"
+    }
+   ],
+   "codigo": "ERURAL"
+  },
+  {
+   "id": "ejecucion-y-ensenanza-del-instrumento-piano-guitarra-flauta-traversa-trompeta-saxofon-clarinete-y-percusion",
+   "nombre": "Ejecución y Enseñanza del Instrumento: Piano, Guitarra, Flauta Traversa, Trompeta, Saxofón, Clarinete y Percusión",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13587",
+     "nombre": "Bachillerato y Licenciatura en Música con Énfasis en la Ejecución y la Enseñanza del Instrumento: Guitarra",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-MUEINS 2019-10",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "guitarra",
+       "nombre": "Guitarra",
+       "grupo": "principal"
+      },
+      {
+       "id": "piano",
+       "nombre": "Piano",
+       "grupo": "principal"
+      },
+      {
+       "id": "clarinete",
+       "nombre": "Clarinete",
+       "grupo": "principal"
+      },
+      {
+       "id": "enfasis-en-la-ejecucion-y-la-ensenanza-del-instrumento",
+       "nombre": "Énfasis en la Ejecución y la Enseñanza del Instrumento:",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {
+      "principal": "guitarra"
+     },
+     "archivo": "13587.json"
+    }
+   ],
+   "codigo": "MUEINS"
+  },
+  {
+   "id": "ensenanza-de-la-educacion-fisica-deporte-y-recreacion",
+   "nombre": "Enseñanza de la Educación Física, Deporte y Recreación",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13636-1",
+     "nombre": "Bachillerato en Enseñanza de la Educación Física, Deporte y Recreación",
+     "grado": "Bachillerato",
+     "codigo": "BA-ENEDFI 2015-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13636-1.json"
+    }
+   ],
+   "codigo": "ENEDFI"
+  },
+  {
+   "id": "ensenanza-de-la-filosofia",
+   "nombre": "Enseñanza de la Filosofía",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13598-1",
+     "nombre": "Bachillerato en la Enseñanza de la Filosofía",
+     "grado": "Bachillerato",
+     "codigo": "BA-ENFILO 2020-20 / BA-ENFILO 2005-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13598-1.json"
+    }
+   ],
+   "codigo": "ENFILO"
+  },
+  {
+   "id": "ensenanza-de-la-matematica",
+   "nombre": "Enseñanza de la Matemática",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13609-1",
+     "nombre": "Bachillerato en la Enseñanza de la Matemática",
+     "grado": "Bachillerato",
+     "codigo": "BA-MATEMA 2017-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13609-1.json"
+    }
+   ],
+   "codigo": "MATEMA"
+  },
+  {
+   "id": "ensenanza-de-la-religion",
+   "nombre": "Enseñanza de la Religión",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13634",
+     "nombre": "Bachillerato en Enseñanza de la Religión",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-RELIGI 2019-20",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "licenciatura-en-ensenanza-de-la-religion",
+       "nombre": "Licenciatura en Enseñanza de la Religión",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13634.json"
+    }
+   ],
+   "codigo": "RELIGI"
+  },
+  {
+   "id": "ensenanza-de-las-ciencias",
+   "nombre": "Enseñanza de las Ciencias",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13641-1",
+     "nombre": "Licenciatura en la Enseñanza de las Ciencias con Salida Lateral al Profesorado y al Bachillerato",
+     "grado": "Profesorado y Bachillerato",
+     "codigo": "LI-ENSCIE 2017-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13641-1.json"
+    }
+   ],
+   "codigo": "ENSCIE"
+  },
+  {
+   "id": "ensenanza-de-los-estudios-sociales-y-educacion-civica",
+   "nombre": "Enseñanza de los Estudios Sociales y Educación Cívica",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13595",
+     "nombre": "Bachillerato en la Enseñanza de los Estudios Sociales y la Educación Cívica",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-ESTSOC 2022-20",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "licenciatura-en-la-ensenanza-de-los-estudios-sociales-y-la-educacion-civica",
+       "nombre": "Licenciatura en la Enseñanza de los Estudios Sociales y la Educación Cívica",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13595.json"
+    }
+   ],
+   "codigo": "ESTSOC"
+  },
+  {
+   "id": "ensenanza-del-arte-y-comunicacion-visual",
+   "nombre": "Enseñanza del Arte y Comunicación Visual",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13622-1",
+     "nombre": "Bachillerato y Licenciatura en la Enseñanza del Arte y Comunicación Visual",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-ENACOV 2013-10 / LI-ENACOV 2013-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13622-1.json"
+    }
+   ],
+   "codigo": "ENACOV"
+  },
+  {
+   "id": "ensenanza-del-canto",
+   "nombre": "Enseñanza del Canto",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13623-1",
+     "nombre": "Bachillerato y Licenciatura en Música con Énfasis en la Interpretación y Enseñanza del Canto",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-MUECAN 2007-10 / LI-MUECAN 2007-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13623-1.json"
+    }
+   ],
+   "codigo": "MUECAN"
+  },
+  {
+   "id": "ensenanza-del-espanol",
+   "nombre": "Enseñanza del Español",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13628-1",
+     "nombre": "Bachillerato en la Enseñanza del Español",
+     "grado": "Bachillerato",
+     "codigo": "",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13628-1.json"
+    }
+   ],
+   "codigo": ""
+  },
+  {
+   "id": "ensenanza-del-frances",
+   "nombre": "Enseñanza del Francés",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13606-1",
+     "nombre": "Bachillerato en la Enseñanza del Francés",
+     "grado": "Bachillerato",
+     "codigo": "BA-ENFRAN 2020-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13606-1.json"
+    }
+   ],
+   "codigo": "ENFRAN"
+  },
+  {
+   "id": "ensenanza-del-ingles",
+   "nombre": "Enseñanza del Inglés",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13600-1",
+     "nombre": "Bachillerato en la Enseñanza del Inglés",
+     "grado": "Bachillerato",
+     "codigo": "BA-INGLES 2024-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13600-1.json"
+    }
+   ],
+   "codigo": "INGLES"
+  },
+  {
+   "id": "ensenanza-del-ingles-para-i-y-ii-ciclo",
+   "nombre": "Enseñanza del Inglés para I y II Ciclo",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13626-1",
+     "nombre": "Bachillerato en la Enseñanza del Inglés para I y Ii Ciclo",
+     "grado": "Bachillerato",
+     "codigo": "BA-ENSING 2015-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13626-1.json"
+    }
+   ],
+   "codigo": "ENSING"
+  },
+  {
+   "id": "filosofia",
+   "nombre": "Filosofía",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13599-1",
+     "nombre": "Bachillerato y Licenciatura en Filosofía",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-FILOSO 202310 / LI-FILOSO 201610",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13599-1.json"
+    }
+   ],
+   "codigo": "FILOSO"
+  },
+  {
+   "id": "fisica-aplicada",
+   "nombre": "Fisica Aplicada",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "17120-1",
+     "nombre": "Bachillerato en Fisica Aplicada",
+     "grado": "Bachillerato",
+     "codigo": "BA-FISAPL 2026-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "17120-1.json"
+    }
+   ],
+   "codigo": "FISAPL"
+  },
+  {
+   "id": "genero-y-desarrollo",
+   "nombre": "Género y Desarrollo",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13577-1",
+     "nombre": "Bachillerato y Licenciatura en Género y Desarrollo",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-GENERO 2014-10 / LI-GENERO 2015-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13577-1.json"
+    }
+   ],
+   "codigo": "GENERO"
+  },
+  {
+   "id": "gestion-de-los-recursos-naturales-y-conservacion-de-la-biodiversidad",
+   "nombre": "Gestión de los Recursos Naturales y Conservación de la Biodiversidad",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13633-1",
+     "nombre": "Licenciatura en Gestión de los Recursos Naturales y Conservación de la Biodiversidad",
+     "grado": "Licenciatura",
+     "codigo": "LI-GERNCB 2023-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13633-1.json"
+    }
+   ],
+   "codigo": "GERNCB"
+  },
+  {
+   "id": "gestion-de-negocios-turisticos-bilingue",
+   "nombre": "Gestión de Negocios Turísticos Bilingüe",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13627-1",
+     "nombre": "Licenciatura en Gestión de Negocios Turísticos Bilingüe",
+     "grado": "Licenciatura",
+     "codigo": "",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13627-1.json"
+    }
+   ],
+   "codigo": ""
+  },
+  {
+   "id": "gestion-empresarial-del-turismo-sostenible",
+   "nombre": "Gestión Empresarial del Turismo Sostenible",
+   "sedes": [
+    "Sede Regional Chorotega"
+   ],
+   "planes": [
+    {
+     "id": "13635-1",
+     "nombre": "Bachillerato en Gestión Empresarial del Turismo Sostenible con Énfasis: en Administración de Negocios Turísticos;",
+     "grado": "Bachillerato",
+     "codigo": "BA-TURISM 2021-20",
+     "enfasis": null,
+     "sedes": [
+      "Sede Regional Chorotega"
+     ],
+     "archivo": "13635-1.json"
+    }
+   ],
+   "codigo": "TURISM"
+  },
+  {
+   "id": "gestion-integral-de-fincas",
+   "nombre": "Gestión Integral de Fincas",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13615-1",
+     "nombre": "Diplomado en Gestión Integral de Fincas",
+     "grado": "Diplomado",
+     "codigo": "",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13615-1.json"
+    }
+   ],
+   "codigo": ""
+  },
+  {
+   "id": "historia",
+   "nombre": "Historia",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13637-1",
+     "nombre": "Bachillerato en Historia",
+     "grado": "Bachillerato",
+     "codigo": "BA-HISTOR 2021-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13637-1.json"
+    }
+   ],
+   "codigo": "HISTOR"
+  },
+  {
+   "id": "informatica-educativa",
+   "nombre": "Informática Educativa",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13644-1",
+     "nombre": "Bachillerato en Informática Educativa",
+     "grado": "Bachillerato",
+     "codigo": "",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13644-1.json"
+    }
+   ],
+   "codigo": ""
+  },
+  {
+   "id": "ingeneria-en-biotecnologia-aplicada",
+   "nombre": "Ingenería en Biotecnología Aplicada",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "19199-1",
+     "nombre": "Licenciatura en Ingenería en Biotecnología Aplicada",
+     "grado": "Licenciatura",
+     "codigo": "",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "19199-1.json"
+    }
+   ],
+   "codigo": ""
+  },
+  {
+   "id": "ingenieria-de-bioprocesos-industriales",
+   "nombre": "Ingeniería de Bioprocesos Industriales",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13631-1",
+     "nombre": "Bachillerato en Ingeniería de Bioprocesos Industriales",
+     "grado": "Bachillerato",
+     "codigo": "BA-BIOPRIND 2025-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13631-1.json"
+    }
+   ],
+   "codigo": "BIOPRIND"
+  },
+  {
+   "id": "ingenieria-en-agronomia",
+   "nombre": "Ingeniería en Agronomía",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13584-1",
+     "nombre": "Licenciatura en Ingeniería en Agronomía",
+     "grado": "Licenciatura",
+     "codigo": "LI-AGRONO 2027-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13584-1.json"
+    }
+   ],
+   "codigo": "AGRONO"
+  },
+  {
+   "id": "ingenieria-en-calidad-e-innovacion-agroalimentaria",
+   "nombre": "Ingeniería en Calidad e Innovación Agroalimentaria",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13578-1",
+     "nombre": "Ingeniería en Calidad e Innovación Agroalimentaria – Grado de Bachillerato",
+     "grado": "Bachillerato",
+     "codigo": "BA-ICIAGRO 2027-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13578-1.json"
+    }
+   ],
+   "codigo": "ICIAGRO"
+  },
+  {
+   "id": "ingenieria-en-calidad-y-tecnologias-de-produccion",
+   "nombre": "Ingeniería en Calidad y Tecnologías de Producción",
+   "sedes": [
+    "Sede Regional Brunca"
+   ],
+   "planes": [
+    {
+     "id": "18214-1",
+     "nombre": "Bachillerato y Licenciatura en Ingeniería en Calidad y Tecnologías de Producción",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-ICTEPR 2026-10 / LI-ICTEPR 2026-10",
+     "enfasis": null,
+     "sedes": [
+      "Sede Regional Brunca"
+     ],
+     "archivo": "18214-1.json"
+    }
+   ],
+   "codigo": "ICTEPR"
+  },
+  {
+   "id": "ingenieria-en-ciencias-forestales",
+   "nombre": "Ingeniería en Ciencias Forestales",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13588-1",
+     "nombre": "Bachillerato en Ingeniería en Ciencias Forestales",
+     "grado": "Bachillerato",
+     "codigo": "BA-FOREST 2023-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13588-1.json"
+    }
+   ],
+   "codigo": "FOREST"
+  },
+  {
+   "id": "ingenieria-en-energias-sostenibles",
+   "nombre": "Ingeniería en energías Sostenibles",
+   "sedes": [
+    "Sede Regional Chorotega"
+   ],
+   "planes": [
+    {
+     "id": "14938-1",
+     "nombre": "Licenciatura en Ingeniería en Energías Sostenibles",
+     "grado": "Licenciatura",
+     "codigo": "LI-INGESOS-202310",
+     "enfasis": null,
+     "sedes": [
+      "Sede Regional Chorotega"
+     ],
+     "archivo": "14938-1.json"
+    }
+   ],
+   "codigo": "INGESOS"
+  },
+  {
+   "id": "ingenieria-en-gestion-ambiental",
+   "nombre": "Ingeniería en Gestión Ambiental",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13586-1",
+     "nombre": "Bachillerato en Ingeniería en Gestión Ambiental",
+     "grado": "Bachillerato",
+     "codigo": "BA-INGESA 2014-10 / LI-INGESA 2012-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13586-1.json"
+    }
+   ],
+   "codigo": "INGESA"
+  },
+  {
+   "id": "ingenieria-en-sistemas-de-informacion",
+   "nombre": "Ingeniería en Sistemas de Información",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13581",
+     "nombre": "Bachillerato en Ingeniería en Sistemas de Información con Salida Lateral",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "DI-INFORM 2012-10 / BA-INFORM 2012-10",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "enfasis-en-sistemas-de-informacion-y-en-sistemas-web",
+       "nombre": "Énfasis en Sistemas de Información, y en Sistemas Web",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13581.json"
+    }
+   ],
+   "codigo": "INFORM"
+  },
+  {
+   "id": "ingenieria-en-tecnologias-de-computacion-para-la-ciencia-de-datos",
+   "nombre": "Ingeniería en Tecnologías de Computación para la Ciencia de Datos",
+   "sedes": [
+    "Sede Regional Brunca"
+   ],
+   "planes": [
+    {
+     "id": "18213-1",
+     "nombre": "Bachillerato Ingeniería en Tecnologías de Computación para la Ciencia de Datos",
+     "grado": "Bachillerato",
+     "codigo": "BA-TECOMCD 2026-10",
+     "enfasis": null,
+     "sedes": [
+      "Sede Regional Brunca"
+     ],
+     "archivo": "18213-1.json"
+    }
+   ],
+   "codigo": "TECOMCD"
+  },
+  {
+   "id": "ingenieria-en-topografia-y-catastro",
+   "nombre": "Ingeniería en Topografía y Catastro",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13592",
+     "nombre": "Bachillerato en Topografía y Catastro",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-TOPOGR 2019-10",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "licenciatura-en-topografia-y-geodesia",
+       "nombre": "Licenciatura en Topografía y Geodesia",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13592.json"
+    }
+   ],
+   "codigo": "TOPGR"
+  },
+  {
+   "id": "ingenieria-hidrologica",
+   "nombre": "Ingeniería Hidrológica",
+   "sedes": [
+    "Sede Regional Chorotega"
+   ],
+   "planes": [
+    {
+     "id": "13845-1",
+     "nombre": "Bachillerato y Licenciatura en Ingeniería Hidrológica",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-INGHID 2019-10 / LI-INGHID 2019-20",
+     "enfasis": null,
+     "sedes": [
+      "Sede Regional Chorotega"
+     ],
+     "archivo": "13845-1.json"
+    }
+   ],
+   "codigo": "INGHID"
+  },
+  {
+   "id": "ingenieria-matematica-en-ciencia-de-datos",
+   "nombre": "Ingeniería Matemática en Ciencia de Datos",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "17616-1",
+     "nombre": "Bachillerato en Ingeniería Matemática en Ciencia de Datos",
+     "grado": "Bachillerato",
+     "codigo": "BA-INMACD 2026-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "17616-1.json"
+    }
+   ],
+   "codigo": "INMACD"
+  },
+  {
+   "id": "ingles",
+   "nombre": "Inglés",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13603-1",
+     "nombre": "Bachillerato en Inglés",
+     "grado": "Bachillerato",
+     "codigo": "BA-INGLDP 2021-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13603-1.json"
+    }
+   ],
+   "codigo": "INGLDP"
+  },
+  {
+   "id": "inteligencia-y-estrategia-global",
+   "nombre": "Inteligencia y Estrategia Global",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "16589-1",
+     "nombre": "Bachillerato en Inteligencia y Estrategia Global",
+     "grado": "Bachillerato",
+     "codigo": "BA-INESGL 202510",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "16589-1.json"
+    }
+   ],
+   "codigo": "INESGL"
+  },
+  {
+   "id": "lengua-francesa",
+   "nombre": "Lengua Francesa",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13579-1",
+     "nombre": "Bachillerato en Lengua Francesa",
+     "grado": "Bachillerato",
+     "codigo": "BA-LENFRA 2020-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13579-1.json"
+    }
+   ],
+   "codigo": "LENFRA"
+  },
+  {
+   "id": "linguistica-aplicada-con-enfasis-en-frances",
+   "nombre": "Lingüística Aplicada con énfasis en Francés",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13624-1",
+     "nombre": "Licenciatura en Lingüística Aplicada con Énfasis en Francés",
+     "grado": "Licenciatura",
+     "codigo": "LI-LINGFR 201910",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13624-1.json"
+    }
+   ],
+   "codigo": "LINGFR"
+  },
+  {
+   "id": "literatura-y-linguistica",
+   "nombre": "Literatura y Lingüística",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13582",
+     "nombre": "Bachillerato en Literatura y Lingüística con Énfasis en Español",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-LITERA-2020-10",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "enfasis-en-espanol",
+       "nombre": "Énfasis en Español",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13582.json"
+    }
+   ],
+   "codigo": "LITERA"
+  },
+  {
+   "id": "medicina-veterinaria",
+   "nombre": "Medicina Veterinaria",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13604-1",
+     "nombre": "Licenciatura en Medicina Veterinaria",
+     "grado": "Licenciatura",
+     "codigo": "LI-VETERI 2023-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13604-1.json"
+    }
+   ],
+   "codigo": "VETERI"
+  },
+  {
+   "id": "musica-con-enfasis-en-la-ejecucion-y-la-ensenanza-de-instrumentos-de-cuerdas-frotadas-violin-viola-violoncello-y-contrabajo",
+   "nombre": "Música con Énfasis en la Ejecución y la Enseñanza de Instrumentos de Cuerdas Frotadas: Violín, Viola, Violoncello y Contrabajo",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13640-1",
+     "nombre": "Bachillerato y Licenciatura en Música con Énfasis en la Ejecución y la Enseñanza de Instrumentos de",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-MUEINS 2019-10 / LI-MUEINS 2019-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13640-1.json"
+    }
+   ],
+   "codigo": "MUEINS"
+  },
+  {
+   "id": "orientacion",
+   "nombre": "Orientación",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13594-1",
+     "nombre": "Bachillerato y Licenciatura en Orientación",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-ORIENT 2023-10 / LIC-ORIENT 2020-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13594-1.json"
+    }
+   ],
+   "codigo": "ORIENT"
+  },
+  {
+   "id": "pedagogia-con-enfasis-en-didactica",
+   "nombre": "Pedagogía con énfasis en Didáctica",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13613-1",
+     "nombre": "Licenciatura en Pedagogía con Énfasis en Didáctica",
+     "grado": "Licenciatura",
+     "codigo": "LIC-PEDADIC 2010-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13613-1.json"
+    }
+   ],
+   "codigo": "PEDADIC"
+  },
+  {
+   "id": "pedagogia-para-preescolar",
+   "nombre": "Pedagogía para Preescolar",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13608-1",
+     "nombre": "Bachillerato y Licenciatura en Pedagogía con Enfasis en",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-PRESCO 2020-10 / LI-PRESCO 2020-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13608-1.json"
+    }
+   ],
+   "codigo": "PRESCO"
+  },
+  {
+   "id": "pedagogia-para-primer-y-segundo-ciclo-de-la-educacion-general-basica",
+   "nombre": "Pedagogía para Primer y Segundo Ciclo de la Educación General Básica",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13602-1",
+     "nombre": "Bachillerato en Pedagogía con Énfasis en",
+     "grado": "Bachillerato",
+     "codigo": "DI-PEDAGP 2020-10 / BA-PEDAGP 2021-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13602-1.json"
+    }
+   ],
+   "codigo": "PEDAGP"
+  },
+  {
+   "id": "planificacion-economica-y-social",
+   "nombre": "Planificación Económica y Social",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13617",
+     "nombre": "Bachillerato en Planificación Económica y Social",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-PLANIF 2021-10",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "licenciatura-en-planificacion-economica-y-social",
+       "nombre": "Licenciatura en Planificación Económica y Social",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13617.json"
+    }
+   ],
+   "codigo": "PLANIF"
+  },
+  {
+   "id": "preparacion-y-readaptacion-fisica-deportiva",
+   "nombre": "Preparación y Readaptación Física Deportiva",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "15029-1",
+     "nombre": "Licenciatura en Preparación y Readaptación Físico Deportiva",
+     "grado": "Licenciatura",
+     "codigo": "LI-PRFIDE 2023-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "15029-1.json"
+    }
+   ],
+   "codigo": "PRFIDE"
+  },
+  {
+   "id": "promocion-de-la-salud-fisica",
+   "nombre": "Promoción de la Salud Física",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13616-1",
+     "nombre": "Bachillerato en Promoción de la Salud Física",
+     "grado": "Bachillerato",
+     "codigo": "BA-PRSAFI 2012-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13616-1.json"
+    }
+   ],
+   "codigo": "PRSAFI"
+  },
+  {
+   "id": "promocion-de-la-salud-y-movimiento-humano",
+   "nombre": "Promoción de la Salud y Movimiento Humano",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "15030-1",
+     "nombre": "Licenciatura en Promoción de la Salud y Movimiento Humano",
+     "grado": "Licenciatura",
+     "codigo": "LI-PRSAMH 2023-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "15030-1.json"
+    }
+   ],
+   "codigo": "PRSAMH"
+  },
+  {
+   "id": "psicologia",
+   "nombre": "Psicología",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13607-1",
+     "nombre": "Licenciatura en Psicología con Salida Lateral de Bachillerato",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "LI-PSICOL 201610",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13607-1.json"
+    }
+   ],
+   "codigo": "PSICOL"
+  },
+  {
+   "id": "quimica-industrial",
+   "nombre": "Química Industrial",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13611-1",
+     "nombre": "Bachillerato en Química Industrial",
+     "grado": "Bachillerato",
+     "codigo": "BA-QUIMIC 2025-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13611-1.json"
+    }
+   ],
+   "codigo": "QUIMIC"
+  },
+  {
+   "id": "recreacion-turistica",
+   "nombre": "Recreación Turística",
+   "sedes": [
+    "Sección Regional Región Huetar Norte"
+   ],
+   "planes": [
+    {
+     "id": "13597-1",
+     "nombre": "Bachillerato en Gestión en Recreación y Turismo con Salida Lateral al",
+     "grado": "Bachillerato",
+     "codigo": "BA-GERETU 2016-10",
+     "enfasis": null,
+     "sedes": [
+      "Sección Regional Región Huetar Norte"
+     ],
+     "archivo": "13597-1.json"
+    }
+   ],
+   "codigo": "GERETU"
+  },
+  {
+   "id": "relaciones-internacionales",
+   "nombre": "Relaciones Internacionales",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13610",
+     "nombre": "Bachillerato en Relaciones Internacionales",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-RELINT 201310",
+     "enfasis": null,
+     "sedes": [],
+     "opcionesEnfasis": [
+      {
+       "id": "licenciatura-en-relaciones-internacionales-con-enfasis-en",
+       "nombre": "Licenciatura en Relaciones Internacionales con Énfasis En:",
+       "grupo": "continuacion"
+      }
+     ],
+     "enfasisPorDefecto": {},
+     "archivo": "13610.json"
+    }
+   ],
+   "codigo": "RELINT"
+  },
+  {
+   "id": "sociologia",
+   "nombre": "Sociología",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13645-1",
+     "nombre": "Bachillerato y Licenciatura en Sociología",
+     "grado": "Bachillerato y Licenciatura",
+     "codigo": "BA-SOCIOL 2023-10 / LI-SOCIOL 2023-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13645-1.json"
+    }
+   ],
+   "codigo": "SOCIOL"
+  },
+  {
+   "id": "teologia",
+   "nombre": "Teología",
+   "sedes": [],
+   "planes": [
+    {
+     "id": "13632-1",
+     "nombre": "Bachillerato en Teología con Salida Lateral de Diplomado",
+     "grado": "Diplomado y Bachillerato",
+     "codigo": "DI-TEOLOG 2007-10 / BA-TEOLOG 2007-10",
+     "enfasis": null,
+     "sedes": [],
+     "archivo": "13632-1.json"
+    }
+   ],
+   "codigo": "TEOLOG"
+  }
+ ]
+}

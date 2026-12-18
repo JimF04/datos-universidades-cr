@@ -1,0 +1,777 @@
+{
+ "id": "710",
+ "universidad": "TEC",
+ "carrera": "Diseño Industrial",
+ "codigo": "710",
+ "nombre": "Plan 710 · INGENIERIA EN DISEÑO INDUSTRIAL CON ENFASIS EN COMUNICACION VISUAL",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID1101",
+     "nombre": "Análisis de producto i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID1103",
+     "nombre": "Métodos de desarrollo de productos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID1118",
+     "nombre": "Fundamentos del diseño",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID1205",
+     "nombre": "Taller de dibujo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID1104",
+     "nombre": "Análisis de producto ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ID1101"
+      ],
+      [
+       "ID1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID1119",
+     "nombre": "Principios del diseño",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ID1118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID1206",
+     "nombre": "Modelado y simulación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ID1205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID2120",
+     "nombre": "Comunicación visual",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ID1119"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID2207",
+     "nombre": "Análisis del espacio tridimensional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ID1206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID2301",
+     "nombre": "Principios estructurales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FI1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID2401",
+     "nombre": "Ergonomía",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ID1104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1902",
+     "nombre": "Fundamentos de química",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CA2125",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID2107",
+     "nombre": "Diseño i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ID2207"
+      ],
+      [
+       "ID2401"
+      ]
+     ],
+     "correquisitos": [
+      "ID2108",
+      "ID2302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID2108",
+     "nombre": "Diseño ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ID1104"
+      ],
+      [
+       "ID2120"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID2302",
+     "nombre": "Procesos de manufactura i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ID2301"
+      ],
+      [
+       "QU1902"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2117",
+     "nombre": "Cálculo y geometría analítica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ID2207"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID2204",
+     "nombre": "Herramientas digitales para diseño",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CA2125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID3109",
+     "nombre": "Diseño iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FI2103"
+      ],
+      [
+       "ID2107"
+      ]
+     ],
+     "correquisitos": [
+      "ID3110",
+      "ID3303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID3110",
+     "nombre": "Diseño iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ID2108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID3303",
+     "nombre": "Procesos de manufactura ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ID2302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI2608",
+     "nombre": "Análisis estadístico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID3111",
+     "nombre": "Diseño v",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ID2204"
+      ],
+      [
+       "ID3109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID3112",
+     "nombre": "Diseño vi",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "ID3110"
+      ]
+     ],
+     "correquisitos": [
+      "ID3304"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID3113",
+     "nombre": "Biónica y eco-diseño",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ID2107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID3205",
+     "nombre": "Cultura material",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ID2120"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID3304",
+     "nombre": "Procesos de manufactura iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ID2108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AE3414",
+     "nombre": "Fundamentos de mercadeo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI2608"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5121",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI2608"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS1502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ID4501",
+     "nombre": "Diseño de productos vii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "ID3111"
+      ],
+      [
+       "ID3205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID4601",
+     "nombre": "Diseño de comunicación visual vii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "ID2204"
+      ],
+      [
+       "ID3112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID4503",
+     "nombre": "Diseño viii (proyecto de graduación)",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "ID4501"
+      ],
+      [
+       "ID4601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "CE5507",
+     "nombre": "Modelación hardware/software con orientación a objetos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID5513",
+     "nombre": "Curso electivo i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "ID5604",
+     "nombre": "Manufactura de empaque / embalaje",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ID3112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID5605",
+     "nombre": "Diseño ix (comunicación visual)",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "ID4503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID5606",
+     "nombre": "Seminario de investigación (comunicación visual)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "ID5605"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "ID5114",
+     "nombre": "Gestión de proyectos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "ID5115"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID5115",
+     "nombre": "Innovación de productos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ID5605"
+      ]
+     ],
+     "correquisitos": [
+      "ID5114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID5514",
+     "nombre": "Curso electivo ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "ID5516",
+     "nombre": "Teoría de las interfases y la interactividad",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ID5604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID5602",
+     "nombre": "Teoría del diseño de la información",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "ID5516"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ID5611",
+     "nombre": "Trabajo final de graduación (comunicación visual)",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "ID5605"
+      ],
+      [
+       "ID5606"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

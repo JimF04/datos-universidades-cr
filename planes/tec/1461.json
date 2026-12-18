@@ -1,0 +1,196 @@
+{
+ "id": "1461",
+ "universidad": "TEC",
+ "carrera": "Maestria En Calidad",
+ "codigo": "1461",
+ "nombre": "Plan 1461 · MAESTRIA EN CALIDAD (MODALIDAD ACADEMICA)",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "MQ0004",
+     "nombre": "Control estadístico",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0006",
+     "nombre": "Servicio al cliente y gestión de servicios",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MQ0009"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0009",
+     "nombre": "Modelos de gestión de la calidad y normalización",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MQ0006"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "MQ0007",
+     "nombre": "Ingeniería de calidad y confiabilidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0011",
+     "nombre": "Sistemas de información para la calidad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0019",
+     "nombre": "Seminario de investigación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "MQ0013",
+     "nombre": "Gerencia de la calidad y gestión estratégica de negocios",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0014",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MQ0020",
+     "nombre": "Seminario de investigación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "MQ0015",
+     "nombre": "Simulación de procesos para la gestión de calidad",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MQ0017",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "MQ0021",
+     "nombre": "Seminario de investigación iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MQ0020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "MQ0022",
+     "nombre": "Seminario de investigación iv",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "MQ0021"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "MQ0023",
+     "nombre": "Tesis de graduación",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "MQ0015"
+      ],
+      [
+       "MQ0022"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

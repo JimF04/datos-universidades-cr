@@ -1,0 +1,5081 @@
+{
+ "universidad": "TEC",
+ "generado": "2026-11-24T09:19:16",
+ "carreras": [
+  {
+   "id": "AE",
+   "codigo": "AE",
+   "nombre": "Administración de Empresas",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Campus Tecnologico Local San Jose",
+    "Centro Academico de Limon"
+   ],
+   "planes": [
+    {
+     "id": "241",
+     "codigo": "241",
+     "nombre": "Plan 241 · Administracion de empresas 1998...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "241.json"
+    },
+    {
+     "id": "240",
+     "codigo": "240",
+     "nombre": "Plan 240 · Administracion de empresas 1998...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "240.json"
+    },
+    {
+     "id": "233",
+     "codigo": "233",
+     "nombre": "Plan 233 · Administracion de empresas 1998...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "233.json"
+    },
+    {
+     "id": "232",
+     "codigo": "232",
+     "nombre": "Plan 232 · Administracion de empresas 1998...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Limon"
+     ],
+     "archivo": "232.json"
+    },
+    {
+     "id": "231",
+     "codigo": "231",
+     "nombre": "Plan 231 · Administracion de empresas 1998...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "231.json"
+    },
+    {
+     "id": "229",
+     "codigo": "229",
+     "nombre": "Plan 229 · General diurno bachiller 1988-1997",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "229.json"
+    },
+    {
+     "id": "227",
+     "codigo": "227",
+     "nombre": "Plan 227 · Basico vespertino bachiller san carlos 1994-1997",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "227.json"
+    },
+    {
+     "id": "211",
+     "codigo": "211",
+     "nombre": "Plan 211 · General nocturno bachiller 1988-1997",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "211.json"
+    },
+    {
+     "id": "210",
+     "codigo": "210",
+     "nombre": "Plan 210 · Basico nocturno bachiller 1988-1997",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "210.json"
+    },
+    {
+     "id": "208",
+     "codigo": "208",
+     "nombre": "Plan 208 · Basico diurno bachiller 1988-1997",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "208.json"
+    },
+    {
+     "id": "206",
+     "codigo": "206",
+     "nombre": "Plan 206 · Bachiller recursos humanos sede san jose 1983-1988",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "206.json"
+    },
+    {
+     "id": "205",
+     "codigo": "205",
+     "nombre": "Plan 205 · Bachiller recursos humanos sede san jose-1979",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "205.json"
+    },
+    {
+     "id": "204",
+     "codigo": "204",
+     "nombre": "Plan 204 · Bachiller administracion financiera sede cartago 1979",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "204.json"
+    },
+    {
+     "id": "203",
+     "codigo": "203",
+     "nombre": "Plan 203 · Basico nocturno bachiller 1979",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "203.json"
+    },
+    {
+     "id": "202",
+     "codigo": "202",
+     "nombre": "Plan 202 · Bachiller mercadeo 1979-1987",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "202.json"
+    },
+    {
+     "id": "201",
+     "codigo": "201",
+     "nombre": "Plan 201 · Bachiller administracion financiera 1979-1987",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "201.json"
+    },
+    {
+     "id": "200",
+     "codigo": "200",
+     "nombre": "Plan 200 · Basico diurno bachiller 1979-1987",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "200.json"
+    }
+   ]
+  },
+  {
+   "id": "ATI",
+   "codigo": "ATI",
+   "nombre": "Administración de Tecnología de Información",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2051",
+     "codigo": "2051",
+     "nombre": "Plan 2051 · Licenciatura en administracion de tecnologia de informacion",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2051.json"
+    },
+    {
+     "id": "2050",
+     "codigo": "2050",
+     "nombre": "Plan 2050 · Administracion de tecnologia de información",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2050.json"
+    }
+   ]
+  },
+  {
+   "id": "AIT",
+   "codigo": "AIT",
+   "nombre": "Administración de Tecnologías de Información",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2053",
+     "codigo": "2053",
+     "nombre": "Plan 2053 · Licenciatura en administración de tecnología de información",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2053.json"
+    },
+    {
+     "id": "2052",
+     "codigo": "2052",
+     "nombre": "Plan 2052 · Administración de tecnologías de información",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2052.json"
+    }
+   ]
+  },
+  {
+   "id": "MRN",
+   "codigo": "MRN",
+   "nombre": "Agroforestal",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2250",
+     "codigo": "2250",
+     "nombre": "Plan 2250 · Maestria en gestion de recursos naturales y tecnologias de produccion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2250.json"
+    }
+   ]
+  },
+  {
+   "id": "AA",
+   "codigo": "AA",
+   "nombre": "Agronegocios",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Campus Tecnologico Local San Jose",
+    "Guapiles",
+    "Palmar Norte",
+    "Zapote"
+   ],
+   "planes": [
+    {
+     "id": "113",
+     "codigo": "113",
+     "nombre": "Plan 113 · Ingenieria en agronegocios",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "113.json"
+    },
+    {
+     "id": "111",
+     "codigo": "111",
+     "nombre": "Plan 111 · Especial para egresados de la eta 1994...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Guapiles",
+      "Palmar Norte",
+      "Zapote"
+     ],
+     "archivo": "111.json"
+    },
+    {
+     "id": "109",
+     "codigo": "109",
+     "nombre": "Plan 109 · Agropecuaria 1994 ...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "109.json"
+    },
+    {
+     "id": "108",
+     "codigo": "108",
+     "nombre": "Plan 108 · Agroindustria 1994...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "108.json"
+    },
+    {
+     "id": "107",
+     "codigo": "107",
+     "nombre": "Plan 107 · Basico bachiller 1994...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "107.json"
+    },
+    {
+     "id": "106",
+     "codigo": "106",
+     "nombre": "Plan 106 · Agroindustria 1989-1993",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "106.json"
+    },
+    {
+     "id": "105",
+     "codigo": "105",
+     "nombre": "Plan 105 · Agropecuaria 1989-1993",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "105.json"
+    },
+    {
+     "id": "104",
+     "codigo": "104",
+     "nombre": "Plan 104 · Basico administracion agropecuaria 1989-1993",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "104.json"
+    },
+    {
+     "id": "103",
+     "codigo": "103",
+     "nombre": "Plan 103 · Agropecuaria 1985-1988",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "103.json"
+    },
+    {
+     "id": "102",
+     "codigo": "102",
+     "nombre": "Plan 102 · Agroindustria 1985-1988",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "102.json"
+    },
+    {
+     "id": "101",
+     "codigo": "101",
+     "nombre": "Plan 101 · Basico administracion agropecuaria 1985-1988",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "101.json"
+    },
+    {
+     "id": "100",
+     "codigo": "100",
+     "nombre": "Plan 100 · Administracion agropecuaria 1979-1984",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "100.json"
+    }
+   ]
+  },
+  {
+   "id": "AN",
+   "codigo": "AN",
+   "nombre": "Agronegocios",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "114",
+     "codigo": "114",
+     "nombre": "Plan 114 · Ingenieria en agronegocios",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "114.json"
+    }
+   ]
+  },
+  {
+   "id": "MAN",
+   "codigo": "MAN",
+   "nombre": "Analitica De Negocio",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "650",
+     "codigo": "650",
+     "nombre": "Plan 650 · Maestria en analitica de negocio (modalidad profesional)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "650.json"
+    }
+   ]
+  },
+  {
+   "id": "AU",
+   "codigo": "AU",
+   "nombre": "Arquitectura y Urbanismo",
+   "sedes": [
+    "Campus Tecnologico Local San Jose"
+   ],
+   "planes": [
+    {
+     "id": "608",
+     "codigo": "608",
+     "nombre": "Plan 608 · Licenciatura en arquitectura",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "608.json"
+    },
+    {
+     "id": "607",
+     "codigo": "607",
+     "nombre": "Plan 607 · Bachillerato en arquitectura",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "607.json"
+    },
+    {
+     "id": "606",
+     "codigo": "606",
+     "nombre": "Plan 606 · Arquitectura y urbanismo (lic)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "606.json"
+    },
+    {
+     "id": "605",
+     "codigo": "605",
+     "nombre": "Plan 605 · Arquitectura y urbanismo (bach)",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "605.json"
+    },
+    {
+     "id": "604",
+     "codigo": "604",
+     "nombre": "Plan 604 · Arquitectura y urbanismo (lic)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "604.json"
+    },
+    {
+     "id": "603",
+     "codigo": "603",
+     "nombre": "Plan 603 · Arquitectura y urbanismo (bach)",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "603.json"
+    }
+   ]
+  },
+  {
+   "id": "ME",
+   "codigo": "ME",
+   "nombre": "Ciencia e Ing. de Los Materiales",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos"
+   ],
+   "planes": [
+    {
+     "id": "1217",
+     "codigo": "1217",
+     "nombre": "Plan 1217 · Ingenieria en materiales",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1217.json"
+    },
+    {
+     "id": "1216",
+     "codigo": "1216",
+     "nombre": "Plan 1216 · Ingenieria en materiales",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1216.json"
+    },
+    {
+     "id": "1215",
+     "codigo": "1215",
+     "nombre": "Plan 1215 · Ingenieria en materiales enfasis en microelectronica (bach 2009)",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1215.json"
+    },
+    {
+     "id": "1214",
+     "codigo": "1214",
+     "nombre": "Plan 1214 · Ingenieria en materiales enfasis en procesos industriales (bach 2009)",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1214.json"
+    },
+    {
+     "id": "1213",
+     "codigo": "1213",
+     "nombre": "Plan 1213 · Ingenieria en materiales enfasis en metalurgia (br 2009)",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1213.json"
+    },
+    {
+     "id": "1212",
+     "codigo": "1212",
+     "nombre": "Plan 1212 · Ingenieria en materiales enfasis en microelectronica (lic 2009)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1212.json"
+    },
+    {
+     "id": "1211",
+     "codigo": "1211",
+     "nombre": "Plan 1211 · Ingenieria en materiales enfasis en procesos industriales (lic 2009)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1211.json"
+    },
+    {
+     "id": "1210",
+     "codigo": "1210",
+     "nombre": "Plan 1210 · Ingenieria en materiales enfasis en metalurgia (lic 2009)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "1210.json"
+    },
+    {
+     "id": "1209",
+     "codigo": "1209",
+     "nombre": "Plan 1209 · Ingenieria en materiales enfasis en microelectronica (lic 2004)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1209.json"
+    },
+    {
+     "id": "1208",
+     "codigo": "1208",
+     "nombre": "Plan 1208 · Ingenieria en materiales enfasis en microelectronica (br-2004)",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1208.json"
+    },
+    {
+     "id": "1207",
+     "codigo": "1207",
+     "nombre": "Plan 1207 · Ingenieria en materiales enfasis en procesos industriales (br-2002).",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1207.json"
+    },
+    {
+     "id": "1206",
+     "codigo": "1206",
+     "nombre": "Plan 1206 · Ingenieria en materiales enfasis em metalurgia (br 2002)",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1206.json"
+    },
+    {
+     "id": "1205",
+     "codigo": "1205",
+     "nombre": "Plan 1205 · Ingenieria en materiales enfasis en procesos industriales (lic 2002)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1205.json"
+    },
+    {
+     "id": "1204",
+     "codigo": "1204",
+     "nombre": "Plan 1204 · Ingenieria en materiales enfasis en metalurgia  (lic 2002)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1204.json"
+    },
+    {
+     "id": "1202",
+     "codigo": "1202",
+     "nombre": "Plan 1202 · Ingenieria en metalurgia - 1994",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1202.json"
+    },
+    {
+     "id": "1201",
+     "codigo": "1201",
+     "nombre": "Plan 1201 · Ingenieria en metalurgia",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1201.json"
+    },
+    {
+     "id": "1200",
+     "codigo": "1200",
+     "nombre": "Plan 1200 · Ingenieria en metalurgia",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1200.json"
+    }
+   ]
+  },
+  {
+   "id": "CND",
+   "codigo": "CND",
+   "nombre": "Del Doctorado en Ciencias Naturales para el Desarrollo",
+   "sedes": [
+    "Campus Tecnologico Local San Carlos"
+   ],
+   "planes": [
+    {
+     "id": "357",
+     "codigo": "357",
+     "nombre": "Plan 357 · Tecnologias electronicas aplicadas -ingreso maestria-",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "357.json"
+    },
+    {
+     "id": "356",
+     "codigo": "356",
+     "nombre": "Plan 356 · Tecnologias electronicas aplicadas -ingreso licenciatura-",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "356.json"
+    },
+    {
+     "id": "355",
+     "codigo": "355",
+     "nombre": "Plan 355 · Gestion cultura ambiental -ingreso maestria-",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "355.json"
+    },
+    {
+     "id": "354",
+     "codigo": "354",
+     "nombre": "Plan 354 · Gestion de recursos naturales -ingreso maestria-",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "354.json"
+    },
+    {
+     "id": "353",
+     "codigo": "353",
+     "nombre": "Plan 353 · Sistemas de produccion agricola -ingreso maestria-",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "353.json"
+    },
+    {
+     "id": "352",
+     "codigo": "352",
+     "nombre": "Plan 352 · Gestion cultura ambiental -ingreso licenciatura-",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "352.json"
+    },
+    {
+     "id": "351",
+     "codigo": "351",
+     "nombre": "Plan 351 · Gestion de recursos naturales -ingreso licenciatura-",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "351.json"
+    },
+    {
+     "id": "350",
+     "codigo": "350",
+     "nombre": "Plan 350 · Sistemas de produccion agricola -ingreso licenciatura-",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "350.json"
+    }
+   ]
+  },
+  {
+   "id": "DAI",
+   "codigo": "DAI",
+   "nombre": "Dibujo de Arquitectura e Ingeniería",
+   "sedes": [
+    "Campus Tecnologico Local San Jose"
+   ],
+   "planes": [
+    {
+     "id": "602",
+     "codigo": "602",
+     "nombre": "Plan 602 · Dibujo y arquitectura -jornada nocturna",
+     "grado": "Asociado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "602.json"
+    },
+    {
+     "id": "601",
+     "codigo": "601",
+     "nombre": "Plan 601 · Dibujo y arquitectura jornada nocturna 1978-1994",
+     "grado": "Asociado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "601.json"
+    },
+    {
+     "id": "600",
+     "codigo": "600",
+     "nombre": "Plan 600 · Dibujo y arquitectura jornada diurna 1978-1994",
+     "grado": "Asociado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "600.json"
+    }
+   ]
+  },
+  {
+   "id": "DI",
+   "codigo": "DI",
+   "nombre": "Diseño Industrial",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "710",
+     "codigo": "710",
+     "nombre": "Plan 710 · Ingenieria en diseño industrial con enfasis en comunicacion visual",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "710.json"
+    },
+    {
+     "id": "709",
+     "codigo": "709",
+     "nombre": "Plan 709 · Ingenieria en diseño industrial con enfasis en desarrollo de productos",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "709.json"
+    },
+    {
+     "id": "708",
+     "codigo": "708",
+     "nombre": "Plan 708 · Ingenieria en diseño industrial",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "708.json"
+    },
+    {
+     "id": "707",
+     "codigo": "707",
+     "nombre": "Plan 707 · Ingenieria en diseño industrial con enfasis en comunicacion visual",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "707.json"
+    },
+    {
+     "id": "706",
+     "codigo": "706",
+     "nombre": "Plan 706 · Ingenieria en diseño industrial con enfasis en desarrollo de productos",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "706.json"
+    },
+    {
+     "id": "705",
+     "codigo": "705",
+     "nombre": "Plan 705 · Ingenieria en diseño industrial",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "705.json"
+    },
+    {
+     "id": "702",
+     "codigo": "702",
+     "nombre": "Plan 702 · Diseño industrial",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "702.json"
+    },
+    {
+     "id": "701",
+     "codigo": "701",
+     "nombre": "Plan 701 · Diseño industrial",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "701.json"
+    },
+    {
+     "id": "700",
+     "codigo": "700",
+     "nombre": "Plan 700 · Diseño industrial",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "700.json"
+    }
+   ]
+  },
+  {
+   "id": "DDE",
+   "codigo": "DDE",
+   "nombre": "Doctorado en Dirección de Empresas",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "San Pedro"
+   ],
+   "planes": [
+    {
+     "id": "260",
+     "codigo": "260",
+     "nombre": "Plan 260 · Doctorado en direccion de empresas",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "San Pedro"
+     ],
+     "archivo": "260.json"
+    },
+    {
+     "id": "249",
+     "codigo": "249",
+     "nombre": "Plan 249 · Doctorado en direccion de empresas",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "San Pedro"
+     ],
+     "archivo": "249.json"
+    }
+   ]
+  },
+  {
+   "id": "DP",
+   "codigo": "DP",
+   "nombre": "Doctorado en Ingeniería",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2000",
+     "codigo": "2000",
+     "nombre": "Plan 2000 · Doctorado academico en ingenieria",
+     "grado": "Doctorado Académico",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2000.json"
+    }
+   ]
+  },
+  {
+   "id": "ET",
+   "codigo": "ET",
+   "nombre": "Educación Técnica",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Jose",
+    "Centro Academico de Alajuela",
+    "Convenio Mep-Cipet-Itcr",
+    "Liberia",
+    "Puntarenas",
+    "Rio Claro",
+    "Santa Cruz",
+    "Siquirres"
+   ],
+   "planes": [
+    {
+     "id": "1561",
+     "codigo": "1561",
+     "nombre": "Plan 1561 · Licenciatura en educacion tecnica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "1561.json"
+    },
+    {
+     "id": "1560",
+     "codigo": "1560",
+     "nombre": "Plan 1560 · Licenciatura en educacion tecnica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "1560.json"
+    },
+    {
+     "id": "1521",
+     "codigo": "1521",
+     "nombre": "Plan 1521 · Educacion tecnica plan general",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Santa Cruz"
+     ],
+     "archivo": "1521.json"
+    },
+    {
+     "id": "1520",
+     "codigo": "1520",
+     "nombre": "Plan 1520 · Educacion tecnica plan general",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Convenio Mep-Cipet-Itcr",
+      "Liberia",
+      "Puntarenas",
+      "Rio Claro",
+      "Siquirres"
+     ],
+     "archivo": "1520.json"
+    },
+    {
+     "id": "1519",
+     "codigo": "1519",
+     "nombre": "Plan 1519 · Area artes industriales",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1519.json"
+    },
+    {
+     "id": "1518",
+     "codigo": "1518",
+     "nombre": "Plan 1518 · Area agropecuaria concentracion agropecuaria",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "1518.json"
+    },
+    {
+     "id": "1517",
+     "codigo": "1517",
+     "nombre": "Plan 1517 · Area industrial- electronica, electrotecnia y refrigeracion",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Convenio Mep-Cipet-Itcr",
+      "Liberia",
+      "Rio Claro",
+      "Siquirres"
+     ],
+     "archivo": "1517.json"
+    },
+    {
+     "id": "1516",
+     "codigo": "1516",
+     "nombre": "Plan 1516 · Area industrial mecanica precision,automotriz, general, dibujo tecnico",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Convenio Mep-Cipet-Itcr",
+      "Liberia",
+      "Rio Claro",
+      "Siquirres"
+     ],
+     "archivo": "1516.json"
+    },
+    {
+     "id": "1515",
+     "codigo": "1515",
+     "nombre": "Plan 1515 · Area industrial concentracion industria del vestido",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Convenio Mep-Cipet-Itcr",
+      "Liberia",
+      "Rio Claro",
+      "Siquirres"
+     ],
+     "archivo": "1515.json"
+    },
+    {
+     "id": "1514",
+     "codigo": "1514",
+     "nombre": "Plan 1514 · Area industrial concentracion artesania",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Convenio Mep-Cipet-Itcr",
+      "Liberia",
+      "Rio Claro",
+      "Siquirres"
+     ],
+     "archivo": "1514.json"
+    },
+    {
+     "id": "1513",
+     "codigo": "1513",
+     "nombre": "Plan 1513 · Area agropecuaria concentracion agroindustria",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Convenio Mep-Cipet-Itcr",
+      "Liberia",
+      "Rio Claro",
+      "Siquirres"
+     ],
+     "archivo": "1513.json"
+    },
+    {
+     "id": "1512",
+     "codigo": "1512",
+     "nombre": "Plan 1512 · Area agropecuaria concentracion agropecuaria",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Convenio Mep-Cipet-Itcr",
+      "Liberia",
+      "Rio Claro",
+      "Siquirres"
+     ],
+     "archivo": "1512.json"
+    },
+    {
+     "id": "1511",
+     "codigo": "1511",
+     "nombre": "Plan 1511 · Area de servicios",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Convenio Mep-Cipet-Itcr",
+      "Liberia",
+      "Rio Claro",
+      "Siquirres"
+     ],
+     "archivo": "1511.json"
+    },
+    {
+     "id": "1510",
+     "codigo": "1510",
+     "nombre": "Plan 1510 · Area general",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Convenio Mep-Cipet-Itcr",
+      "Liberia",
+      "Puntarenas",
+      "Rio Claro",
+      "Siquirres"
+     ],
+     "archivo": "1510.json"
+    }
+   ]
+  },
+  {
+   "id": "EM",
+   "codigo": "EM",
+   "nombre": "Enseñanza de la Matemática Asistida por Computadora",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1603",
+     "codigo": "1603",
+     "nombre": "Plan 1603 · Enseñanza de la matematica asistida por computadora",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1603.json"
+    },
+    {
+     "id": "1602",
+     "codigo": "1602",
+     "nombre": "Plan 1602 · Enseñanza de la matemática asistida por computadora",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1602.json"
+    },
+    {
+     "id": "1601",
+     "codigo": "1601",
+     "nombre": "Plan 1601 · Enseñanza de la matematica asistida por computadora",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1601.json"
+    },
+    {
+     "id": "1600",
+     "codigo": "1600",
+     "nombre": "Plan 1600 · Enseñanza de la matematica",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1600.json"
+    }
+   ]
+  },
+  {
+   "id": "EMA",
+   "codigo": "EMA",
+   "nombre": "Enseñanza de la Matemática con Entornos Tecnológicos",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1606",
+     "codigo": "1606",
+     "nombre": "Plan 1606 · Enseñanza de la matematica con entornos tecnologicos",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1606.json"
+    },
+    {
+     "id": "1605",
+     "codigo": "1605",
+     "nombre": "Plan 1605 · Enseñanza de la matematica con entornos tecnologicos",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1605.json"
+    }
+   ]
+  },
+  {
+   "id": "GPM",
+   "codigo": "GPM",
+   "nombre": "Gerencia de Proyectos",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Centro Academico de Alajuela",
+    "San Pedro",
+    "Zapote"
+   ],
+   "planes": [
+    {
+     "id": "2012",
+     "codigo": "2012",
+     "nombre": "Plan 2012 · Maestria profesional en gerencia de proyectos con enfasis en construccion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Centro Academico de Alajuela",
+      "San Pedro",
+      "Zapote"
+     ],
+     "archivo": "2012.json"
+    },
+    {
+     "id": "2011",
+     "codigo": "2011",
+     "nombre": "Plan 2011 · Maestria profesional en gerencia de proyectos con enfasis en tecnologia de informacion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Centro Academico de Alajuela",
+      "San Pedro",
+      "Zapote"
+     ],
+     "archivo": "2011.json"
+    },
+    {
+     "id": "2010",
+     "codigo": "2010",
+     "nombre": "Plan 2010 · Maestria profesional en gerencia de proyectos con enfasis en proyectos empresariales",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Centro Academico de Alajuela",
+      "San Pedro",
+      "Zapote"
+     ],
+     "archivo": "2010.json"
+    },
+    {
+     "id": "2009",
+     "codigo": "2009",
+     "nombre": "Plan 2009 · Maestria profesional en gerencia de proyectos con enfasis en construcción",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela",
+      "Zapote"
+     ],
+     "archivo": "2009.json"
+    },
+    {
+     "id": "2008",
+     "codigo": "2008",
+     "nombre": "Plan 2008 · Maestria profesional en gerencia de proyectos con enfasis en tecnologia de información",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela",
+      "Zapote"
+     ],
+     "archivo": "2008.json"
+    },
+    {
+     "id": "2007",
+     "codigo": "2007",
+     "nombre": "Plan 2007 · Maestria profesional en gerencia de proyectos con enfasis en proyectos empresariales",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela",
+      "Zapote"
+     ],
+     "archivo": "2007.json"
+    },
+    {
+     "id": "2006",
+     "codigo": "2006",
+     "nombre": "Plan 2006 · Maestria profesional en gerencia de proyectos con enfasis en construccion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2006.json"
+    },
+    {
+     "id": "2005",
+     "codigo": "2005",
+     "nombre": "Plan 2005 · Maestria profesional en gerencia de proyectos con enfasis en tecnologia de informacion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2005.json"
+    },
+    {
+     "id": "2004",
+     "codigo": "2004",
+     "nombre": "Plan 2004 · Maestria profesional en gerencia de proyectos con enfasis en proyectos empresariales",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2004.json"
+    },
+    {
+     "id": "2003",
+     "codigo": "2003",
+     "nombre": "Plan 2003 · Maestria profesional en gerencia de proyectos con enfasis  en construcción",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2003.json"
+    },
+    {
+     "id": "2002",
+     "codigo": "2002",
+     "nombre": "Plan 2002 · Maestria profesional en gerencia de proyectos con enfasis  en tecnologia de información",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2002.json"
+    },
+    {
+     "id": "2001",
+     "codigo": "2001",
+     "nombre": "Plan 2001 · Maestria profesional en gerencia de proyectos con enfasis  en proyectos empresariales",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2001.json"
+    }
+   ]
+  },
+  {
+   "id": "GTR",
+   "codigo": "GTR",
+   "nombre": "Gestión de Turismo Rural",
+   "sedes": [
+    "Campus Tecnologico Local San Carlos"
+   ],
+   "planes": [
+    {
+     "id": "1701",
+     "codigo": "1701",
+     "nombre": "Plan 1701 · Bachillerato en gestion de turismo rural",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "1701.json"
+    },
+    {
+     "id": "1700",
+     "codigo": "1700",
+     "nombre": "Plan 1700 · Bachillerato en gestion de turismo rural",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "1700.json"
+    }
+   ]
+  },
+  {
+   "id": "GTS",
+   "codigo": "GTS",
+   "nombre": "Gestión de Turismo Sostenible",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1900",
+     "codigo": "1900",
+     "nombre": "Plan 1900 · Gestion del turismo sostenible",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1900.json"
+    }
+   ]
+  },
+  {
+   "id": "GST",
+   "codigo": "GST",
+   "nombre": "Gestión en Sostenibilidad Turística",
+   "sedes": [
+    "Campus Tecnologico Local San Carlos"
+   ],
+   "planes": [
+    {
+     "id": "1702",
+     "codigo": "1702",
+     "nombre": "Plan 1702 · Gestion en sostenibilidad turistica",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "1702.json"
+    }
+   ]
+  },
+  {
+   "id": "IA",
+   "codigo": "IA",
+   "nombre": "Ingeniería Agrícola",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1008",
+     "codigo": "1008",
+     "nombre": "Plan 1008 · Ingenieria agricola continuo",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1008.json"
+    },
+    {
+     "id": "1007",
+     "codigo": "1007",
+     "nombre": "Plan 1007 · Ingenieria agricola continuo",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1007.json"
+    },
+    {
+     "id": "1005",
+     "codigo": "1005",
+     "nombre": "Plan 1005 · Ingenieria agricola continuo a licenciatura",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1005.json"
+    },
+    {
+     "id": "1004",
+     "codigo": "1004",
+     "nombre": "Plan 1004 · Ingenieria agricola plan de transicion del 2007 a 2010 para estudiantes carnet 2006 y anteriores.",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1004.json"
+    },
+    {
+     "id": "1003",
+     "codigo": "1003",
+     "nombre": "Plan 1003 · Ingenieria agricola",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1003.json"
+    },
+    {
+     "id": "1002",
+     "codigo": "1002",
+     "nombre": "Plan 1002 · Lic. en ingenieria agricola",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1002.json"
+    },
+    {
+     "id": "1000",
+     "codigo": "1000",
+     "nombre": "Plan 1000 · Ingenieria agricola",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1000.json"
+    }
+   ]
+  },
+  {
+   "id": "AAL",
+   "codigo": "AAL",
+   "nombre": "Ingeniería Agropecuaria Administrativa (Licenciatura)",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "112",
+     "codigo": "112",
+     "nombre": "Plan 112 · Lic. en ing. agropecuaria administrativa 1997...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "112.json"
+    },
+    {
+     "id": "110",
+     "codigo": "110",
+     "nombre": "Plan 110 · Lic. en ing. agropecuaria administrativa 1989-1996",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "110.json"
+    }
+   ]
+  },
+  {
+   "id": "AMB",
+   "codigo": "AMB",
+   "nombre": "Ingeniería Ambiental",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1802",
+     "codigo": "1802",
+     "nombre": "Plan 1802 · Ingenieria ambiental",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1802.json"
+    },
+    {
+     "id": "1801",
+     "codigo": "1801",
+     "nombre": "Plan 1801 · Ingenieria ambiental",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1801.json"
+    },
+    {
+     "id": "1800",
+     "codigo": "1800",
+     "nombre": "Plan 1800 · Ingenieria ambiental",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1800.json"
+    }
+   ]
+  },
+  {
+   "id": "MI",
+   "codigo": "MI",
+   "nombre": "Ingeniería Electromecánica",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Centro Academico de Alajuela"
+   ],
+   "planes": [
+    {
+     "id": "1320",
+     "codigo": "1320",
+     "nombre": "Plan 1320 · Bachillerato en ingenieria electromecanica",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1320.json"
+    },
+    {
+     "id": "1319",
+     "codigo": "1319",
+     "nombre": "Plan 1319 · Licenciatura en ingenieria electromecanica con enfasis en sistemas ciberfisicos",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1319.json"
+    },
+    {
+     "id": "1318",
+     "codigo": "1318",
+     "nombre": "Plan 1318 · Licenciatura en ingenieria electromecanica con enfasis en aeronautica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1318.json"
+    },
+    {
+     "id": "1317",
+     "codigo": "1317",
+     "nombre": "Plan 1317 · Licenciatura en ingenieria electromecanica con enfasis en instalaciones electromecanicas",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1317.json"
+    },
+    {
+     "id": "1313",
+     "codigo": "1313",
+     "nombre": "Plan 1313 · Ingenieria en mantenimiento industrial lic-2018",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1313.json"
+    },
+    {
+     "id": "1312",
+     "codigo": "1312",
+     "nombre": "Plan 1312 · Ingenieria en mantenimiento industrial lic-2008",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1312.json"
+    },
+    {
+     "id": "1308",
+     "codigo": "1308",
+     "nombre": "Plan 1308 · Ingenieria en mantenimiento industrial-lic-2002",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "1308.json"
+    },
+    {
+     "id": "1305",
+     "codigo": "1305",
+     "nombre": "Plan 1305 · Ingenieria en mantenimiento industrial",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1305.json"
+    },
+    {
+     "id": "1301",
+     "codigo": "1301",
+     "nombre": "Plan 1301 · Ingenieria en mantenimiento industrial",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1301.json"
+    },
+    {
+     "id": "1300",
+     "codigo": "1300",
+     "nombre": "Plan 1300 · Ingenieria en mantenimiento industrial",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1300.json"
+    }
+   ]
+  },
+  {
+   "id": "AG",
+   "codigo": "AG",
+   "nombre": "Ingeniería en Agronomía",
+   "sedes": [
+    "Campus Tecnologico Local San Carlos"
+   ],
+   "planes": [
+    {
+     "id": "311",
+     "codigo": "311",
+     "nombre": "Plan 311 · Ingenieria en agronomia, bachillerato",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "311.json"
+    },
+    {
+     "id": "310",
+     "codigo": "310",
+     "nombre": "Plan 310 · Ingenieria en agronomia, licenciatura",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "310.json"
+    },
+    {
+     "id": "309",
+     "codigo": "309",
+     "nombre": "Plan 309 · Plan transitorio especial-ecag-2001",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "309.json"
+    },
+    {
+     "id": "308",
+     "codigo": "308",
+     "nombre": "Plan 308 · Licenciatura continua 1994...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "308.json"
+    },
+    {
+     "id": "307",
+     "codigo": "307",
+     "nombre": "Plan 307 · Programa especial para tecnicos estatales 1995",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "307.json"
+    },
+    {
+     "id": "304",
+     "codigo": "304",
+     "nombre": "Plan 304 · Bachillerato universitario 1989 -2004",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "304.json"
+    },
+    {
+     "id": "303",
+     "codigo": "303",
+     "nombre": "Plan 303 · Bachillerato universitario 1984-1988",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "303.json"
+    },
+    {
+     "id": "302",
+     "codigo": "302",
+     "nombre": "Plan 302 · Bachillerato universitario 1980-1983",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "302.json"
+    },
+    {
+     "id": "301",
+     "codigo": "301",
+     "nombre": "Plan 301 · Bachillerato universitario 1979-1979",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "301.json"
+    }
+   ]
+  },
+  {
+   "id": "IB",
+   "codigo": "IB",
+   "nombre": "Ingeniería en Biotecnología",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1053",
+     "codigo": "1053",
+     "nombre": "Plan 1053 · Ingenieria en biotecnologia 2010",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1053.json"
+    },
+    {
+     "id": "1052",
+     "codigo": "1052",
+     "nombre": "Plan 1052 · Ingenieria en biotecnología 2007",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1052.json"
+    },
+    {
+     "id": "1051",
+     "codigo": "1051",
+     "nombre": "Plan 1051 · Ingenieria en biotecnologica 2001-2006",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1051.json"
+    },
+    {
+     "id": "1050",
+     "codigo": "1050",
+     "nombre": "Plan 1050 · Ingenieria en biotecnologica 1996-2000",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1050.json"
+    }
+   ]
+  },
+  {
+   "id": "CA",
+   "codigo": "CA",
+   "nombre": "Ingeniería en Computación",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Campus Tecnologico Local San Jose",
+    "Centro Academico de Alajuela",
+    "Centro Academico de Limon"
+   ],
+   "planes": [
+    {
+     "id": "412",
+     "codigo": "412",
+     "nombre": "Plan 412 · Ingenieria en computacion-2022",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Centro Academico de Limon"
+     ],
+     "archivo": "412.json"
+    },
+    {
+     "id": "411",
+     "codigo": "411",
+     "nombre": "Plan 411 · Ingenieria en computacion-2018",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Centro Academico de Limon"
+     ],
+     "archivo": "411.json"
+    },
+    {
+     "id": "410",
+     "codigo": "410",
+     "nombre": "Plan 410 · Ingenieria en computacion - 2012",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Centro Academico de Limon"
+     ],
+     "archivo": "410.json"
+    },
+    {
+     "id": "409",
+     "codigo": "409",
+     "nombre": "Plan 409 · Ingenieria en computacion-2007",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "409.json"
+    },
+    {
+     "id": "408",
+     "codigo": "408",
+     "nombre": "Plan 408 · Diplomado en computacion 2000...",
+     "grado": "Diplomado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "408.json"
+    },
+    {
+     "id": "407",
+     "codigo": "407",
+     "nombre": "Plan 407 · Ingenieria en computacion-1997...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "407.json"
+    },
+    {
+     "id": "405",
+     "codigo": "405",
+     "nombre": "Plan 405 · Diplomado en computacion- vespertino 1994-1999",
+     "grado": "Diplomado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "405.json"
+    },
+    {
+     "id": "404",
+     "codigo": "404",
+     "nombre": "Plan 404 · Diplomado en computacion 1993-1999",
+     "grado": "Diplomado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "404.json"
+    },
+    {
+     "id": "403",
+     "codigo": "403",
+     "nombre": "Plan 403 · Software 1986-1997",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "403.json"
+    },
+    {
+     "id": "402",
+     "codigo": "402",
+     "nombre": "Plan 402 · Sistemas informacion 1986-1997",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "402.json"
+    },
+    {
+     "id": "401",
+     "codigo": "401",
+     "nombre": "Plan 401 · Ingenieria en computacion - basico 1986-1997",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "401.json"
+    },
+    {
+     "id": "400",
+     "codigo": "400",
+     "nombre": "Plan 400 · Computacion administrativa 1979-1985",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "400.json"
+    }
+   ]
+  },
+  {
+   "id": "CES",
+   "codigo": "CES",
+   "nombre": "Ingeniería en Computadores",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2103",
+     "codigo": "2103",
+     "nombre": "Plan 2103 · Ingeniería en computadores",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2103.json"
+    },
+    {
+     "id": "2102",
+     "codigo": "2102",
+     "nombre": "Plan 2102 · Ingeniería en computadores",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2102.json"
+    }
+   ]
+  },
+  {
+   "id": "IDC",
+   "codigo": "IDC",
+   "nombre": "Ingeniería en Computadores",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2101",
+     "codigo": "2101",
+     "nombre": "Plan 2101 · Ingenieria en computadores",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2101.json"
+    },
+    {
+     "id": "2100",
+     "codigo": "2100",
+     "nombre": "Plan 2100 · Ingenieria en computadores",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2100.json"
+    }
+   ]
+  },
+  {
+   "id": "CO",
+   "codigo": "CO",
+   "nombre": "Ingeniería en Construcción",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Centro Academico de Alajuela"
+   ],
+   "planes": [
+    {
+     "id": "509",
+     "codigo": "509",
+     "nombre": "Plan 509 · Ingenieria en construccion licenciatura-2003",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "509.json"
+    },
+    {
+     "id": "508",
+     "codigo": "508",
+     "nombre": "Plan 508 · Ingenieria en construccion transicion 2003-br-carne2002",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "508.json"
+    },
+    {
+     "id": "507",
+     "codigo": "507",
+     "nombre": "Plan 507 · Ingenieria en construccion transicion 2002 br-carne2000-2001",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "507.json"
+    },
+    {
+     "id": "505",
+     "codigo": "505",
+     "nombre": "Plan 505 · Ingenieria en construccion 1994 carne 1999",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "505.json"
+    },
+    {
+     "id": "503",
+     "codigo": "503",
+     "nombre": "Plan 503 · Ingenieria en construccion 1986",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "503.json"
+    },
+    {
+     "id": "502",
+     "codigo": "502",
+     "nombre": "Plan 502 · Ingenieria en construccion 1987",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "502.json"
+    },
+    {
+     "id": "501",
+     "codigo": "501",
+     "nombre": "Plan 501 · Ingenieria en construccion 1988-1993",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "501.json"
+    },
+    {
+     "id": "500",
+     "codigo": "500",
+     "nombre": "Plan 500 · Ingenieria en construccion 1979-1987",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "500.json"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "codigo": "E",
+   "nombre": "Ingeniería en Electrónica",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Centro Academico de Alajuela"
+   ],
+   "planes": [
+    {
+     "id": "809",
+     "codigo": "809",
+     "nombre": "Plan 809 · Licenciatura en ingenieria en electronica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "809.json"
+    },
+    {
+     "id": "808",
+     "codigo": "808",
+     "nombre": "Plan 808 · Licenciatura en electronica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "808.json"
+    },
+    {
+     "id": "806",
+     "codigo": "806",
+     "nombre": "Plan 806 · Licenciatura en electronica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "806.json"
+    },
+    {
+     "id": "805",
+     "codigo": "805",
+     "nombre": "Plan 805 · Diplomado en electronica",
+     "grado": "Diplomado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "805.json"
+    },
+    {
+     "id": "801",
+     "codigo": "801",
+     "nombre": "Plan 801 · Bachillerato en electronica",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "801.json"
+    },
+    {
+     "id": "800",
+     "codigo": "800",
+     "nombre": "Plan 800 · Bachillerato en electronica",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "800.json"
+    }
+   ]
+  },
+  {
+   "id": "IM",
+   "codigo": "IM",
+   "nombre": "Ingeniería en Maderas",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1101",
+     "codigo": "1101",
+     "nombre": "Plan 1101 · Ingenieria en maderas",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1101.json"
+    },
+    {
+     "id": "1100",
+     "codigo": "1100",
+     "nombre": "Plan 1100 · Ingenieria en maderas",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1100.json"
+    }
+   ]
+  },
+  {
+   "id": "EMT",
+   "codigo": "EMT",
+   "nombre": "Ingeniería en Mecatrónica",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2201",
+     "codigo": "2201",
+     "nombre": "Plan 2201 · Licenciatura en ingeniería mecatrónica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2201.json"
+    }
+   ]
+  },
+  {
+   "id": "PI",
+   "codigo": "PI",
+   "nombre": "Ingeniería en Producción Industrial",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Campus Tecnologico Local San Jose",
+    "Centro Academico de Limon"
+   ],
+   "planes": [
+    {
+     "id": "1426",
+     "codigo": "1426",
+     "nombre": "Plan 1426 · Ingenieria en producción industrial",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Centro Academico de Limon"
+     ],
+     "archivo": "1426.json"
+    },
+    {
+     "id": "1425",
+     "codigo": "1425",
+     "nombre": "Plan 1425 · Ingenieria en produccion industrial continuo lic-2013",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "1425.json"
+    },
+    {
+     "id": "1417",
+     "codigo": "1417",
+     "nombre": "Plan 1417 · Ingenieria en produccion industrial (salida bach. hasta ii s 2008)",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1417.json"
+    },
+    {
+     "id": "1416",
+     "codigo": "1416",
+     "nombre": "Plan 1416 · Ingenieria en produccion industrial continuo lic-2003",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "1416.json"
+    },
+    {
+     "id": "1412",
+     "codigo": "1412",
+     "nombre": "Plan 1412 · Produccion industrial grado asociado(sede san jose)1997",
+     "grado": "Diplomado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "1412.json"
+    },
+    {
+     "id": "1406",
+     "codigo": "1406",
+     "nombre": "Plan 1406 · Ingenieria en produccion industrial 1989...",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1406.json"
+    },
+    {
+     "id": "1401",
+     "codigo": "1401",
+     "nombre": "Plan 1401 · Ingenieria en produccion industrial 1979-1988",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1401.json"
+    }
+   ]
+  },
+  {
+   "id": "SHO",
+   "codigo": "SHO",
+   "nombre": "Ingeniería en Seguridad Laboral e Higiene Ambiental",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Jose",
+    "Centro Academico de Alajuela"
+   ],
+   "planes": [
+    {
+     "id": "2151",
+     "codigo": "2151",
+     "nombre": "Plan 2151 · Seguridad laboral e higiene ambiental",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2151.json"
+    },
+    {
+     "id": "1411",
+     "codigo": "1411",
+     "nombre": "Plan 1411 · Seguridad laboral e higiene ambiental",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "1411.json"
+    },
+    {
+     "id": "1410",
+     "codigo": "1410",
+     "nombre": "Plan 1410 · Seguridad e higiene ocupacional",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1410.json"
+    },
+    {
+     "id": "1409",
+     "codigo": "1409",
+     "nombre": "Plan 1409 · Seguridad e higiene ocupacional",
+     "grado": "Diplomado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1409.json"
+    },
+    {
+     "id": "1408",
+     "codigo": "1408",
+     "nombre": "Plan 1408 · Seguridad e higiene ocupacional - cartago 91",
+     "grado": "Asociado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1408.json"
+    },
+    {
+     "id": "1405",
+     "codigo": "1405",
+     "nombre": "Plan 1405 · Seguridad e higiene ocupacional - cartago",
+     "grado": "Asociado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "1405.json"
+    },
+    {
+     "id": "1403",
+     "codigo": "1403",
+     "nombre": "Plan 1403 · Seguridad e higiene ocupacional - san jose",
+     "grado": "Asociado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "1403.json"
+    },
+    {
+     "id": "1402",
+     "codigo": "1402",
+     "nombre": "Plan 1402 · Seguridad e higiene ocupacional",
+     "grado": "Asociado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "1402.json"
+    }
+   ]
+  },
+  {
+   "id": "FO",
+   "codigo": "FO",
+   "nombre": "Ingeniería Forestal",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "911",
+     "codigo": "911",
+     "nombre": "Plan 911 · Ingenieria forestal enfasis en conservacion y restauracion de ecosistemas forestales",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "911.json"
+    },
+    {
+     "id": "910",
+     "codigo": "910",
+     "nombre": "Plan 910 · Ingenieria forestal con enfasis en manejo y produccion forestal",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "910.json"
+    },
+    {
+     "id": "909",
+     "codigo": "909",
+     "nombre": "Plan 909 · Ingenieria forestal",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "909.json"
+    },
+    {
+     "id": "907",
+     "codigo": "907",
+     "nombre": "Plan 907 · Maestria en integracion bosque industrial, mod. profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "907.json"
+    },
+    {
+     "id": "906",
+     "codigo": "906",
+     "nombre": "Plan 906 · Ingenieria forestal",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "906.json"
+    },
+    {
+     "id": "905",
+     "codigo": "905",
+     "nombre": "Plan 905 · Ingenieria en forestal - 1994",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "905.json"
+    },
+    {
+     "id": "904",
+     "codigo": "904",
+     "nombre": "Plan 904 · Tecnico superior forestal",
+     "grado": "Asociado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "904.json"
+    },
+    {
+     "id": "901",
+     "codigo": "901",
+     "nombre": "Plan 901 · Ingenieria en forestal",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "901.json"
+    },
+    {
+     "id": "900",
+     "codigo": "900",
+     "nombre": "Plan 900 · Ingenieria en forestal",
+     "grado": "Bachillerato Universitario",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "900.json"
+    }
+   ]
+  },
+  {
+   "id": "IMT",
+   "codigo": "IMT",
+   "nombre": "Ingeniería Mecatrónica",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2200",
+     "codigo": "2200",
+     "nombre": "Plan 2200 · Ingenieria mecatronica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2200.json"
+    }
+   ]
+  },
+  {
+   "id": "AEL",
+   "codigo": "AEL",
+   "nombre": "Licenciatura en Administración de Empresas",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Campus Tecnologico Local San Jose"
+   ],
+   "planes": [
+    {
+     "id": "256",
+     "codigo": "256",
+     "nombre": "Plan 256 · Licenciatura ae enfasis mercadeo (bimestral) 2017",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "256.json"
+    },
+    {
+     "id": "255",
+     "codigo": "255",
+     "nombre": "Plan 255 · Licenciatura ae enfasis recursos humanos (bimestral) 2016",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "255.json"
+    },
+    {
+     "id": "254",
+     "codigo": "254",
+     "nombre": "Plan 254 · Licenciatura ae enfasis admon.financiera (bimestral) 2016",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "254.json"
+    },
+    {
+     "id": "253",
+     "codigo": "253",
+     "nombre": "Plan 253 · Licenciatura administracion de empresas enfasis administración financiera, modalidad semestral",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "253.json"
+    },
+    {
+     "id": "252",
+     "codigo": "252",
+     "nombre": "Plan 252 · Licenciatura administracion de empresas enfasis mercadeo 2016 (egresados)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "252.json"
+    },
+    {
+     "id": "250",
+     "codigo": "250",
+     "nombre": "Plan 250 · Licenciatura generalista primer plan de estudio 1984-1987",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "250.json"
+    },
+    {
+     "id": "243",
+     "codigo": "243",
+     "nombre": "Plan 243 · Licenciatura administracion de empresas con enfasis en contaduria publica (mod. bimestral)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "243.json"
+    },
+    {
+     "id": "242",
+     "codigo": "242",
+     "nombre": "Plan 242 · Licenciatura ae enfasis admon. financiera (bimestral) 2000...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "242.json"
+    },
+    {
+     "id": "239",
+     "codigo": "239",
+     "nombre": "Plan 239 · Licenciatura ae enfasis recursos humanos (bimestral) 1999...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "239.json"
+    },
+    {
+     "id": "224",
+     "codigo": "224",
+     "nombre": "Plan 224 · Licenciatura ae enfasis mercadeo (bimestral) 2001...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "224.json"
+    },
+    {
+     "id": "219",
+     "codigo": "219",
+     "nombre": "Plan 219 · Licenciatura ae enfasis recursos humanos (egresados) 1988...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "219.json"
+    },
+    {
+     "id": "218",
+     "codigo": "218",
+     "nombre": "Plan 218 · Licenciatura ae enfasis mercadeo (egresados) 1988...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "218.json"
+    },
+    {
+     "id": "217",
+     "codigo": "217",
+     "nombre": "Plan 217 · Licenciatura ae enfasis admon financiera (egresados) 1988..",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "217.json"
+    },
+    {
+     "id": "216",
+     "codigo": "216",
+     "nombre": "Plan 216 · Licenciatura ae enfasis contaduria publica (egresados) 1988...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "216.json"
+    },
+    {
+     "id": "215",
+     "codigo": "215",
+     "nombre": "Plan 215 · Licenciatura ae enfasis recursos humanos 1988...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "215.json"
+    },
+    {
+     "id": "214",
+     "codigo": "214",
+     "nombre": "Plan 214 · Licenciatura ae enfasis mercadeo 1988...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "214.json"
+    },
+    {
+     "id": "213",
+     "codigo": "213",
+     "nombre": "Plan 213 · Licenciatura ae enfasis administracion financiera 1988...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "213.json"
+    },
+    {
+     "id": "212",
+     "codigo": "212",
+     "nombre": "Plan 212 · Licenciatura ae enfasis contaduria publica1988..",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "212.json"
+    },
+    {
+     "id": "207",
+     "codigo": "207",
+     "nombre": "Plan 207 · Licenciatura ae generalista 1987-1988",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "207.json"
+    }
+   ]
+  },
+  {
+   "id": "EML",
+   "codigo": "EML",
+   "nombre": "Licenciatura en Enseñanza de la Matemática Asistida por Computadora",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1604",
+     "codigo": "1604",
+     "nombre": "Plan 1604 · Enseñanza de la matematica asistida por computadora, programa licenciatura para egresados",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1604.json"
+    }
+   ]
+  },
+  {
+   "id": "LEM",
+   "codigo": "LEM",
+   "nombre": "Licenciatura en Enseñanza de la Matemática con Entornos Tecnológicos",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1607",
+     "codigo": "1607",
+     "nombre": "Plan 1607 · Enseñanza de la matematica con entornos tecnologicos plan licenciatura egresados",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1607.json"
+    }
+   ]
+  },
+  {
+   "id": "IAL",
+   "codigo": "IAL",
+   "nombre": "Licenciatura en Ingeniería Agrícola",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1010",
+     "codigo": "1010",
+     "nombre": "Plan 1010 · Ingenieria agricola licenciatura para egresados",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1010.json"
+    },
+    {
+     "id": "1006",
+     "codigo": "1006",
+     "nombre": "Plan 1006 · Ingenieria agricola licenciatura para egresados",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1006.json"
+    },
+    {
+     "id": "1001",
+     "codigo": "1001",
+     "nombre": "Plan 1001 · Lic. en ingenieria agricola",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1001.json"
+    }
+   ]
+  },
+  {
+   "id": "AGL",
+   "codigo": "AGL",
+   "nombre": "Licenciatura en Ingeniería en Agronomía",
+   "sedes": [
+    "Campus Tecnologico Local San Carlos"
+   ],
+   "planes": [
+    {
+     "id": "312",
+     "codigo": "312",
+     "nombre": "Plan 312 · Licenciatura para egresados 2021",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "312.json"
+    },
+    {
+     "id": "306",
+     "codigo": "306",
+     "nombre": "Plan 306 · Licenciatura para egresados 1994 ...",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "306.json"
+    },
+    {
+     "id": "305",
+     "codigo": "305",
+     "nombre": "Plan 305 · Licenciatura para egresados 1990-1993",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "305.json"
+    }
+   ]
+  },
+  {
+   "id": "COL",
+   "codigo": "COL",
+   "nombre": "Licenciatura en Ingeniería en Construcción",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "521",
+     "codigo": "521",
+     "nombre": "Plan 521 · Licenciatura ing, en const. carnet 2000-2001-2002",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "521.json"
+    },
+    {
+     "id": "520",
+     "codigo": "520",
+     "nombre": "Plan 520 · Licenciatura  egresados carné igual o anterior 1999",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "520.json"
+    },
+    {
+     "id": "506",
+     "codigo": "506",
+     "nombre": "Plan 506 · Licenciatura en ingenieria en construccion",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "506.json"
+    },
+    {
+     "id": "504",
+     "codigo": "504",
+     "nombre": "Plan 504 · Lic. en ingenieria en construccion 1988",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "504.json"
+    }
+   ]
+  },
+  {
+   "id": "EL",
+   "codigo": "EL",
+   "nombre": "Licenciatura en Ingeniería en Electrónica",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "807",
+     "codigo": "807",
+     "nombre": "Plan 807 · Licenciatura en electronica (egresados)",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "807.json"
+    },
+    {
+     "id": "804",
+     "codigo": "804",
+     "nombre": "Plan 804 · Lic. en ingenieria en electronica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "804.json"
+    },
+    {
+     "id": "803",
+     "codigo": "803",
+     "nombre": "Plan 803 · Lic. en ingenieria en electronica - 93",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "803.json"
+    },
+    {
+     "id": "802",
+     "codigo": "802",
+     "nombre": "Plan 802 · Lic. en ingenieria en electronica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "802.json"
+    }
+   ]
+  },
+  {
+   "id": "MIL",
+   "codigo": "MIL",
+   "nombre": "Licenciatura en Ingeniería en Mantenimiento Industrial",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1311",
+     "codigo": "1311",
+     "nombre": "Plan 1311 · Mil, egresados a partir 2001, planes 1301 y 1305",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1311.json"
+    },
+    {
+     "id": "1310",
+     "codigo": "1310",
+     "nombre": "Plan 1310 · Mil, est. activos en mil antes del 2002",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1310.json"
+    },
+    {
+     "id": "1309",
+     "codigo": "1309",
+     "nombre": "Plan 1309 · Mil, egresados antes 2001, planes 1301 y 1305",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1309.json"
+    },
+    {
+     "id": "1303",
+     "codigo": "1303",
+     "nombre": "Plan 1303 · Lic. en mantenimiento indust-transicion-2002 opcion a",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1303.json"
+    },
+    {
+     "id": "1302",
+     "codigo": "1302",
+     "nombre": "Plan 1302 · Lic. en mantenimiento industrial - egresados",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1302.json"
+    }
+   ]
+  },
+  {
+   "id": "MEL",
+   "codigo": "MEL",
+   "nombre": "Licenciatura en Ingeniería en Metalurgia",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1203",
+     "codigo": "1203",
+     "nombre": "Plan 1203 · Lic. en ingenieria en metalurgia",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1203.json"
+    }
+   ]
+  },
+  {
+   "id": "PIL",
+   "codigo": "PIL",
+   "nombre": "Licenciatura en Ingeniería en Producción Industrial",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1418",
+     "codigo": "1418",
+     "nombre": "Plan 1418 · Ingenieria en produccion industrial. lic. egresados",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1418.json"
+    },
+    {
+     "id": "1407",
+     "codigo": "1407",
+     "nombre": "Plan 1407 · Licenciatura en produccion industrial 1990",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1407.json"
+    }
+   ]
+  },
+  {
+   "id": "SOL",
+   "codigo": "SOL",
+   "nombre": "Licenciatura en Ingeniería en Seguridad e Higiene Ambiental",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2150",
+     "codigo": "2150",
+     "nombre": "Plan 2150 · Licenciatura en seguridad laboral e higiene ambiental para graduados",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2150.json"
+    }
+   ]
+  },
+  {
+   "id": "FOL",
+   "codigo": "FOL",
+   "nombre": "Licenciatura en Ingeniería Forestal",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "903",
+     "codigo": "903",
+     "nombre": "Plan 903 · Lic. en silvicultura tropical",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "903.json"
+    },
+    {
+     "id": "902",
+     "codigo": "902",
+     "nombre": "Plan 902 · Lic. en silvicultura tropical",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "902.json"
+    }
+   ]
+  },
+  {
+   "id": "IBL",
+   "codigo": "IBL",
+   "nombre": "Licenciatura Ingeniería en Biotecnología para Egresados",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1060",
+     "codigo": "1060",
+     "nombre": "Plan 1060 · Licenciatura en biotecnologia para egresados",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1060.json"
+    }
+   ]
+  },
+  {
+   "id": "AEM",
+   "codigo": "AEM",
+   "nombre": "Maestría Administración de Empresas",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Campus Tecnologico Local San Jose",
+    "Centro Academico de Alajuela",
+    "Centro Academico de Limon",
+    "Guapiles",
+    "Liberia",
+    "Perez Zeledon",
+    "Puntarenas",
+    "San Isidro Del General",
+    "San Pedro",
+    "San Ramon",
+    "Zapote"
+   ],
+   "planes": [
+    {
+     "id": "263",
+     "codigo": "263",
+     "nombre": "Plan 263 · Maestria en administracion de empresas con enfasis en recursos humanos",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Centro Academico de Limon"
+     ],
+     "archivo": "263.json"
+    },
+    {
+     "id": "262",
+     "codigo": "262",
+     "nombre": "Plan 262 · Maestria en administracion de empresas con enfasis en mercadeo",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Centro Academico de Limon"
+     ],
+     "archivo": "262.json"
+    },
+    {
+     "id": "261",
+     "codigo": "261",
+     "nombre": "Plan 261 · Maestria en administración de empresas con enfasis en finanzas",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Centro Academico de Limon"
+     ],
+     "archivo": "261.json"
+    },
+    {
+     "id": "245",
+     "codigo": "245",
+     "nombre": "Plan 245 · Maestria en empresa (enfasis recursos humanos)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Guapiles",
+      "Liberia",
+      "San Isidro Del General",
+      "Zapote"
+     ],
+     "archivo": "245.json"
+    },
+    {
+     "id": "238",
+     "codigo": "238",
+     "nombre": "Plan 238 · Maestria general---intensiva---",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Centro Academico de Limon",
+      "Guapiles",
+      "Liberia",
+      "Perez Zeledon",
+      "Puntarenas",
+      "San Isidro Del General",
+      "San Pedro",
+      "San Ramon",
+      "Zapote"
+     ],
+     "archivo": "238.json"
+    },
+    {
+     "id": "237",
+     "codigo": "237",
+     "nombre": "Plan 237 · Maestria con enfasis en mercadeo 1998...",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Guapiles",
+      "Liberia",
+      "Perez Zeledon",
+      "San Isidro Del General",
+      "Zapote"
+     ],
+     "archivo": "237.json"
+    },
+    {
+     "id": "236",
+     "codigo": "236",
+     "nombre": "Plan 236 · Maestria con enfasis en finanzas 1998...",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Guapiles",
+      "Liberia",
+      "Perez Zeledon",
+      "San Isidro Del General",
+      "Zapote"
+     ],
+     "archivo": "236.json"
+    },
+    {
+     "id": "235",
+     "codigo": "235",
+     "nombre": "Plan 235 · Maestría con enfasis en mejoramiento de la calidad y productiv. 1998..",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Guapiles",
+      "Liberia",
+      "San Isidro Del General",
+      "Zapote"
+     ],
+     "archivo": "235.json"
+    },
+    {
+     "id": "234",
+     "codigo": "234",
+     "nombre": "Plan 234 · Maestria general 1998...",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Guapiles",
+      "Liberia",
+      "San Isidro Del General",
+      "Zapote"
+     ],
+     "archivo": "234.json"
+    },
+    {
+     "id": "230",
+     "codigo": "230",
+     "nombre": "Plan 230 · Maestria con enfasis en mercadeo 1996-1997",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Guapiles",
+      "Liberia",
+      "San Isidro Del General",
+      "Zapote"
+     ],
+     "archivo": "230.json"
+    },
+    {
+     "id": "226",
+     "codigo": "226",
+     "nombre": "Plan 226 · Maestria general 1993-1997",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Guapiles",
+      "Liberia",
+      "San Isidro Del General",
+      "Zapote"
+     ],
+     "archivo": "226.json"
+    },
+    {
+     "id": "225",
+     "codigo": "225",
+     "nombre": "Plan 225 · Maestria mejoramiento de la productividad 1993-1995",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Guapiles",
+      "Liberia",
+      "Zapote"
+     ],
+     "archivo": "225.json"
+    },
+    {
+     "id": "223",
+     "codigo": "223",
+     "nombre": "Plan 223 · Maestria mejoramiento de la calidad 1993-1995",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "223.json"
+    },
+    {
+     "id": "222",
+     "codigo": "222",
+     "nombre": "Plan 222 · Maestria con enfasis en finanzas 1996...",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Guapiles",
+      "Liberia",
+      "San Isidro Del General",
+      "Zapote"
+     ],
+     "archivo": "222.json"
+    },
+    {
+     "id": "221",
+     "codigo": "221",
+     "nombre": "Plan 221 · Basico maestria 1993-1997",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "221.json"
+    },
+    {
+     "id": "220",
+     "codigo": "220",
+     "nombre": "Plan 220 · Maestria  1990-1993",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Guapiles",
+      "San Isidro Del General"
+     ],
+     "archivo": "220.json"
+    },
+    {
+     "id": "209",
+     "codigo": "209",
+     "nombre": "Plan 209 · Maestría con enfasis en mejoramiento de la calidad y productividad",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Guapiles",
+      "Liberia",
+      "San Isidro Del General",
+      "Zapote"
+     ],
+     "archivo": "209.json"
+    }
+   ]
+  },
+  {
+   "id": "MCS",
+   "codigo": "MCS",
+   "nombre": "Maestría Ciberseguridad",
+   "sedes": [
+    "Campus Tecnologico Local San Jose"
+   ],
+   "planes": [
+    {
+     "id": "481",
+     "codigo": "481",
+     "nombre": "Plan 481 · Maestria en ciberseguridad",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "481.json"
+    },
+    {
+     "id": "480",
+     "codigo": "480",
+     "nombre": "Plan 480 · Maestria en ciberseguridad con enfasis en gestion de la seguridad de la informacion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "480.json"
+    },
+    {
+     "id": "479",
+     "codigo": "479",
+     "nombre": "Plan 479 · Maestria en ciberseguridad con enfasis en defensa y ataque de sistemas",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "479.json"
+    },
+    {
+     "id": "478",
+     "codigo": "478",
+     "nombre": "Plan 478 · Maestria en ciberseguridad con enfasis en seguridad del software",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "478.json"
+    },
+    {
+     "id": "477",
+     "codigo": "477",
+     "nombre": "Plan 477 · Maestria en ciberseguridad",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "477.json"
+    },
+    {
+     "id": "476",
+     "codigo": "476",
+     "nombre": "Plan 476 · Maestria en ciberseguridad con enfasis en gestion de la seguridad de la informacion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "476.json"
+    },
+    {
+     "id": "475",
+     "codigo": "475",
+     "nombre": "Plan 475 · Maestria en ciberseguridad con enfasis en defensa y ataque de sistemas",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "475.json"
+    },
+    {
+     "id": "474",
+     "codigo": "474",
+     "nombre": "Plan 474 · Maestria en ciberseguridad con enfasis en seguridad del software",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "474.json"
+    }
+   ]
+  },
+  {
+   "id": "DE",
+   "codigo": "DE",
+   "nombre": "Maestría Dirección de Empresas",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Centro Academico de Alajuela",
+    "San Pedro",
+    "Zapote"
+   ],
+   "planes": [
+    {
+     "id": "248",
+     "codigo": "248",
+     "nombre": "Plan 248 · Maestria en direccion de empresas",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Centro Academico de Alajuela",
+      "San Pedro",
+      "Zapote"
+     ],
+     "archivo": "248.json"
+    },
+    {
+     "id": "246",
+     "codigo": "246",
+     "nombre": "Plan 246 · Maestria en direccion de empresas",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Centro Academico de Alajuela",
+      "San Pedro",
+      "Zapote"
+     ],
+     "archivo": "246.json"
+    }
+   ]
+  },
+  {
+   "id": "MIM",
+   "codigo": "MIM",
+   "nombre": "Maestría en Administración de la Ingeniería Electromecánica",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1355",
+     "codigo": "1355",
+     "nombre": "Plan 1355 · Maestria con enfasis en gerencia de mantenimiento, modalidad profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1355.json"
+    },
+    {
+     "id": "1354",
+     "codigo": "1354",
+     "nombre": "Plan 1354 · Maestria con enfasis en administracion de energia, modalidad profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1354.json"
+    },
+    {
+     "id": "1353",
+     "codigo": "1353",
+     "nombre": "Plan 1353 · Maestria con enfasis en gerencia de mantenimiento, profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1353.json"
+    },
+    {
+     "id": "1352",
+     "codigo": "1352",
+     "nombre": "Plan 1352 · Maestria con enfasis en administracion de energia, profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1352.json"
+    },
+    {
+     "id": "1351",
+     "codigo": "1351",
+     "nombre": "Plan 1351 · Maestria con enfasis en gerencia de mantenimiento,  profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1351.json"
+    },
+    {
+     "id": "1350",
+     "codigo": "1350",
+     "nombre": "Plan 1350 · Maestria con enfasis en administracion de energia, profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1350.json"
+    },
+    {
+     "id": "1307",
+     "codigo": "1307",
+     "nombre": "Plan 1307 · Maestria con enfasis en gerencia de mantenimiento, mod. profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1307.json"
+    },
+    {
+     "id": "1306",
+     "codigo": "1306",
+     "nombre": "Plan 1306 · Maestria con enfasis en administracion de energia, mod. profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1306.json"
+    }
+   ]
+  },
+  {
+   "id": "MQT",
+   "codigo": "MQT",
+   "nombre": "Maestria En Calidad",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1461",
+     "codigo": "1461",
+     "nombre": "Plan 1461 · Maestria en calidad (modalidad academica)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1461.json"
+    },
+    {
+     "id": "1460",
+     "codigo": "1460",
+     "nombre": "Plan 1460 · Maestria en calidad (modalidad profesional)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1460.json"
+    }
+   ]
+  },
+  {
+   "id": "FOM",
+   "codigo": "FOM",
+   "nombre": "Maestría en Ciencias Forestales",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "930",
+     "codigo": "930",
+     "nombre": "Plan 930 · Maestria en ciencias forestales, modalidad academica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "930.json"
+    },
+    {
+     "id": "908",
+     "codigo": "908",
+     "nombre": "Plan 908 · Maestria en ciencias forestales, mod. académica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "908.json"
+    }
+   ]
+  },
+  {
+   "id": "MCT",
+   "codigo": "MCT",
+   "nombre": "Maestría en Ciencias y Tecnologías para la Sostenibilidad",
+   "sedes": [
+    "Campus Tecnologico Local San Carlos"
+   ],
+   "planes": [
+    {
+     "id": "915",
+     "codigo": "915",
+     "nombre": "Plan 915 · Maestria academica en ciencia y tecnologia para la sostenibilidad",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "915.json"
+    }
+   ]
+  },
+  {
+   "id": "MC",
+   "codigo": "MC",
+   "nombre": "Maestría en Computación",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Campus Tecnologico Local San Jose",
+    "U. Tecnologica De El Salvador"
+   ],
+   "planes": [
+    {
+     "id": "482",
+     "codigo": "482",
+     "nombre": "Plan 482 · Maestria en ciencia de la computacion (academica)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "482.json"
+    },
+    {
+     "id": "473",
+     "codigo": "473",
+     "nombre": "Plan 473 · Maestria en gerencia de tecnologias de la informacion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "473.json"
+    },
+    {
+     "id": "472",
+     "codigo": "472",
+     "nombre": "Plan 472 · Maestria en computacion con enfasis en ciencias de la computacion-academica 2020",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "472.json"
+    },
+    {
+     "id": "471",
+     "codigo": "471",
+     "nombre": "Plan 471 · Maestria en gerencia de tecnologias de la informacion -modalidad profesional-",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "471.json"
+    },
+    {
+     "id": "470",
+     "codigo": "470",
+     "nombre": "Plan 470 · Maestria en computacion con enfasis en telematica - academica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "470.json"
+    },
+    {
+     "id": "469",
+     "codigo": "469",
+     "nombre": "Plan 469 · Maestria en computacion con enfasis en telematica- profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "469.json"
+    },
+    {
+     "id": "468",
+     "codigo": "468",
+     "nombre": "Plan 468 · Maestria en computacion con enfasis en ciencias de la computacion - academica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "468.json"
+    },
+    {
+     "id": "467",
+     "codigo": "467",
+     "nombre": "Plan 467 · Maestria en computacion con enfasis en sistemas de informacion - profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "467.json"
+    },
+    {
+     "id": "465",
+     "codigo": "465",
+     "nombre": "Plan 465 · Maestria en computacion con enfasis en telematica- academica.",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "465.json"
+    },
+    {
+     "id": "464",
+     "codigo": "464",
+     "nombre": "Plan 464 · Maestria en computacion con enfasis en telematica- profesional.",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "464.json"
+    },
+    {
+     "id": "463",
+     "codigo": "463",
+     "nombre": "Plan 463 · Maestria en computacion con enfasis en sistemas de informacion -  profesional.",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "U. Tecnologica De El Salvador"
+     ],
+     "archivo": "463.json"
+    },
+    {
+     "id": "462",
+     "codigo": "462",
+     "nombre": "Plan 462 · Maestria en computacion con enfasis en telematica- academica 2003-2006",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "462.json"
+    },
+    {
+     "id": "461",
+     "codigo": "461",
+     "nombre": "Plan 461 · Maestria en computacion con enfasis en telematica- profesional 2003-2006.",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "461.json"
+    },
+    {
+     "id": "460",
+     "codigo": "460",
+     "nombre": "Plan 460 · Maestria en computacion con enfasis en ciencias de la computacion- academica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "460.json"
+    },
+    {
+     "id": "451",
+     "codigo": "451",
+     "nombre": "Plan 451 · Maestria en computacion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "451.json"
+    },
+    {
+     "id": "406",
+     "codigo": "406",
+     "nombre": "Plan 406 · Maestria en computacion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "406.json"
+    }
+   ]
+  },
+  {
+   "id": "DEL",
+   "codigo": "DEL",
+   "nombre": "Maestría en Desarrollo Económico Local",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1951",
+     "codigo": "1951",
+     "nombre": "Plan 1951 · Maestría en desarrollo economico local enfasis desarrollo empresa pequeña",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1951.json"
+    },
+    {
+     "id": "1950",
+     "codigo": "1950",
+     "nombre": "Plan 1950 · Maestría en desarrollo economico local enfasis turismo comunitario",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1950.json"
+    }
+   ]
+  },
+  {
+   "id": "DCS",
+   "codigo": "DCS",
+   "nombre": "Maestría en Diseño y Construcción Sostenible",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2361",
+     "codigo": "2361",
+     "nombre": "Plan 2361 · Maestria en diseño y construccion sostenible (modalidad academica)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2361.json"
+    },
+    {
+     "id": "2360",
+     "codigo": "2360",
+     "nombre": "Plan 2360 · Maestria en diseño y construccion sostenible (modalidad academica)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2360.json"
+    },
+    {
+     "id": "2351",
+     "codigo": "2351",
+     "nombre": "Plan 2351 · Maestria en diseño y construccion sostenible (modalidad profesional)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2351.json"
+    },
+    {
+     "id": "2350",
+     "codigo": "2350",
+     "nombre": "Plan 2350 · Maestria en diseño y construccion sostenible (modalidad profesional)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2350.json"
+    }
+   ]
+  },
+  {
+   "id": "MDM",
+   "codigo": "MDM",
+   "nombre": "Maestría en Dispositivos Médicos",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Centro Academico de Alajuela"
+   ],
+   "planes": [
+    {
+     "id": "1256",
+     "codigo": "1256",
+     "nombre": "Plan 1256 · Maestria en dispositivos medicos modalidad academica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1256.json"
+    },
+    {
+     "id": "1255",
+     "codigo": "1255",
+     "nombre": "Plan 1255 · Maestria en dispositivos medicos modalidad profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1255.json"
+    },
+    {
+     "id": "1254",
+     "codigo": "1254",
+     "nombre": "Plan 1254 · Maestria en dispositivos medicos modalidad academica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "1254.json"
+    },
+    {
+     "id": "1253",
+     "codigo": "1253",
+     "nombre": "Plan 1253 · Maestria en dispositivos medicos modalidad profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "1253.json"
+    },
+    {
+     "id": "1251",
+     "codigo": "1251",
+     "nombre": "Plan 1251 · Maestria en dispositivos medicos modalidad academica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "1251.json"
+    },
+    {
+     "id": "1250",
+     "codigo": "1250",
+     "nombre": "Plan 1250 · Maestria en dispositivos medicos modalidad profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "1250.json"
+    }
+   ]
+  },
+  {
+   "id": "ETM",
+   "codigo": "ETM",
+   "nombre": "Maestría en Educación Técnica",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Campus Tecnologico Local San Carlos",
+    "Campus Tecnologico Local San Jose",
+    "Centro Academico de Alajuela",
+    "Liberia",
+    "Puntarenas",
+    "Rio Claro",
+    "Santa Cruz"
+   ],
+   "planes": [
+    {
+     "id": "1555",
+     "codigo": "1555",
+     "nombre": "Plan 1555 · Maestria en educacion tecnica modalidad academica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1555.json"
+    },
+    {
+     "id": "1554",
+     "codigo": "1554",
+     "nombre": "Plan 1554 · Maestria en educacion tecnica modalidad profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1554.json"
+    },
+    {
+     "id": "1553",
+     "codigo": "1553",
+     "nombre": "Plan 1553 · Maestria en educacion tecnica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Centro Academico de Alajuela",
+      "Puntarenas",
+      "Santa Cruz"
+     ],
+     "archivo": "1553.json"
+    },
+    {
+     "id": "1552",
+     "codigo": "1552",
+     "nombre": "Plan 1552 · Maestria en educación tecnica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Liberia",
+      "Rio Claro",
+      "Santa Cruz"
+     ],
+     "archivo": "1552.json"
+    },
+    {
+     "id": "1551",
+     "codigo": "1551",
+     "nombre": "Plan 1551 · Maestria en educacion tecnica mencion agropecuaria",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Liberia",
+      "Rio Claro"
+     ],
+     "archivo": "1551.json"
+    },
+    {
+     "id": "1550",
+     "codigo": "1550",
+     "nombre": "Plan 1550 · Maestria en educacion tecnica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Campus Tecnologico Local San Carlos",
+      "Campus Tecnologico Local San Jose",
+      "Liberia",
+      "Rio Claro"
+     ],
+     "archivo": "1550.json"
+    }
+   ]
+  },
+  {
+   "id": "ELM",
+   "codigo": "ELM",
+   "nombre": "Maestría en Electrónica",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "825",
+     "codigo": "825",
+     "nombre": "Plan 825 · Maestria en electronica - enfasis en procesamiento digital de señales",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "825.json"
+    },
+    {
+     "id": "824",
+     "codigo": "824",
+     "nombre": "Plan 824 · Maestria en electronica - enfasis en sistemas empotrados",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "824.json"
+    },
+    {
+     "id": "823",
+     "codigo": "823",
+     "nombre": "Plan 823 · Maestria en electronica - enfasis en microsistemas",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "823.json"
+    },
+    {
+     "id": "822",
+     "codigo": "822",
+     "nombre": "Plan 822 · Maestria en electronica - enfasis en microelectronica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "822.json"
+    },
+    {
+     "id": "821",
+     "codigo": "821",
+     "nombre": "Plan 821 · Maestria en electronica - enfasis en sistema empotrados",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "821.json"
+    },
+    {
+     "id": "820",
+     "codigo": "820",
+     "nombre": "Plan 820 · Maestria en electronica - enfasis en diseño vlsi",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "820.json"
+    },
+    {
+     "id": "819",
+     "codigo": "819",
+     "nombre": "Plan 819 · Maestria en electronica - enfasis manufactura electronica",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "819.json"
+    },
+    {
+     "id": "818",
+     "codigo": "818",
+     "nombre": "Plan 818 · Maestria en electronica - enfasis en procesamiento digital de señales",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "818.json"
+    },
+    {
+     "id": "817",
+     "codigo": "817",
+     "nombre": "Plan 817 · Maestria en electronica - enfasis en sistema empotrados",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "817.json"
+    },
+    {
+     "id": "816",
+     "codigo": "816",
+     "nombre": "Plan 816 · Maestria en electronica - enfasis en sistemas microelectromecanicos",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "816.json"
+    },
+    {
+     "id": "815",
+     "codigo": "815",
+     "nombre": "Plan 815 · Maestria en electronica - enfasis en diseño vlsi",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "815.json"
+    }
+   ]
+  },
+  {
+   "id": "MIV",
+   "codigo": "MIV",
+   "nombre": "Maestría en Ingeniería Vial",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "555",
+     "codigo": "555",
+     "nombre": "Plan 555 · Maestria en ingenieria vial-modalidd academica-modalidad trimestral",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "555.json"
+    },
+    {
+     "id": "554",
+     "codigo": "554",
+     "nombre": "Plan 554 · Maestria en ingenieria vial -modalidad profesional-modalidad trimestral",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "554.json"
+    },
+    {
+     "id": "553",
+     "codigo": "553",
+     "nombre": "Plan 553 · Maestria en ingenieria vial -modalidad academica- modalidad bimestral",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "553.json"
+    },
+    {
+     "id": "552",
+     "codigo": "552",
+     "nombre": "Plan 552 · Maestria en ingenieria vial -modalidad profesional- modalidad bimestral",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "552.json"
+    },
+    {
+     "id": "551",
+     "codigo": "551",
+     "nombre": "Plan 551 · Maestria en ingenieria vial - modalidad academica-",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "551.json"
+    },
+    {
+     "id": "550",
+     "codigo": "550",
+     "nombre": "Plan 550 · Maestria en ingenieria vial -modalidad profesional-",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "550.json"
+    }
+   ]
+  },
+  {
+   "id": "MIE",
+   "codigo": "MIE",
+   "nombre": "Maestría en Investigación Empresarial",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Centro Academico de Alajuela"
+   ],
+   "planes": [
+    {
+     "id": "247",
+     "codigo": "247",
+     "nombre": "Plan 247 · Maestria en investigacion empresarial",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "247.json"
+    }
+   ]
+  },
+  {
+   "id": "SOM",
+   "codigo": "SOM",
+   "nombre": "Maestría en Salud Ocupacional",
+   "sedes": [
+    "Campus Tecnologico Central Cartago",
+    "Centro Academico de Alajuela"
+   ],
+   "planes": [
+    {
+     "id": "1424",
+     "codigo": "1424",
+     "nombre": "Plan 1424 · Maestria en salud ocupacional (modalidad academica)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1424.json"
+    },
+    {
+     "id": "1423",
+     "codigo": "1423",
+     "nombre": "Plan 1423 · Maestria en salud ocupacional (modalidad profesional)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1423.json"
+    },
+    {
+     "id": "1421",
+     "codigo": "1421",
+     "nombre": "Plan 1421 · Maestria en salud ocupacional (modalidad academica)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1421.json"
+    },
+    {
+     "id": "1420",
+     "codigo": "1420",
+     "nombre": "Plan 1420 · Maestria en salud ocupacional (modalidad profesional)",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1420.json"
+    },
+    {
+     "id": "1415",
+     "codigo": "1415",
+     "nombre": "Plan 1415 · Maestria en salud ocupacional centrada en la investigacion",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "1415.json"
+    },
+    {
+     "id": "1414",
+     "codigo": "1414",
+     "nombre": "Plan 1414 · Maestria en salud ocupacional centrada en la disciplina",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago",
+      "Centro Academico de Alajuela"
+     ],
+     "archivo": "1414.json"
+    }
+   ]
+  },
+  {
+   "id": "PIM",
+   "codigo": "PIM",
+   "nombre": "Maestría en Sistemas Modernos",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1413",
+     "codigo": "1413",
+     "nombre": "Plan 1413 · Maestria en sistemas modernos de manufactura, modalidad profesional",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1413.json"
+    }
+   ]
+  },
+  {
+   "id": "MCA",
+   "codigo": "MCA",
+   "nombre": "Maestría Profesional Cadena de Abastecimiento",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1422",
+     "codigo": "1422",
+     "nombre": "Plan 1422 · Maestria en cadena abastecimiento",
+     "grado": "Maestría",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1422.json"
+    }
+   ]
+  },
+  {
+   "id": "PCA",
+   "codigo": "PCA",
+   "nombre": "Prog. Cienc. Agroin Cartago",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "1503",
+     "codigo": "1503",
+     "nombre": "Plan 1503 · Prog. cienc. agroind",
+     "grado": "No otorga",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "1503.json"
+    }
+   ]
+  },
+  {
+   "id": "PCS",
+   "codigo": "PCS",
+   "nombre": "Prog. Cienc. Agroin San Carlos",
+   "sedes": [
+    "Campus Tecnologico Local San Carlos"
+   ],
+   "planes": [
+    {
+     "id": "1504",
+     "codigo": "1504",
+     "nombre": "Plan 1504 · Prog. cienc. agroind",
+     "grado": "No otorga",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Carlos"
+     ],
+     "archivo": "1504.json"
+    }
+   ]
+  },
+  {
+   "id": "SP",
+   "codigo": "SP",
+   "nombre": "Supervisión de Producción",
+   "sedes": [
+    "Campus Tecnologico Local San Jose"
+   ],
+   "planes": [
+    {
+     "id": "1404",
+     "codigo": "1404",
+     "nombre": "Plan 1404 · Supervision de produccion",
+     "grado": "Asociado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "1404.json"
+    },
+    {
+     "id": "1400",
+     "codigo": "1400",
+     "nombre": "Plan 1400 · Supervision de produccion",
+     "grado": "Asociado",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Local San Jose"
+     ],
+     "archivo": "1400.json"
+    }
+   ]
+  },
+  {
+   "id": "IF",
+   "codigo": "IF",
+   "nombre": "Unidad Académica de Carrera de Licenciatura en Ingeniería Física",
+   "sedes": [
+    "Campus Tecnologico Central Cartago"
+   ],
+   "planes": [
+    {
+     "id": "2300",
+     "codigo": "2300",
+     "nombre": "Plan 2300 · Licenciatura en ingenieria fisica",
+     "grado": "Licenciatura",
+     "enfasis": null,
+     "sedes": [
+      "Campus Tecnologico Central Cartago"
+     ],
+     "archivo": "2300.json"
+    }
+   ]
+  }
+ ]
+}

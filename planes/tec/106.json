@@ -1,0 +1,845 @@
+{
+ "id": "106",
+ "universidad": "TEC",
+ "carrera": "Agronegocios",
+ "codigo": "106",
+ "nombre": "Plan 106 · AGROINDUSTRIA 1989-1993",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "BI1101",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1102",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "BI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AI1000",
+     "nombre": "Electiva",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CI1105",
+     "nombre": "Comunicación ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1104",
+     "nombre": "Laboratorio de química básica ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1102"
+      ],
+      [
+       "QU1106"
+      ]
+     ],
+     "correquisitos": [
+      "QU1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1107",
+     "nombre": "Química básica ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AA2301",
+     "nombre": "Métodos estadísticos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA2304",
+     "nombre": "Análisis económico agrícola",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE3103",
+     "nombre": "Contabilidad general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1201",
+     "nombre": "Botánica general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [
+      "BI1202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI1202",
+     "nombre": "Laboratorio botánica general",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "BI1101"
+      ],
+      [
+       "BI1102"
+      ]
+     ],
+     "correquisitos": [
+      "BI1201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2402",
+     "nombre": "Laboratorio fundamentos química orgánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU1104"
+      ]
+     ],
+     "correquisitos": [
+      "QU2407"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2407",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU2402"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AA2101",
+     "nombre": "Bioquímica y nutrición",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU2402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA2302",
+     "nombre": "Contabilidad de costos aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA2303",
+     "nombre": "Informática administrativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AA2323"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA2306",
+     "nombre": "Diseños experimentales y muestreo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA2301"
+      ]
+     ],
+     "correquisitos": [
+      "AA2303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA2323",
+     "nombre": "Administración agroindustrial i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AI1000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AA3102",
+     "nombre": "Introducción a los procesos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI2103"
+      ],
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3103",
+     "nombre": "Microbiología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2101"
+      ],
+      [
+       "BI1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3105",
+     "nombre": "Abastecimiento i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2304"
+      ],
+      [
+       "BI1201"
+      ],
+      [
+       "BI1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3305",
+     "nombre": "Economía de la producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2302"
+      ],
+      [
+       "AA2304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3320",
+     "nombre": "Mercadeo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2323"
+      ]
+     ],
+     "correquisitos": [
+      "AA3305"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3324",
+     "nombre": "Administración agroindustrial ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2323"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AA3104",
+     "nombre": "Procesado i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3308",
+     "nombre": "Organizaciones rurales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4107",
+     "nombre": "Post - cosecha i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4109",
+     "nombre": "Abastecimiento ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE3146",
+     "nombre": "Finanzas i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2302"
+      ],
+      [
+       "AA3320"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3901",
+     "nombre": "Administración de la producción",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AA3324"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AA4108",
+     "nombre": "Procesado ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA3104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4110",
+     "nombre": "Post - cosecha ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA4107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4113",
+     "nombre": "Control de calidad de procesos agroindustriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA2306"
+      ],
+      [
+       "PI3901"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4300",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AA3102"
+      ],
+      [
+       "AA3305"
+      ],
+      [
+       "AA3308"
+      ],
+      [
+       "AA3320"
+      ],
+      [
+       "AA4108"
+      ],
+      [
+       "AA4109"
+      ],
+      [
+       "AA4110"
+      ],
+      [
+       "AA4113"
+      ],
+      [
+       "AA4310"
+      ],
+      [
+       "CS4402"
+      ],
+      [
+       "PI3901"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4310",
+     "nombre": "Preparación y evaluación de proyectos agropecuarios y agroindustriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3324"
+      ],
+      [
+       "AE3146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AA4321",
+     "nombre": "Mercadeo ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3320"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "AA5111",
+     "nombre": "Procesado iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA4108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5314",
+     "nombre": "Crédito rural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4310"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4219",
+     "nombre": "Administración de recursos humanos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5147",
+     "nombre": "Finanzas ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE3146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI5108",
+     "nombre": "Seminario de investigación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AA5327"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "AA5112",
+     "nombre": "Agroindustrias no alimenticias",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5315",
+     "nombre": "Mercadeo internacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4321"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5325",
+     "nombre": "Estrategias en las empresas agropecuarias",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5327",
+     "nombre": "Análisis de casos en administración agroindustrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4300"
+      ],
+      [
+       "AA4321"
+      ],
+      [
+       "AA5111"
+      ],
+      [
+       "AA5314"
+      ],
+      [
+       "AE4219"
+      ],
+      [
+       "AE5147"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5328",
+     "nombre": "Planificación del desarrollo agropecuario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5329",
+     "nombre": "Programación de sistemas agroindustria",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5331",
+     "nombre": "Proyecto de graduación",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5312",
+     "nombre": "Macroeconomía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

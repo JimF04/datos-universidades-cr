@@ -1,0 +1,797 @@
+{
+ "id": "2103",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Computadores",
+ "codigo": "2103",
+ "nombre": "Plan 2103 · Ingeniería en Computadores",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0205",
+     "nombre": "Prueba avanzada inglés",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CE1101",
+     "nombre": "Introducción a la programación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE1104",
+     "nombre": "Fundamentos de sistemas computacionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "CE1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1403",
+     "nombre": "Matemática discreta",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1102",
+     "nombre": "Laboratorio de química básica i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1106",
+     "nombre": "Química básica i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CE1103",
+     "nombre": "Algoritmos y estructuras de datos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CE1101"
+      ],
+      [
+       "CE1104"
+      ],
+      [
+       "MA1403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE1105",
+     "nombre": "Principios de modelado en ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CE1104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1407",
+     "nombre": "Habilidades de comunicación en ingeniería",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CE2103",
+     "nombre": "Algoritmos y estructuras de datos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CE1103"
+      ],
+      [
+       "CE1105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1407"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2113",
+     "nombre": "Circuitos eléctricos en corriente continua",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI1102",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ]
+     ],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1202",
+     "nombre": "Laboratorio física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [
+      "FI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2104",
+     "nombre": "Cálculo superior",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CE1106",
+     "nombre": "Paradigmas de programación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CE2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE2201",
+     "nombre": "Laboratorio de circuitos eléctricos",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FI1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2114",
+     "nombre": "Circuitos eléctricos en corriente alterna",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2113"
+      ]
+     ],
+     "correquisitos": [
+      "EL2207"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2207",
+     "nombre": "Elementos activos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI2609",
+     "nombre": "Probabilidad y estadística",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MA2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO4604",
+     "nombre": "Seguridad y salud ocupacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CE1107",
+     "nombre": "Fundamentos de arquitectura de computadores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE3101",
+     "nombre": "Bases de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CE1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE3201",
+     "nombre": "Taller de diseño digital",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CE2201"
+      ]
+     ],
+     "correquisitos": [
+      "CE1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2105",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5516",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI2609"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CE1108",
+     "nombre": "Compiladores e intérpretes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CE1107"
+      ]
+     ],
+     "correquisitos": [
+      "CE4301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE1109",
+     "nombre": "Circuitos analógicos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2207"
+      ],
+      [
+       "SO4604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE1110",
+     "nombre": "Análisis de señales mixtas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL2114"
+      ],
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE4301",
+     "nombre": "Arquitectura de computadores i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CE1107"
+      ],
+      [
+       "CE3201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI3203",
+     "nombre": "Inglés especializado para ingenierías en computadores",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CE1111",
+     "nombre": "Análisis numérico para la ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE1112",
+     "nombre": "Taller de señales mixtas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CE1109"
+      ],
+      [
+       "CE1110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE1116",
+     "nombre": "Diseño y calidad en productos tecnológicos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CE3101"
+      ],
+      [
+       "CE4301"
+      ],
+      [
+       "PI5516"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE4302",
+     "nombre": "Arquitectura de computadores ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CE4301"
+      ]
+     ],
+     "correquisitos": [
+      "CE4303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE4303",
+     "nombre": "Principios de sistemas operativos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CE1108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE1113",
+     "nombre": "Sistemas empotrados",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CE4303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE5301",
+     "nombre": "Redes de computadores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CE1116"
+      ],
+      [
+       "CE4303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE5701",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CE4302"
+      ],
+      [
+       "CI3203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CS3404",
+     "nombre": "Seminario de ética para la ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "CE1114",
+     "nombre": "Proyecto de aplicación de la ingeniería en computadores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE4208"
+      ],
+      [
+       "CE1112"
+      ],
+      [
+       "CE1113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE1115",
+     "nombre": "Seguridad de la información",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CE5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE1117",
+     "nombre": "Formulación y gestión de proyectos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CE5301"
+      ]
+     ],
+     "correquisitos": [
+      "CE1114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CE5801",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CE5701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CE5901",
+     "nombre": "Electiva iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CE5701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "CE5601",
+     "nombre": "Trabajo final de graduación",
+     "creditos": 12,
+     "requisitos": [
+      [
+       "CE1111"
+      ],
+      [
+       "CE1114"
+      ],
+      [
+       "CE1115"
+      ],
+      [
+       "CE1117"
+      ],
+      [
+       "CE5801"
+      ],
+      [
+       "CE5901"
+      ],
+      [
+       "CS4402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

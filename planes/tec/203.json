@@ -1,0 +1,262 @@
+{
+ "id": "203",
+ "universidad": "TEC",
+ "carrera": "Administración de Empresas",
+ "codigo": "203",
+ "nombre": "Plan 203 · BASICO NOCTURNO BACHILLER 1979",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AE1104",
+     "nombre": "Contabilidad i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE1202",
+     "nombre": "Teoría administrativa i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AE2105",
+     "nombre": "Contabilidad ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE1104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE2203",
+     "nombre": "Teoría administrativa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AE3106",
+     "nombre": "Contabilidad iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE3302",
+     "nombre": "Microeconomía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AE3108",
+     "nombre": "Matemática financiera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4303",
+     "nombre": "Macroeconomía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AE3502",
+     "nombre": "Estadística i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5306",
+     "nombre": "Comercio internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "AE4303"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AE4503",
+     "nombre": "Estadística ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE3502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA9122",
+     "nombre": "Computación administrativa i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1301",
+     "nombre": "Derecho administrativo y fiscal",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AE6304",
+     "nombre": "Desarrollo y política económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE5306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA9123",
+     "nombre": "Computación administrativa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA9122"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AE4403",
+     "nombre": "Mercadotecnia i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3302"
+      ]
+     ],
+     "correquisitos": [
+      "AE4503"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE5112",
+     "nombre": "Auditoría i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "AE8305",
+     "nombre": "Preparación y evaluación de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AE6304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

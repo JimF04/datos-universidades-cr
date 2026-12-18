@@ -1,0 +1,406 @@
+{
+ "id": "1100",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Maderas",
+ "codigo": "1100",
+ "nombre": "Plan 1100 · INGENIERIA EN MADERAS",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM1100",
+     "nombre": "Elementos de ingeniería forestal",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM1102",
+     "nombre": "Taller básico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "IM2103",
+     "nombre": "Anatomía e identificación de madera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM3104",
+     "nombre": "Aserrío y clasificación de madera",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IM2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM3105",
+     "nombre": "Química de la madera i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM3106",
+     "nombre": "Dibujo técnico i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3202",
+     "nombre": "Análisis estadístico",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CA9121",
+     "nombre": "Sistemas y programación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM4107",
+     "nombre": "Tiempos y métodos de trabajo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI3202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM4108",
+     "nombre": "Maquinaria y elaboración i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM3104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM4109",
+     "nombre": "Secado y preservación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IM2103"
+      ],
+      [
+       "IM3105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM4110",
+     "nombre": "Dibujo técnico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM3106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AE5111",
+     "nombre": "Contabilidad y finanzas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM5111",
+     "nombre": "Mecánica de la madera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA9121"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM5112",
+     "nombre": "Manejo de materiales y distribución de planta",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM4107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM5113",
+     "nombre": "Maquinaria y elaboración ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IM4108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM5114",
+     "nombre": "Adhesivos y acabados",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IM3105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM6115",
+     "nombre": "Estructuras de madera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM5111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM6116",
+     "nombre": "Planificación y control de la producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM5112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM6117",
+     "nombre": "Fabricación de muebles",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM4110"
+      ],
+      [
+       "IM5113"
+      ],
+      [
+       "IM5114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM6118",
+     "nombre": "Control de calidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI3202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "IM7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM8120",
+     "nombre": "Análisis gerencial para maderas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE4208"
+      ],
+      [
+       "AE5111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM8121",
+     "nombre": "Aglomerados y contrachapados",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM5114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM8122",
+     "nombre": "Química de la madera ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM3105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM8123",
+     "nombre": "Electiva",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

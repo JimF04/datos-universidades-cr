@@ -1,0 +1,688 @@
+{
+ "id": "ensenanza-del-ingles",
+ "universidad": "UCR",
+ "carrera": "Enseñanza del Inglés",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Profesorado y Bachillerato",
+ "enfasis": null,
+ "fuente": "https://www.cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Formacion_Docente/Ense%C3%B1anza_del_Ingles/320208-2.pdf",
+ "pdf": "ensenanza-del-ingles.pdf",
+ "pdfOficial": "https://www.cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Formacion_Docente/Ense%C3%B1anza_del_Ingles/320208-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0548",
+     "nombre": "Introducción a la pedagogía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1001",
+     "nombre": "Inglés integrado i",
+     "creditos": 8,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "OE1103",
+     "nombre": "Procesos de desarrollo en la adolescencia y la vida adulta",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0548"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1002",
+     "nombre": "Inglés integrado ii",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "LM1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0152",
+     "nombre": "Fundamentos de didáctica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0548"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD5051",
+     "nombre": "Principios de currículum",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0548",
+       "EA0340"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0352",
+     "nombre": "Gramática inglesa i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1230",
+     "nombre": "Comunicación oral i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "LM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1235",
+     "nombre": "Composición inglesa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1246",
+     "nombre": "Comprensión de lectura",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0342",
+     "nombre": "Evaluación de los aprendizajes en el contexto educativo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0152"
+      ],
+      [
+       "FD5051"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EA0350",
+     "nombre": "Taller de materiales didácticos y medios audiovisuales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0152"
+      ],
+      [
+       "FD5051"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0353",
+     "nombre": "Gramática inglesa ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1230"
+      ],
+      [
+       "LM0352"
+      ],
+      [
+       "LM1234"
+      ],
+      [
+       "LM1235"
+      ]
+     ],
+     "correquisitos": [
+      "LM1240",
+      "LM1245"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1240",
+     "nombre": "Comunicación oral ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "LM1230"
+      ],
+      [
+       "LM0352"
+      ],
+      [
+       "LM1234"
+      ],
+      [
+       "LM1235"
+      ]
+     ],
+     "correquisitos": [
+      "LM0353",
+      "LM1244",
+      "LM1245"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1245",
+     "nombre": "Composición inglesa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1230"
+      ],
+      [
+       "LM0352"
+      ],
+      [
+       "LM1234"
+      ],
+      [
+       "LM1235"
+      ]
+     ],
+     "correquisitos": [
+      "LM1240",
+      "LM0353",
+      "LM1244"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0530",
+     "nombre": "Metodología de la enseñanza del inglés",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "OE0342"
+      ],
+      [
+       "EA0350"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0354",
+     "nombre": "Gramática inglesa iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1240"
+      ],
+      [
+       "LM1245"
+      ],
+      [
+       "LM1244"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1243",
+     "nombre": "Narrativas para la enseñanza del inglés",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1246"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1351",
+     "nombre": "Técnicas de comunicación y pronunciación i",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "LM1240"
+      ],
+      [
+       "LM0353"
+      ],
+      [
+       "LM1244"
+      ],
+      [
+       "LM1245"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1352",
+     "nombre": "Retórica inglesa i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1240"
+      ],
+      [
+       "LM0353"
+      ],
+      [
+       "LM1244"
+      ],
+      [
+       "LM1245"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0540",
+     "nombre": "Experiencia docente en inglés",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "FD0530"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0355",
+     "nombre": "Gramática inglesa iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM1351"
+      ],
+      [
+       "LM1352"
+      ],
+      [
+       "LM0354",
+       "LM1353"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1354",
+     "nombre": "Poesía para la enseñanza del inglés",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1240"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1361",
+     "nombre": "Técnicas de comunicación y pronunciación ii",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "LM1351"
+      ],
+      [
+       "LM1352"
+      ],
+      [
+       "LM0354",
+       "LM1353"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1362",
+     "nombre": "Retórica inglesa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1351"
+      ],
+      [
+       "LM1352"
+      ],
+      [
+       "LM1353"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0545",
+     "nombre": "Investigación para el mejoramiento del aprendizaje",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0535",
+       "FD0536",
+       "FD0537"
+      ],
+      [
+       "FD0028",
+       "FD0538",
+       "FD0539"
+      ],
+      [
+       "FD0540",
+       "FD0541",
+       "FD0542"
+      ],
+      [
+       "FD0543"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0554",
+     "nombre": "Seminario de enseñanza del inglés",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FD0540"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1364",
+     "nombre": "Drama para la enseñanza del inglés i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1243"
+      ],
+      [
+       "LM1351"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1471",
+     "nombre": "Técnicas de comunicación y pronunciación iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1361"
+      ],
+      [
+       "LM1362"
+      ],
+      [
+       "LM1363",
+       "LM0355"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1472",
+     "nombre": "Retórica inglesa iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1356",
+       "LM1243",
+       "LM1220"
+      ],
+      [
+       "LM1361"
+      ],
+      [
+       "LM1362"
+      ],
+      [
+       "LM0355",
+       "LM1363"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE1012",
+     "nombre": "Principios de psicopedagogía en la adolescencia y la vida adulta",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0152",
+       "FD0023"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0544",
+     "nombre": "Teoría de la educación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD1046",
+       "FD0534",
+       "FD0535"
+      ],
+      [
+       "FD0536",
+       "FD0537",
+       "FD0026"
+      ],
+      [
+       "FD0538",
+       "FD0539",
+       "FD0540"
+      ],
+      [
+       "FD0541",
+       "FD0542",
+       "FD0543"
+      ],
+      [
+       "FD0547"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1481",
+     "nombre": "Comunicación intercultural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1471"
+      ],
+      [
+       "LM1472"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1482",
+     "nombre": "Retórica inglesa iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1471"
+      ],
+      [
+       "LM1472"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1486",
+     "nombre": "Crítica literaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LM1471"
+      ],
+      [
+       "LM1472"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "da66204c04ee"
+}

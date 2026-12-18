@@ -1,0 +1,886 @@
+{
+ "id": "diseno-escultorico",
+ "universidad": "UCR",
+ "carrera": "Diseño Escultórico",
+ "nombre": "Plan 1",
+ "codigo": "110213-1",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://www.ucr.ac.cr/medios/documentos/2026/diseno-escultorico_malla-curricular-69d7eb8f7f278.pdf",
+ "pdf": "diseno-escultorico.pdf",
+ "pdfOficial": "https://www.ucr.ac.cr/medios/documentos/2026/diseno-escultorico_malla-curricular-69d7eb8f7f278.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "AP6001",
+     "nombre": "Diseño i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6003",
+     "nombre": "Dibujo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6005",
+     "nombre": "Taller en pigmentos",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6007",
+     "nombre": "Taller en arcilla",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "AP6002",
+     "nombre": "Diseño ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6004",
+     "nombre": "Dibujo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6006",
+     "nombre": "Taller en madera",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6008",
+     "nombre": "Taller en textiles y papel",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6009",
+     "nombre": "Teoría del arte",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "AP6011",
+     "nombre": "Diseño iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6013",
+     "nombre": "Dibujo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6015",
+     "nombre": "Taller en vidrio y plástico",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6017",
+     "nombre": "Taller en metal",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6019",
+     "nombre": "Introducción al arte i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AT1109",
+     "nombre": "Introducción a la antropología",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "AP6010",
+     "nombre": "Semiosis de producción",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6012",
+     "nombre": "Diseño iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6014",
+     "nombre": "Dibujo iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6016",
+     "nombre": "Taller en iluminación",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6018",
+     "nombre": "Taller en piedra",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6020",
+     "nombre": "Introducción al arte ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP1",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6086",
+     "nombre": "Arte del siglo xx",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT1197",
+     "nombre": "Optativo de taller para diseño plástico con",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT783",
+     "nombre": "Cursos de dibujo optativos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6084",
+     "nombre": "Arte costarricense",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT1140",
+     "nombre": "Optativo de idioma",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT1197",
+     "nombre": "Optativo de taller para diseño plástico con",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT783",
+     "nombre": "Cursos de dibujo optativos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT1140",
+     "nombre": "Optativo de idioma",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT1197",
+     "nombre": "Optativo de taller para diseño plástico con",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT783",
+     "nombre": "Cursos de dibujo optativos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT785",
+     "nombre": "Cursos de historia del arte",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT1140",
+     "nombre": "Optativo de idioma",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT1197",
+     "nombre": "Optativo de taller para diseño plástico con",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT783",
+     "nombre": "Cursos de dibujo optativos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT785",
+     "nombre": "Cursos de historia del arte",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "AP8001",
+     "nombre": "Taller especializado i",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AP7016"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP8003",
+     "nombre": "Técnicas de investigación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT1197",
+     "nombre": "Optativo de taller para diseño plástico con",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "AP8002",
+     "nombre": "Taller especializado ii",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AP8001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP8004",
+     "nombre": "Administración de las artes",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT1197",
+     "nombre": "Optativo de taller para diseño plástico con",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "XI ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT1136",
+     "nombre": "Bloque para tfg",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "diseno-escultorico",
+   "nombre": "Diseño escultórico",
+   "grupo": "principal",
+   "grado": null,
+   "niveles": [
+    {
+     "nombre": "V ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7005",
+       "nombre": "Diseño escultórico i",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP6006"
+        ],
+        [
+         "AP6009"
+        ],
+        [
+         "AP6012"
+        ],
+        [
+         "AP6014"
+        ],
+        [
+         "AP6018"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VI ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7006",
+       "nombre": "Diseño escultórico ii",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7005"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VII ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7007",
+       "nombre": "Diseño escultórico iii",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7006"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VIII ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7008",
+       "nombre": "Diseño escultórico iv",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7007"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": []
+  },
+  {
+   "id": "diseno-ceramico",
+   "nombre": "Diseño cerámico",
+   "grupo": "principal",
+   "grado": null,
+   "niveles": [
+    {
+     "nombre": "V ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7001",
+       "nombre": "Diseño cerámico i",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP6009"
+        ],
+        [
+         "AP6012"
+        ],
+        [
+         "AP6014"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VI ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7002",
+       "nombre": "Diseño cerámico ii",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7001"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VII ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7003",
+       "nombre": "Diseño cerámico iii",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7002"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VIII ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7004",
+       "nombre": "Diseño cerámico iv",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7003"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": []
+  },
+  {
+   "id": "diseno-de-la-estampa",
+   "nombre": "Diseño de la estampa",
+   "grupo": "principal",
+   "grado": null,
+   "niveles": [
+    {
+     "nombre": "V ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7009",
+       "nombre": "Diseño de la estampa i",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP6005"
+        ],
+        [
+         "AP6008"
+        ],
+        [
+         "AP6012"
+        ],
+        [
+         "AP6014"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VI ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7010",
+       "nombre": "Diseño de la estampa ii",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7009"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VII ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7011",
+       "nombre": "Diseño de la estampa iii",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7010"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VIII ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7012",
+       "nombre": "Diseño de la estampa iv",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7011"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": []
+  },
+  {
+   "id": "diseno-pictorico",
+   "nombre": "Diseño pictórico",
+   "grupo": "principal",
+   "grado": null,
+   "niveles": [
+    {
+     "nombre": "V ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7013",
+       "nombre": "Diseño pictórico i",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP6005"
+        ],
+        [
+         "AP6008"
+        ],
+        [
+         "AP6012"
+        ],
+        [
+         "AP6014"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VI ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7014",
+       "nombre": "Diseño pictórico ii",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7013"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VII ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7015",
+       "nombre": "Diseño pictórico iii",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7014"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "VIII ciclo",
+     "cursos": [
+      {
+       "sigla": "AP7016",
+       "nombre": "Diseño pictórico iv",
+       "creditos": 7,
+       "requisitos": [
+        [
+         "AP7015"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": []
+  }
+ ],
+ "enfasisPorDefecto": {
+  "principal": "diseno-escultorico"
+ },
+ "huella": "f9dc8c01c2e5"
+}

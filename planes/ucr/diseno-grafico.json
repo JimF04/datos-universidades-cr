@@ -1,0 +1,2675 @@
+{
+ "id": "diseno-grafico",
+ "universidad": "UCR",
+ "carrera": "Diseño Gráfico",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Artes/Artes_Plasticas/110214-1.pdf",
+ "pdf": "diseno-grafico.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Artes/Artes_Plasticas/110214-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AP6001",
+     "nombre": "Diseño i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6003",
+     "nombre": "Dibujo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6005",
+     "nombre": "Taller en pigmentos",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6007",
+     "nombre": "Taller en arcilla",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AP6009",
+     "nombre": "Teoría del arte",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6002",
+     "nombre": "Diseño ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6004",
+     "nombre": "Dibujo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6006",
+     "nombre": "Taller en madera",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6008",
+     "nombre": "Taller en textiles y papel",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "AP6019",
+     "nombre": "Introducción al arte i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6011",
+     "nombre": "Diseño iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6013",
+     "nombre": "Dibujo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6015",
+     "nombre": "Taller en vidrio y plástico",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6017",
+     "nombre": "Taller en metal",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AT1109",
+     "nombre": "Introducción a la antropología",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "AP6020",
+     "nombre": "Introducción al arte ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6010",
+     "nombre": "Semiosis de producción",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6012",
+     "nombre": "Diseño iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6011"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6014",
+     "nombre": "Dibujo iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AP6013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6016",
+     "nombre": "Taller en iluminación",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6018",
+     "nombre": "Taller en piedra",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "AP7101",
+     "nombre": "Diseño gráfico i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6012"
+      ]
+     ],
+     "correquisitos": [
+      "AP7102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7102",
+     "nombre": "Taller gráfico i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6005"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7103",
+     "nombre": "Fotografía i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6016"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7104",
+     "nombre": "Medios digitales i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7105",
+     "nombre": "Sistemas de reproducción i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6084",
+     "nombre": "Arte costarricense",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de dibujo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "AP7106",
+     "nombre": "Diseño gráfico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP7101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7107",
+     "nombre": "Taller gráfico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP7102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7108",
+     "nombre": "Fotografía ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP7103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7109",
+     "nombre": "Medios digitales ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7110",
+     "nombre": "Sistemas de reproducción ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6085",
+     "nombre": "Historia del diseño gráfico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "AP7111",
+     "nombre": "Diseño gráfico iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP7106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7112",
+     "nombre": "Taller gráfico iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP7107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7113",
+     "nombre": "Fotografía iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP7108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7114",
+     "nombre": "Medios digitales iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP7115",
+     "nombre": "Sistemas de reproducción iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de historia del arte",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de idioma",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "AP7116",
+     "nombre": "Diseño interactivo",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "AP7111"
+      ],
+      [
+       "AP7112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de historia del arte",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de dibujo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de taller",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "AP8001",
+     "nombre": "Taller especializado i",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AP7016",
+       "AP7004"
+      ],
+      [
+       "AP7008",
+       "AP7012"
+      ],
+      [
+       "AP7116"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP8003",
+     "nombre": "Técnicas de investigación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de taller",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "AP8002",
+     "nombre": "Taller especializado ii",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "AP8001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP8004",
+     "nombre": "Administración de las artes",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo de taller",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos de idioma",
+   "cursos": [
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM1031",
+     "nombre": "Inglés intensivo i (oral)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2003",
+     "nombre": "Francés básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2004",
+     "nombre": "Francés básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM2003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM2030",
+     "nombre": "Comprensión de lectura en francés i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3001",
+     "nombre": "Alemán básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3002",
+     "nombre": "Alemán básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM3001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM3030",
+     "nombre": "Alemán intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4001",
+     "nombre": "Italiano básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM4002",
+     "nombre": "Italiano básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM4001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5001",
+     "nombre": "Portugués básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5002",
+     "nombre": "Portugués básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM5001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM5030",
+     "nombre": "Portugués intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM6030",
+     "nombre": "Chino intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7030",
+     "nombre": "Japonés intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7037",
+     "nombre": "Coreano intensivo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM7038",
+     "nombre": "Catalán básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM8001",
+     "nombre": "Ruso básico i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM8002",
+     "nombre": "Ruso básico ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "LM8001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos de dibujo",
+   "cursos": [
+    {
+     "sigla": "AP6021",
+     "nombre": "Anatomía animal",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6022",
+     "nombre": "Anatomías humana y animal comparadas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6023",
+     "nombre": "Dibujo compositivo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6024",
+     "nombre": "Dibujo contemporáneo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6025",
+     "nombre": "Dibujo paisaje",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6026",
+     "nombre": "Dibujo retrato",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6027",
+     "nombre": "Dibujo subjetivo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6028",
+     "nombre": "Dibujo de representación tridimensional i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6029",
+     "nombre": "Dibujo de representación tridimensional ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos de taller",
+   "cursos": [
+    {
+     "sigla": "AP0900",
+     "nombre": "Taller de caligrafía y dibujo de letras i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7106"
+      ],
+      [
+       "AP7109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0901",
+     "nombre": "Taller de arte, fotografía y producción multimedia",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0902",
+     "nombre": "Taller de modelado 3d",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7106"
+      ],
+      [
+       "AP7109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0903",
+     "nombre": "Taller de principios de animación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7111"
+      ],
+      [
+       "AP7114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0904",
+     "nombre": "Taller de prototipado",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7104"
+      ],
+      [
+       "AP7102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0905",
+     "nombre": "Taller de tipografía",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7106"
+      ],
+      [
+       "AP7109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0906",
+     "nombre": "Taller de diseño de empaques-packaging",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7106"
+      ],
+      [
+       "AP7109"
+      ],
+      [
+       "AP7110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0907",
+     "nombre": "Taller de introducción a la producción audiovisual",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0908",
+     "nombre": "Taller de introducción a los gráficos en movimiento",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7106"
+      ],
+      [
+       "AP7109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0910",
+     "nombre": "Taller de gestión de marca personal",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP7114"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0911",
+     "nombre": "De la imagen plástica al video-mapping la ductibilidad y maleabilidad del cobre y la plata para orfebrería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0913",
+     "nombre": "La incrustación y la fusión en orfebrería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6017"
+      ],
+      [
+       "AP1018"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0914",
+     "nombre": "El color y el ensamblaje en orfebrería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6017"
+      ],
+      [
+       "AP1018"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0915",
+     "nombre": "Teoría del diseño",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0916",
+     "nombre": "Métodos de investigación de diseño",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0917",
+     "nombre": "Arte público",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP0918",
+     "nombre": "Video-arte",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1015",
+     "nombre": "Fundición artística",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1016",
+     "nombre": "Modelado tridimensional",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1017",
+     "nombre": "Relieve escultórico",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1018",
+     "nombre": "Orfebrería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1051",
+     "nombre": "Técnicas de ilustración y modelado para la ciencia",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1052",
+     "nombre": "Introducción a los medios digitales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1055",
+     "nombre": "Acuarela en la figura humana y animal",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1056",
+     "nombre": "Acuarela en el paisaje",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1057",
+     "nombre": "Taller experimental de acuarela",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1058",
+     "nombre": "Taller de forja",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6003"
+      ],
+      [
+       "AP6001"
+      ],
+      [
+       "AP6017"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1059",
+     "nombre": "Talla en piedra",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1060",
+     "nombre": "Collage escultórico",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1061",
+     "nombre": "Aplicaciones artísticas del metal",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1062",
+     "nombre": "Talla en madera",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1063",
+     "nombre": "Litografía experimental",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Orfebrería",
+   "cursos": [
+    {
+     "sigla": "AP1064",
+     "nombre": "Litografía i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1065",
+     "nombre": "Grabado en metal por electroquímica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1066",
+     "nombre": "Grabado en metal por electrólisis",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1067",
+     "nombre": "Grabado en metal con talla directa",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1068",
+     "nombre": "Xilografía a la acuarela",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1069",
+     "nombre": "Xilografía al hilo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1070",
+     "nombre": "Introducción a la marroquinería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1071",
+     "nombre": "Taller de grabado contemporáneo",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1072",
+     "nombre": "Grabado con planchas de cuero",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1073",
+     "nombre": "Encuadernación artística avanzada",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ],
+      [
+       "AP6044"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1074",
+     "nombre": "Diseño de carteles",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6012"
+      ],
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6030",
+     "nombre": "Introducción metodológica al proceso de realización de un cuadro",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6031",
+     "nombre": "La estructura y el objeto en la pintura",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6032",
+     "nombre": "La forma del natural y su interpretación pictórica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6033",
+     "nombre": "La técnica como significante de la pintura",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6034",
+     "nombre": "Proyección en la creación de la iconografía pictórica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6035",
+     "nombre": "Bases de promoción y mercadeo en el arte",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6036",
+     "nombre": "El mito y el símbolo en el arte y la ciencia",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6037",
+     "nombre": "Psicología de las artes plásticas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6038",
+     "nombre": "Introducción al arte por ordenador",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6039",
+     "nombre": "La instalación y el arte conceptual",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6040",
+     "nombre": "Taller experimental de pintura acrílica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6041",
+     "nombre": "Pintura con técnicas mixtas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6042",
+     "nombre": "Mural",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6043",
+     "nombre": "Colografía",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6044",
+     "nombre": "Encuadernación artística",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6045",
+     "nombre": "Estampado textil",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6046",
+     "nombre": "Ex-libris",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6047",
+     "nombre": "Papel hecho a mano i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6048",
+     "nombre": "Papel hecho a mano ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6049",
+     "nombre": "Papeles hechos a mano para estampado artístico",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6050",
+     "nombre": "Serigrafía i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6051",
+     "nombre": "Serigrafía ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "De realización de un cuadro",
+   "cursos": [
+    {
+     "sigla": "AP6052",
+     "nombre": "Diseño filatélico",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6053",
+     "nombre": "Diseño de patrones i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6054",
+     "nombre": "Diseño de patrones ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6055",
+     "nombre": "Diseño de valores fiduciarios",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6056",
+     "nombre": "Diseño precolombino en américa",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6057",
+     "nombre": "Diseño precolombino y la contemporaneidad",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6058",
+     "nombre": "Fotografía experimental",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6059",
+     "nombre": "Introducción a la fotografía en blanco y negro",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6060",
+     "nombre": "Introducción a la fotografía en color",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6061",
+     "nombre": "Técnicas fotográficas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6062",
+     "nombre": "Investigación en publicidad",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6063",
+     "nombre": "Mercadotecnia para publicidad i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6064",
+     "nombre": "Mercadotecnia para publicidad ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6065",
+     "nombre": "Cerámica precolombina",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6066",
+     "nombre": "Decoración de engobes",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6067",
+     "nombre": "Decoración de esmaltes y pigmentos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6068",
+     "nombre": "Decoración con cuerda seca",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6069",
+     "nombre": "Decoración en mayólica",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6070",
+     "nombre": "Elaboración de moldes en yesos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6071",
+     "nombre": "Técnicas manuales para la elaboración de proyectos cerámicos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6072",
+     "nombre": "Torno i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6073",
+     "nombre": "Torno ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AP6014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Lista de cursos optativos de historia del arte",
+   "cursos": [
+    {
+     "sigla": "AP1026",
+     "nombre": "Arte latinoamericano i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1027",
+     "nombre": "Arte latinoamericano ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP1026"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1028",
+     "nombre": "Arte oceánico y africano",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1029",
+     "nombre": "Arte chino",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1030",
+     "nombre": "Arte de la india",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1031",
+     "nombre": "Arte bizantino",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1032",
+     "nombre": "Arte hispano - musulmán",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1033",
+     "nombre": "Arte gótico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1034",
+     "nombre": "Arte maya",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1035",
+     "nombre": "El renacimiento nórdico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1036",
+     "nombre": "Arte rococó",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1037",
+     "nombre": "Historia del art noveau y el art deco",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1038",
+     "nombre": "Arte contemporáneo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1039",
+     "nombre": "Arte alemán",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1040",
+     "nombre": "Arte norteamericano (estados unidos)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1041",
+     "nombre": "Arte ruso",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1042",
+     "nombre": "Historia de la música aplicada a las artes visuales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1043",
+     "nombre": "Historia del cine",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1044",
+     "nombre": "Historia del cómic",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1045",
+     "nombre": "Historia del libro y de la imagen impresa",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1046",
+     "nombre": "Historia de las artes aplicadas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1047",
+     "nombre": "Los estudios visuales: visualidad y producción cultural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1048",
+     "nombre": "Mujeres artífices y artistas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1049",
+     "nombre": "Arte precolombino de costa rica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP1054",
+     "nombre": "Historia de la moda en los siglos xix y xx",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2023",
+     "nombre": "Arte budista de asia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2024",
+     "nombre": "Arte clásico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2026",
+     "nombre": "Arte japonés",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2028",
+     "nombre": "Arte oriental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP2036",
+     "nombre": "Historia de la escultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6074",
+     "nombre": "Arte antiguo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6075",
+     "nombre": "El origen de la imagen antes de la era del arte",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6076",
+     "nombre": "Arte medieval",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6077",
+     "nombre": "Arte del renacimiento",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6078",
+     "nombre": "Arte barroco",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6079",
+     "nombre": "Arte del siglo xix",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6080",
+     "nombre": "Del realismo al modernismo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6081",
+     "nombre": "Arte del siglo xx i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6082",
+     "nombre": "Arte del siglo xx ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6083",
+     "nombre": "Arte del islam",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP6087",
+     "nombre": "Arte precolombino",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9001",
+     "nombre": "Historia del dibujo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9005",
+     "nombre": "Museología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6020"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9007",
+     "nombre": "Mitología en el arte",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP6019"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9024",
+     "nombre": "Arte contemporáneo de costa rica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AP9019",
+       "AP6084"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AP9028",
+     "nombre": "Historia del diseño",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "be69fe1bec91"
+}

@@ -1,0 +1,646 @@
+{
+ "id": "educacion-preescolar-con-concentracion-en-ingles-occidente",
+ "universidad": "UCR",
+ "carrera": "Educación Preescolar con concentración en Ingles (Occidente)",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato",
+ "enfasis": null,
+ "fuente": "https://portal.so.ucr.ac.cr/sites/default/files/planes/B_Educacion_Inicial_ingles_600135.pdf",
+ "pdf": "educacion-preescolar-con-concentracion-en-ingles-occidente.pdf",
+ "pdfOficial": "https://portal.so.ucr.ac.cr/sites/default/files/planes/B_Educacion_Inicial_ingles_600135.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ED0067",
+     "nombre": "Pedagogía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED1157",
+     "nombre": "Seminario introductorio a la educación inicial",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5001",
+     "nombre": "Laboratorio de comunicación oral i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "IO5400"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5200",
+     "nombre": "Comunicación escrita i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "IO5400"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5400",
+     "nombre": "Comunicación oral i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "IO5001",
+      "IO5200"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ED0012",
+     "nombre": "Didáctica general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ED0067"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED1158",
+     "nombre": "Mediación pedagógica en la educación inicial",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "ED0067"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5002",
+     "nombre": "Laboratorio de comunicación oral ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IO5001"
+      ]
+     ],
+     "correquisitos": [
+      "IO5410"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5210",
+     "nombre": "Comunicación escrita ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IO5200"
+      ]
+     ],
+     "correquisitos": [
+      "IO5410"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5410",
+     "nombre": "Comunicación oral ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IO5400"
+      ]
+     ],
+     "correquisitos": [
+      "IO5002",
+      "IO5210"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "ED0047",
+     "nombre": "Didáctica específica en la educación inicial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ED0012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED1146",
+     "nombre": "Comunicación oral y escrita para la educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5003",
+     "nombre": "Laboratorio de comunicación oral iii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IO5002"
+      ]
+     ],
+     "correquisitos": [
+      "IO5420"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5420",
+     "nombre": "Comunicación oral iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IO5410"
+      ]
+     ],
+     "correquisitos": [
+      "IO5003",
+      "IO5220"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5220",
+     "nombre": "Comunicación escrita iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IO5210"
+      ]
+     ],
+     "correquisitos": [
+      "IO5420"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5300",
+     "nombre": "Fonética y lectura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IO5410"
+      ]
+     ],
+     "correquisitos": [
+      "IO5301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5301",
+     "nombre": "Laboratorio de fonética y lectura",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IO5002"
+      ]
+     ],
+     "correquisitos": [
+      "IO5300"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "ED0195",
+     "nombre": "Desarrollo de la niñez en educación inicial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED1163",
+     "nombre": "Pensamiento científico en la educación inicial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ED0047"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5004",
+     "nombre": "Laboratorio de comunicación oral iv",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IO5003"
+      ]
+     ],
+     "correquisitos": [
+      "IO5430"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5230",
+     "nombre": "Comunicación escrita iv",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IO5220"
+      ]
+     ],
+     "correquisitos": [
+      "IO5430"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5302",
+     "nombre": "Laboratorio de fonología del idioma inglés",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IO5301"
+      ]
+     ],
+     "correquisitos": [
+      "IO5309"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5309",
+     "nombre": "Fonología del idioma inglés",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IO5300"
+      ]
+     ],
+     "correquisitos": [
+      "IO5302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5430",
+     "nombre": "Comunicación oral iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IO5420"
+      ]
+     ],
+     "correquisitos": [
+      "IO5004",
+      "IO5230"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "ED0106",
+     "nombre": "Fundamentos psicobiológicos y neurológicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ED0195"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED1160",
+     "nombre": "Desarrollo de habilidades del lenguaje en",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ED0012"
+      ],
+      [
+       "ED0195"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5005",
+     "nombre": "Laboratorio de comunicación oral v",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IO5004"
+      ]
+     ],
+     "correquisitos": [
+      "IO5440"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5440",
+     "nombre": "Comunicación oral v",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IO5430"
+      ]
+     ],
+     "correquisitos": [
+      "IO5005"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED0044",
+     "nombre": "Currículo para la educación inicial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ED0012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED0764",
+     "nombre": "Didáctica del inglés i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "IO5450",
+      "IO5006",
+      "IO5440",
+      "IO5005"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "ED0038",
+     "nombre": "Investigación educativa",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ED0196",
+       "ED0197"
+      ],
+      [
+       "ED0047"
+      ],
+      [
+       "ED0078"
+      ],
+      [
+       "ED0044"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED0762",
+     "nombre": "Didáctica del inglés ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ED0764"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED1167",
+     "nombre": "Planeamiento y evaluación para la niñez de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ED0044"
+      ],
+      [
+       "ED0047"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5006",
+     "nombre": "Laboratorio de comunicación oral vi",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "IO5005"
+      ]
+     ],
+     "correquisitos": [
+      "IO5450"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5530",
+     "nombre": "Literatura infantil en inglés",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IO5440"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IO5450",
+     "nombre": "Comunicación oral vi",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IO5440"
+      ]
+     ],
+     "correquisitos": [
+      "IO5006"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "ED0029",
+     "nombre": "Expresión plástica para la educación inicial",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED0041",
+     "nombre": "Salud mental",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED1175",
+     "nombre": "Pensamiento lógico matemático en la educación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ED0047"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "ED0039",
+     "nombre": "Fundamentos de administración educativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED0049",
+     "nombre": "Seminario de ética en el ejercicio docente",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED0629",
+     "nombre": "Experiencia profesional en la enseñanza del",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "ED0762"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ED1161",
+     "nombre": "Música y expresión corporal para la educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "e7efaef85af4"
+}

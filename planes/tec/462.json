@@ -1,0 +1,189 @@
+{
+ "id": "462",
+ "universidad": "TEC",
+ "carrera": "Maestría en Computación",
+ "codigo": "462",
+ "nombre": "Plan 462 · MAESTRIA EN COMPUTACION CON ENFASIS EN TELEMATICA- ACADEMICA 2003-2006",
+ "grado": "Maestría",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "MC6001",
+     "nombre": "Coloquios",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6002",
+     "nombre": "Comunicación científica",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MC5301",
+     "nombre": "Sistemas de comunicación i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6003",
+     "nombre": "Teoría de autómatas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6004",
+     "nombre": "Sistemas operativos avanzados",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6005",
+     "nombre": "Especificación y diseño de software",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "MC6007",
+     "nombre": "Bases de datos avanzadas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6301",
+     "nombre": "Sistemas de comunicación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6302",
+     "nombre": "Protocolos de comunicación i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6701",
+     "nombre": "Seminario de investigación i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MC7303",
+     "nombre": "Protocolos de comunicación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6301"
+      ],
+      [
+       "MC6302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7304",
+     "nombre": "Sistemas distribuidos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7702",
+     "nombre": "Seminario de investigación ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "MC6701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7703",
+     "nombre": "Tópico selecto de investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "MC7704",
+     "nombre": "Tesis de graduación",
+     "creditos": 12,
+     "requisitos": [
+      [
+       "MC7702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

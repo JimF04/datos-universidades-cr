@@ -1,0 +1,1062 @@
+{
+ "id": "ingenieria-agricola-y-de-biosistemas",
+ "universidad": "UCR",
+ "carrera": "Ingeniería Agrícola y de Biosistemas",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Licenciatura",
+ "enfasis": null,
+ "fuente": "https://www.cea.ucr.ac.cr/images/planes/Ingenieria/Agricola_y_de_Biosistemas/420805-1.pdf",
+ "pdf": "ingenieria-agricola-y-de-biosistemas.pdf",
+ "pdfOficial": "https://www.cea.ucr.ac.cr/images/planes/Ingenieria/Agricola_y_de_Biosistemas/420805-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0114",
+     "nombre": "Química general intensiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0115"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0115",
+     "nombre": "Laboratorio de química general intensiva",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0001",
+     "nombre": "Introducción a la ingeniería agrícola y de",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1002",
+     "nombre": "Cálculo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0250",
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0250",
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210+FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "IB0002",
+     "nombre": "Diseño gráfico en ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "CI0202",
+     "nombre": "Principios de informática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0205",
+       "MA0225",
+       "MA0230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2210",
+     "nombre": "Ecuaciones diferenciales aplicadas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0225",
+       "MA0230",
+       "MA1210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0210",
+       "FS0227"
+      ],
+      [
+       "FS0211"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0106",
+     "nombre": "Biología general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "B0107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "B0107",
+     "nombre": "Laboratorio de biología general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "B0106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0207",
+     "nombre": "Mecánica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0210"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "QU0210",
+     "nombre": "Fundamentos de química orgánica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0114+QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0211",
+     "nombre": "Laboratorio de fundamentos de química orgánica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0114+QU0115"
+      ]
+     ],
+     "correquisitos": [
+      "QU0210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0313",
+     "nombre": "Termodinámica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0049",
+     "nombre": "Estadística y diseño experimental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0315",
+     "nombre": "Mecánica del sólido i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0307",
+     "nombre": "Mecánica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0207"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "IB0003",
+     "nombre": "Prácticas en ingeniería agrícola y de biosistemas i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0001"
+      ],
+      [
+       "IB0002"
+      ],
+      [
+       "QU0114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "IB0008",
+     "nombre": "Edafología y mecánica de suelos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0210"
+      ],
+      [
+       "QU0211"
+      ],
+      [
+       "B0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MB1000",
+     "nombre": "Fundamentos de microbiología",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "B0107"
+      ],
+      [
+       "QU0210"
+      ],
+      [
+       "QU0211"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "T1200",
+     "nombre": "Topografía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0311"
+      ],
+      [
+       "IC0302",
+       "IB0002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0423",
+     "nombre": "Mecánica de fluidos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0307"
+      ],
+      [
+       "IM0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0042",
+     "nombre": "Aplicaciones numéricas en biosistemas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA2210"
+      ],
+      [
+       "IB0005",
+       "IB0049"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0050",
+     "nombre": "Geomática en ingeniería agrícola y en biosistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "T1200",
+       "IB0006"
+      ],
+      [
+       "IB0042"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0007",
+     "nombre": "Transferencia de calor en biosistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0423",
+       "IC0605"
+      ],
+      [
+       "IM0313"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0045",
+     "nombre": "Hidráulica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IM0423",
+       "IC0605"
+      ],
+      [
+       "IB0042"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0009",
+     "nombre": "Maquinaria y equipo agroindustrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0423",
+       "IC0605"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0043",
+     "nombre": "Producción en biosistemas i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IB0008"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "IB0004",
+     "nombre": "Prácticas en ingeniería agrícola y de biosistemas ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0045",
+       "IC0709"
+      ],
+      [
+       "IB0043"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "IB0044",
+     "nombre": "Producción en biosistemas ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IB0003"
+      ],
+      [
+       "IB0043"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0017",
+     "nombre": "Propiedades de ingeniería de los materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MB1000"
+      ],
+      [
+       "IB0007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0012",
+     "nombre": "Diseño de sistemas para el control de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0002"
+      ],
+      [
+       "IB0007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0013",
+     "nombre": "Hidrología aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0049",
+       "IB0005"
+      ],
+      [
+       "IB0045"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0022",
+     "nombre": "Maquinaria para producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0009"
+      ],
+      [
+       "IM0315"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0010",
+     "nombre": "Instalaciones eléctricas agroindustriales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "IB0009"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "IB0024",
+     "nombre": "Sistemas de mecanización",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0022"
+      ],
+      [
+       "IB0010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "IB0048",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0044"
+      ],
+      [
+       "IB0022"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0018",
+     "nombre": "Operaciones unitarias en biosistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0005"
+      ],
+      [
+       "IB0017"
+      ],
+      [
+       "IB0012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "XI ciclo",
+   "cursos": [
+    {
+     "sigla": "IB0030",
+     "nombre": "Sistemas de procesamiento de granos,",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0018"
+      ],
+      [
+       "IB0022"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0035",
+     "nombre": "Bioenergía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0018"
+      ],
+      [
+       "IB0044"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0015",
+     "nombre": "Diseño de sistemas de riego i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0013"
+      ]
+     ],
+     "correquisitos": [
+      "IB0014"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0014",
+     "nombre": "Diseño de sistemas de drenaje y aguas subterráneas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0013"
+      ]
+     ],
+     "correquisitos": [
+      "IB0015"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "XII ciclo",
+   "cursos": [
+    {
+     "sigla": "IB0026",
+     "nombre": "Energía en la agricultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0024"
+      ],
+      [
+       "IB0035"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0019",
+     "nombre": "Ingeniería ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0014"
+      ],
+      [
+       "IB0044"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0034",
+     "nombre": "Procesos de transformación y empaque",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0018"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos electivos de la licenciatura en ingeniería agrícola y de biosistemas",
+   "cursos": [
+    {
+     "sigla": "IB0016",
+     "nombre": "Fundamentos de diseño de maquinaria y equipo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0022"
+      ],
+      [
+       "IB0010"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0025",
+     "nombre": "Automatización y control",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0012"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0027",
+     "nombre": "Potencia hidráulica y neumática aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0022"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0028",
+     "nombre": "Diseño de máquinas agrícolas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0016"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0029",
+     "nombre": "Análisis y modelado en biosistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0018"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0031",
+     "nombre": "Gestión de calidad y ambiente en biosistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0018"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0032",
+     "nombre": "Ingeniería de bioprocesos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0018"
+      ],
+      [
+       "IB0016"
+      ],
+      [
+       "IB0043"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0033",
+     "nombre": "Infraestructura agrícola",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0018"
+      ],
+      [
+       "IM0315"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0036",
+     "nombre": "Simulación y control de inundaciones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0037",
+     "nombre": "Sistemas de producción intensiva",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0015"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0038",
+     "nombre": "Diseño de infraestructura hidráulica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0014"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0039",
+     "nombre": "Diseño de sistemas para el control de erosión",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0040",
+     "nombre": "Manejo integrado de cuencas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0013"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IB0041",
+     "nombre": "Diseño de sistemas de riego ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0015"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "885292a460a4"
+}

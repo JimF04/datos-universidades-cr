@@ -1,0 +1,155 @@
+{
+ "id": "468",
+ "universidad": "TEC",
+ "carrera": "Maestría en Computación",
+ "codigo": "468",
+ "nombre": "Plan 468 · MAESTRIA EN COMPUTACION CON ENFASIS EN CIENCIAS DE LA COMPUTACION - ACADEMICA",
+ "grado": "Maestría",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "MC6007",
+     "nombre": "Bases de datos avanzadas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6102",
+     "nombre": "Análisis de algoritmos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7201",
+     "nombre": "Introducción a la investigación",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7204",
+     "nombre": "Ingeniería de software",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MC6003",
+     "nombre": "Teoría de autómatas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6004",
+     "nombre": "Sistemas operativos avanzados",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC6101",
+     "nombre": "Inteligencia artificial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7205",
+     "nombre": "Tema selecto de investigación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC7201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "MC6006",
+     "nombre": "Redes de computadores avanzadas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC6004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC7202",
+     "nombre": "Seminario de investigación i (tesis 1)",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "MC7205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8890",
+     "nombre": "Electiva i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MC7203",
+     "nombre": "Seminario de investigación ii (tesis 2)",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "MC7202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC8891",
+     "nombre": "Electiva ii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

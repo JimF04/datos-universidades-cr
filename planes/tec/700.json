@@ -1,0 +1,523 @@
+{
+ "id": "700",
+ "universidad": "TEC",
+ "carrera": "Diseño Industrial",
+ "codigo": "700",
+ "nombre": "Plan 700 · DISEÑO INDUSTRIAL",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI1101",
+     "nombre": "Dibujo básico",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI1201",
+     "nombre": "Tecnología i (metales)",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI1301",
+     "nombre": "Historia del arte i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "DI2102",
+     "nombre": "Dibujo mecánico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI1101"
+      ]
+     ],
+     "correquisitos": [
+      "DI2111"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2111",
+     "nombre": "Diseño i (comunicación visual)",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [
+      "DI2102",
+      "DI2302"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2202",
+     "nombre": "Tecnología ii (metales)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2302",
+     "nombre": "Historia del arte ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI1301"
+      ]
+     ],
+     "correquisitos": [
+      "DI2111"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "DI3103",
+     "nombre": "Geometría descriptiva i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DI2102"
+      ]
+     ],
+     "correquisitos": [
+      "DI3112"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3112",
+     "nombre": "Diseño ii (metales)",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "DI2111"
+      ],
+      [
+       "DI2202"
+      ]
+     ],
+     "correquisitos": [
+      "DI3103",
+      "DI3122"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3122",
+     "nombre": "Ergonomía",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "DI3112"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3303",
+     "nombre": "Historia del arte iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DI2302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "DI4104",
+     "nombre": "Geometría descriptiva ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DI3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI4113",
+     "nombre": "Diseño iii (madera)",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "DI3103"
+      ],
+      [
+       "DI3112"
+      ],
+      [
+       "DI3122"
+      ]
+     ],
+     "correquisitos": [
+      "DI4203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI4123",
+     "nombre": "Metodología operativa del diseño industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI3112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI4203",
+     "nombre": "Tecnología iii (madera)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI2202"
+      ]
+     ],
+     "correquisitos": [
+      "DI4113"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI4304",
+     "nombre": "Historia del diseño industrial",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DI3303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "DI4445",
+     "nombre": "Análisis estadístico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI5105",
+     "nombre": "Geometría descriptiva iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DI4104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI5114",
+     "nombre": "Diseño iv (cerámica)",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "DI4113"
+      ],
+      [
+       "DI4123"
+      ]
+     ],
+     "correquisitos": [
+      "DI5204"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI5124",
+     "nombre": "Biónica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI4104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI5204",
+     "nombre": "Tecnología iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI4203"
+      ]
+     ],
+     "correquisitos": [
+      "DI5114"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI5401",
+     "nombre": "Costos y factibilidad económica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "DI4445"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AE4403",
+     "nombre": "Mercadotecnia i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI4445"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI4404",
+     "nombre": "Técnicas de programación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI6115",
+     "nombre": "Diseño v (materiales sintéticos)",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "DI5114"
+      ]
+     ],
+     "correquisitos": [
+      "DI6205"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI6205",
+     "nombre": "Tecnología v (vidrio y materiales sintéticos)",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI5204"
+      ]
+     ],
+     "correquisitos": [
+      "DI6115"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI6305",
+     "nombre": "Sociología aplicada",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DI4304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "DI7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AE4403"
+      ],
+      [
+       "CS3401"
+      ],
+      [
+       "DI4404"
+      ],
+      [
+       "DI6115"
+      ],
+      [
+       "DI6205"
+      ],
+      [
+       "DI6305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AE5404",
+     "nombre": "Mercadotecnia ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE4403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI8116",
+     "nombre": "Diseño vi",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "DI7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI8206",
+     "nombre": "Introducción a la energía solar y eólica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI8306",
+     "nombre": "Teoría técnicas medios comunicación masiva",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DI7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,450 @@
+{
+ "id": "1601",
+ "universidad": "TEC",
+ "carrera": "Enseñanza de la Matemática Asistida por Computadora",
+ "codigo": "1601",
+ "nombre": "Plan 1601 · ENSEÑANZA DE LA MATEMATICA ASISTIDA POR COMPUTADORA",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1401",
+     "nombre": "Comunicación educativa i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM1701",
+     "nombre": "Introducción a la pedagogía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM1702",
+     "nombre": "Elementos sobre discapacidad y educación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM1801",
+     "nombre": "Introducción a la computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM1901",
+     "nombre": "Matemática 1",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1402",
+     "nombre": "Comunicación educativa ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI1401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM1902",
+     "nombre": "Matemática 2",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM1901"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2702",
+     "nombre": "Psicología enseñanza aprendizaje",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM1701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2803",
+     "nombre": "Programación 1",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM1801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "EM2703",
+     "nombre": "Teoría del aprendizaje 1",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM2702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2903",
+     "nombre": "Cálculo y análisis 1",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM1902"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2906",
+     "nombre": "Geometría 1",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM1901"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3804",
+     "nombre": "Programación 2",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM2803"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "EM2904",
+     "nombre": "Cálculo y análisis 2",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM2903"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM2907",
+     "nombre": "Geometría 2",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM2906"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3704",
+     "nombre": "Teoría del aprendizaje 2",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM2703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3805",
+     "nombre": "Multimedios en educación",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM3804"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "EM1802",
+     "nombre": "Taller de software de aplicaciones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM1801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3905",
+     "nombre": "Cálculo y análisis 3",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM2904"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM4705",
+     "nombre": "Evaluación del aprendizaje",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM3704"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM4706",
+     "nombre": "Planeamiento didáctico",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM3704"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3908",
+     "nombre": "Álgebra lineal",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM2903"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM4707",
+     "nombre": "Práctica docente",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "EM4705"
+      ],
+      [
+       "EM4706"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "EM1901"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "EM3909",
+     "nombre": "Álgebra",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM2903"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM3911",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM2904"
+      ],
+      [
+       "EM3908"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM4910",
+     "nombre": "Métodos estadísticos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EM2904"
+      ],
+      [
+       "EM3908"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "CS3402",
+     "nombre": "Desarrollo del pensamiento científico y tecnológico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM4806",
+     "nombre": "Seminario de investigación y profundización",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EM3805"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EM4912",
+     "nombre": "Métodos numéricos",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "EM3911"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

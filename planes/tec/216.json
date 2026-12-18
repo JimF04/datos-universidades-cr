@@ -1,0 +1,179 @@
+{
+ "id": "216",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Administración de Empresas",
+ "codigo": "216",
+ "nombre": "Plan 216 · LICENCIATURA AE ENFASIS CONTADURIA PUBLICA (EGRESADOS) 1988...",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "LA5125",
+     "nombre": "Contabilidad iv",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5135",
+     "nombre": "Contabilidad de costos ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5136",
+     "nombre": "Auditoría financiera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5137",
+     "nombre": "Presupuesto y control financiero",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "LA5040",
+     "nombre": "Sistemas de información financiera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LA5125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5139",
+     "nombre": "Auditoría gubernamental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LA5136"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5141",
+     "nombre": "Auditoría tributaria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LA5137"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5142",
+     "nombre": "Auditoría de las tecnologías de la información i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LA5135"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "LA5143",
+     "nombre": "Electiva de contaduría",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "LA6144",
+     "nombre": "Informes del contador publico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LA5040"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA6145",
+     "nombre": "Consultoría de empresas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LA5139"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA6146",
+     "nombre": "Auditoría de las tecnologías de la información ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LA5142"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "LA6013",
+     "nombre": "Trabajo final de graduación énfasis contaduría pública",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "LA5143"
+      ],
+      [
+       "LA6144"
+      ],
+      [
+       "LA6145"
+      ],
+      [
+       "LA6146"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

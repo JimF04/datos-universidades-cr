@@ -1,0 +1,139 @@
+{
+ "id": "253",
+ "universidad": "TEC",
+ "carrera": "Licenciatura en Administración de Empresas",
+ "codigo": "253",
+ "nombre": "Plan 253 · LICENCIATURA ADMINISTRACION DE EMPRESAS ENFASIS ADMINISTRACIÓN FINANCIERA, MODALIDAD SEMESTRAL",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "LA5125",
+     "nombre": "Contabilidad iv",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5131",
+     "nombre": "Administración financiera iii",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5301",
+     "nombre": "Políticas económicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA8001",
+     "nombre": "Electiva i administración financiera",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "LA5132",
+     "nombre": "Modelos de decisiones financieras",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5133",
+     "nombre": "Banca y desarrollo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA5134",
+     "nombre": "Decisiones de inversión",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LA5131"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LA8002",
+     "nombre": "Electiva ii administración financiera",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "LA6015",
+     "nombre": "Trabajo final de graduación énfasis administración financiera",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "LA5125"
+      ],
+      [
+       "LA5131"
+      ],
+      [
+       "LA5132"
+      ],
+      [
+       "LA5133"
+      ],
+      [
+       "LA5134"
+      ],
+      [
+       "LA5301"
+      ],
+      [
+       "LA8001"
+      ],
+      [
+       "LA8002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

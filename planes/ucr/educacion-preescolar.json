@@ -1,0 +1,770 @@
+{
+ "id": "educacion-preescolar",
+ "universidad": "UCR",
+ "carrera": "Educación Preescolar",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://www.cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Preescolar/320257-1.pdf",
+ "pdf": "educacion-preescolar.pdf",
+ "pdfOficial": "https://www.cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Educacion/Preescolar/320257-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0580",
+     "nombre": "Seminario de modalidades educativas para",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "OE0212"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0212",
+     "nombre": "Orientación para el desarrollo personal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "FD0580"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0585",
+     "nombre": "Sensibilización artística",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0582",
+     "nombre": "Uso de la voz para docentes de educación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FD0581"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0583",
+     "nombre": "Fundamentos históricos y filosóficos de la",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0580"
+      ]
+     ],
+     "correquisitos": [
+      "FD0584"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0584",
+     "nombre": "Aprendizaje, juego y mediación pedagógica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0580"
+      ]
+     ],
+     "correquisitos": [
+      "FD0583"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0581",
+     "nombre": "Escritura académica en la formación inicial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0587",
+     "nombre": "Introducción a la investigación educativa",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0580"
+      ]
+     ],
+     "correquisitos": [
+      "FD0588"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0588",
+     "nombre": "Paradigmas pedagógicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0583"
+      ]
+     ],
+     "correquisitos": [
+      "FD0587"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0589",
+     "nombre": "Nodo integrador i: conocimiento social, natural",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FD0584"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0151",
+     "nombre": "Expresión corporal en la educación inicial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0584"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0590",
+     "nombre": "Fundamentos para la elaboración de recursos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FD0584"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0591",
+     "nombre": "Módulo práctico-pedagógico i: familia",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "FD0583"
+      ],
+      [
+       "FD0587"
+      ]
+     ],
+     "correquisitos": [
+      "OE0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0211",
+     "nombre": "Atención a la diversidad en la educación inicial",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "FD0591"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0168",
+     "nombre": "Literatura infantil en la educación inicial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0584"
+      ],
+      [
+       "FD0585"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0172",
+     "nombre": "Expresión plástica en la educación inicial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0584"
+      ],
+      [
+       "FD0585"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0598",
+     "nombre": "Fundamentos de la educación no escolarizada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0583"
+      ]
+     ],
+     "correquisitos": [
+      "FD0599"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0599",
+     "nombre": "Mediación del aprendizaje en ambientes no",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "FD0598"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EA0209",
+     "nombre": "Fundamentos y gestión de la administración",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0583"
+      ]
+     ],
+     "correquisitos": [
+      "FD0599"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0595",
+     "nombre": "Expresión musical en la primera infancia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0585"
+      ]
+     ],
+     "correquisitos": [
+      "FD0596"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0596",
+     "nombre": "Escritura y lectura académica en la",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0581"
+      ]
+     ],
+     "correquisitos": [
+      "FD0595"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0592",
+     "nombre": "Módulo práctico pedagógico ii: niñez temprana",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "FD0584"
+      ],
+      [
+       "FD0591"
+      ]
+     ],
+     "correquisitos": [
+      "FD0593",
+      "OE0210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0593",
+     "nombre": "Desarrollo del lenguaje en la primera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0581"
+      ]
+     ],
+     "correquisitos": [
+      "FD0592",
+      "OE0210"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OE0210",
+     "nombre": "Bases de neuropedagogía para la educación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "FD0593",
+      "FD0592"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EF0163",
+     "nombre": "Psicomotricidad en la educación inicial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "FD0161",
+      "FD0592"
+     ],
+     "tipo": "obligatorio",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "FD0594",
+     "nombre": "Módulo práctico pedagógico iii: niñez con edad",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "FD0592"
+      ]
+     ],
+     "correquisitos": [
+      "FD0597",
+      "FD0600"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0597",
+     "nombre": "Procesos de lectura y escritura en la",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0593"
+      ]
+     ],
+     "correquisitos": [
+      "FD0594",
+      "FD0600"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0600",
+     "nombre": "Expresión artística integrada en la primera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0151"
+      ],
+      [
+       "FD0168"
+      ]
+     ],
+     "correquisitos": [
+      "FD0594",
+      "FD0597"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "FD0601",
+     "nombre": "Visión planetaria de la educación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0583"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0602",
+     "nombre": "Saber pedagógico: construcción y",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FD0587"
+      ],
+      [
+       "FD0591"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FD0603",
+     "nombre": "Nodo integrador ii: conocimiento social,",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FD0589"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "F5131",
+     "nombre": "Ética profesional docente",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa /1 para la",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "gestion-de-proyectos-educativos",
+   "nombre": "Énfasis en gestión de proyectos educativos",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "IX ciclo",
+     "cursos": [
+      {
+       "sigla": "FD0604",
+       "nombre": "Taller de investigación i",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "FD0587"
+        ]
+       ],
+       "correquisitos": [
+        "FD5111"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "FD0605",
+       "nombre": "Seminario: situación de la niñez",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [
+        "FD0606"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "FD0606",
+       "nombre": "Diseño y desarrollo de proyectos educativos i",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [
+        "FD0605"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "FD5111",
+       "nombre": "Análisis cuantitativo paramétrico en educación",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "FD5091",
+         "FD0587"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "X ciclo",
+     "cursos": [
+      {
+       "sigla": "FD0607",
+       "nombre": "Taller de investigación ii",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "FD0604"
+        ],
+        [
+         "FD5111"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "FD0608",
+       "nombre": "Diseño y desarrollo de proyectos",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "FD0606"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "FD0609",
+       "nombre": "Organizaciones sociales para la primera",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "FD0354",
+       "nombre": "Liderazgo y desafíos educativos en la primera",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": []
+  },
+  {
+   "id": "atencion-a-la-ninez-temprana",
+   "nombre": "Énfasis en atención a la niñez temprana",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "IX ciclo",
+     "cursos": [
+      {
+       "sigla": "FD0604",
+       "nombre": "Taller de investigación i",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "FD0587"
+        ]
+       ],
+       "correquisitos": [
+        "FD5111"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "EE0107",
+       "nombre": "Puericultura para la niñez temprana",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [
+        "FD0611"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "FD0611",
+       "nombre": "Niñez temprana y entorno familiar",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [
+        "EE0107"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "FD5111",
+       "nombre": "Análisis cuantitativo paramétrico en educación",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "FD5091",
+         "FD0587"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "X ciclo",
+     "cursos": [
+      {
+       "sigla": "FD0607",
+       "nombre": "Taller de investigación ii",
+       "creditos": 4,
+       "requisitos": [
+        [
+         "FD0604"
+        ],
+        [
+         "FD5111"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "FD0612",
+       "nombre": "Evaluación del desarrollo en la niñez",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [
+        "FD0586"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "FD0586",
+       "nombre": "Atención pedagógica del desarrollo en la",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [
+        "FD0612"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "PS1083",
+       "nombre": "Niñez temprana y neurociencias",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": []
+  }
+ ],
+ "enfasisPorDefecto": {},
+ "huella": "f7e95e7dcbdb"
+}

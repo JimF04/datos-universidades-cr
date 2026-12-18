@@ -1,0 +1,456 @@
+{
+ "id": "500",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Construcción",
+ "codigo": "500",
+ "nombre": "Plan 500 · INGENIERIA EN CONSTRUCCION 1979-1987",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CO1202",
+     "nombre": "Dibujo i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CO2101",
+     "nombre": "Propiedad de los materiales i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO2302",
+     "nombre": "Dibujo ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CO1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CA9121",
+     "nombre": "Sistemas y programación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO3104",
+     "nombre": "Propiedad de los materiales ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CO2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO3204",
+     "nombre": "Topografía i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CO4102",
+     "nombre": "Probabilidad y estadística",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO4103",
+     "nombre": "Concreto",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO3104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO4104",
+     "nombre": "Laboratorio de concreto",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [
+      "CO4103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO4202",
+     "nombre": "Resistencia de los materiales i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO4305",
+     "nombre": "Topografía ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA9121"
+      ],
+      [
+       "CO3204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CO5104",
+     "nombre": "Asfaltos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO4103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5203",
+     "nombre": "Resistencia de los materiales ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CO4202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5204",
+     "nombre": "Mecánica de suelos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO4202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5205",
+     "nombre": "Laboratorio de mecánica de suelos",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [
+      "CO5204"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5303",
+     "nombre": "Interpretación de planos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CO2302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5306",
+     "nombre": "Hidráulica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO5404",
+     "nombre": "Seguridad en la construcción",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AE5111",
+     "nombre": "Contabilidad y finanzas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO6205",
+     "nombre": "Estructuras de concreto",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO4103"
+      ],
+      [
+       "CO5203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO6206",
+     "nombre": "Cimentaciones",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO5204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO6308",
+     "nombre": "Obras sanitarias",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO5306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO6401",
+     "nombre": "Presupuestación de la construcción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CO5303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CO7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AE5111"
+      ],
+      [
+       "CO6205"
+      ],
+      [
+       "CO6206"
+      ],
+      [
+       "CO6308"
+      ],
+      [
+       "CO6401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO8207",
+     "nombre": "Estructuras metálicas y de madera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CO5203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO8308",
+     "nombre": "Instalaciones electromecánicas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO8309",
+     "nombre": "Maquinaria y equipo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO4305"
+      ],
+      [
+       "CO6206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO8402",
+     "nombre": "Programación de construcciones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA9121"
+      ],
+      [
+       "CO6401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO8403",
+     "nombre": "Organización de faenas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO7000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

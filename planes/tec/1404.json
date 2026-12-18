@@ -1,0 +1,307 @@
+{
+ "id": "1404",
+ "universidad": "TEC",
+ "carrera": "Supervisión de Producción",
+ "codigo": "1404",
+ "nombre": "Plan 1404 · SUPERVISION DE PRODUCCION",
+ "grado": "Asociado",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1102",
+     "nombre": "Comunicación oral y escrita",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1109",
+     "nombre": "Matemática para técnicos i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1901",
+     "nombre": "Elementos de química",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SO2601",
+     "nombre": "Fundamentos de seguridad e higiene ocupacional",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP1402",
+     "nombre": "Introducción a la supervisión de producción",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI1301",
+     "nombre": "Fundamentos de física i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2110",
+     "nombre": "Matemática para técnicos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI2101",
+     "nombre": "Dibujo técnico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SP2403",
+     "nombre": "Costos de producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1109"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CI2216",
+     "nombre": "Inglés técnico para supervisión",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3113",
+     "nombre": "Fundamentos de metrología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MI2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SP3302",
+     "nombre": "Procesos en la industria",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1301"
+      ],
+      [
+       "QU1901"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP3405",
+     "nombre": "Estadística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA2110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "SP3303",
+     "nombre": "Inspección de calidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI3113"
+      ],
+      [
+       "SP3405"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP4304",
+     "nombre": "Tiempos y movimientos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "SP3405"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP4308",
+     "nombre": "Manejo de materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP4309",
+     "nombre": "Control de producción",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "MA2110"
+      ],
+      [
+       "SP2403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CS1307",
+     "nombre": "Introducción al derecho laboral",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3403",
+     "nombre": "Seminario problemática industrial",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP5000",
+     "nombre": "Proyecto final",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "CS1307",
+      "CS3403",
+      "SP5203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SP5203",
+     "nombre": "Supervisión de personal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

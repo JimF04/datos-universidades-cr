@@ -1,0 +1,1013 @@
+{
+ "id": "1319",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Electromecánica",
+ "codigo": "1319",
+ "nombre": "Plan 1319 · LICENCIATURA EN INGENIERIA ELECTROMECANICA CON ENFASIS EN SISTEMAS CIBERFISICOS",
+ "grado": "Licenciatura",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0205",
+     "nombre": "Prueba avanzada inglés",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0107",
+     "nombre": "Dibujo técnico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0108",
+     "nombre": "Introducción a la ingeniería electromecánica",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1902",
+     "nombre": "Fundamentos de química",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CA0205",
+     "nombre": "Introducción a la arquitectura de computadoras",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EE0108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "CS2303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EE0108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0207",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0107"
+      ],
+      [
+       "FI1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1102",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1202",
+     "nombre": "Laboratorio física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [
+      "FI1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1103",
+     "nombre": "Cálculo y álgebra lineal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CS3404",
+     "nombre": "Seminario de ética para la ingeniería",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS1502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0303",
+     "nombre": "Análisis de circuitos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1102"
+      ],
+      [
+       "FI1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0304",
+     "nombre": "Laboratorio de circuitos i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "EE0303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0305",
+     "nombre": "Transductores",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CA0205"
+      ]
+     ],
+     "correquisitos": [
+      "EE0304"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0307",
+     "nombre": "Dinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0207"
+      ]
+     ],
+     "correquisitos": [
+      "MA2105"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "MA1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2105",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CM3207",
+     "nombre": "Métodos numéricos para ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0403",
+     "nombre": "Análisis de circuitos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0303"
+      ],
+      [
+       "EE0304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0404",
+     "nombre": "Laboratorio de circuitos ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "EE0403"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0405",
+     "nombre": "Instrumentación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EE0305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0407",
+     "nombre": "Termodinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI2103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2104",
+     "nombre": "Cálculo superior",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CS4402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0503",
+     "nombre": "Sistemas analógicos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EE0303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0504",
+     "nombre": "Modelado y simulación de sistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0307"
+      ],
+      [
+       "EE0405"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0507",
+     "nombre": "Manufactura",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EE0307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0508",
+     "nombre": "Laboratorio de manufactura",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "EE0507"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ME2208",
+     "nombre": "Ciencias de los materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1102"
+      ],
+      [
+       "QU1902"
+      ]
+     ],
+     "correquisitos": [
+      "EE0507"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI0502",
+     "nombre": "Estadística aplicada",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "MA2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CI3202",
+     "nombre": "Inglés para mecatrónica",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "CI0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CM4108",
+     "nombre": "Transferencia de calor",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0407"
+      ],
+      [
+       "ME2208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0602",
+     "nombre": "Fiabilidad y disponibilidad de sistemas electromecánicos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "PI0502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0604",
+     "nombre": "Sistemas digitales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EE0503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0605",
+     "nombre": "Resistencia de materiales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "ME2208"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0607",
+     "nombre": "Mecánica de fluidos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0504"
+      ],
+      [
+       "MA2105"
+      ]
+     ],
+     "correquisitos": [
+      "CM4108"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0608",
+     "nombre": "Laboratorio de mecánica de fluidos",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "EE0607"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0609",
+     "nombre": "Dibujo industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0508"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "EE0701",
+     "nombre": "Administración de proyectos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AE4208"
+      ],
+      [
+       "EE0602"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0702",
+     "nombre": "Máquinas eléctricas i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0703",
+     "nombre": "Laboratorio de máquinas eléctricas i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "EE0702"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0704",
+     "nombre": "Control automático",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0503"
+      ],
+      [
+       "EE0504"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0705",
+     "nombre": "Microcontroladores",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EE0604"
+      ]
+     ],
+     "correquisitos": [
+      "EE0704"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0706",
+     "nombre": "Elementos de máquinas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0605"
+      ],
+      [
+       "EE0609"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0707",
+     "nombre": "Sistemas térmicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0607"
+      ],
+      [
+       "EE0609"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0708",
+     "nombre": "Laboratorio de sistemas térmicos",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "EE0707"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "EE0802",
+     "nombre": "Máquinas eléctricas ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0702"
+      ],
+      [
+       "EE0703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0803",
+     "nombre": "Laboratorio de máquinas eléctricas ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "EE0802"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0804",
+     "nombre": "Control por eventos discretos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0704"
+      ],
+      [
+       "EE0705"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0805",
+     "nombre": "Laboratorio de control",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "EE0804"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE0806",
+     "nombre": "Máquinas y mecanismos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0706"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE8104",
+     "nombre": "Ingeniería de sistemas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE8807",
+     "nombre": "Aplicaciones de sistemas embebidos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0705"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE8808",
+     "nombre": "Fundamentos de ciberseguridad",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "EE8807"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 9",
+   "cursos": [
+    {
+     "sigla": "EE0902",
+     "nombre": "Aplicaciones de circuitos integrados",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EE0805"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE1101",
+     "nombre": "Seminario de graduación i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0701"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE8901",
+     "nombre": "Modelado númerico y simulación computacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0707"
+      ],
+      [
+       "EE8104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE8903",
+     "nombre": "Aplicaciones de inteligencia artificial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE8807"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE8906",
+     "nombre": "Robótica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE0806"
+      ]
+     ],
+     "correquisitos": [
+      "EE8907"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE8907",
+     "nombre": "Automatización y digitalización industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EE8807"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 10",
+   "cursos": [
+    {
+     "sigla": "EE1102",
+     "nombre": "Seminario de graduación ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EE1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE1103",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "EE1104",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "EE1503",
+     "nombre": "Trabajo final de graduación sistemas ciberfísicos",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "EE1101"
+      ]
+     ],
+     "correquisitos": [
+      "EE1102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE9001",
+     "nombre": "Taller de integración de sistemas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "EE0902"
+      ],
+      [
+       "EE8901"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE9002",
+     "nombre": "Diseño de interfases humano-máquina",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "EE9001"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EE9007",
+     "nombre": "Visión de máquina",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "EE8907"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

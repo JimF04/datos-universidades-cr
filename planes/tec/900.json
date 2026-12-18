@@ -1,0 +1,442 @@
+{
+ "id": "900",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Forestal",
+ "codigo": "900",
+ "nombre": "Plan 900 · INGENIERIA EN FORESTAL",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO1101",
+     "nombre": "Introducción a la ingeniería forestal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO1102",
+     "nombre": "Climatología",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "FO2104",
+     "nombre": "Primeros auxilios",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FO1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CS3102",
+     "nombre": "Sociología rural",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO3106",
+     "nombre": "Dibujo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CO3204",
+     "nombre": "Topografía i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FO3106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO4110",
+     "nombre": "Elementos de geología",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FO1102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO4219",
+     "nombre": "Dendrología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO4408",
+     "nombre": "Parques y reservas forestales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FO2104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "FO5211",
+     "nombre": "Ecología forestal",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FO4219"
+      ],
+      [
+       "FO4408"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO5213",
+     "nombre": "Suelos forestales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FO4110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO5214",
+     "nombre": "Silvicultura i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO4219"
+      ]
+     ],
+     "correquisitos": [
+      "FO5213"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO5312",
+     "nombre": "Dasometría",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO3204"
+      ]
+     ],
+     "correquisitos": [
+      "PI3202"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO5315",
+     "nombre": "Fotointerpretación y cartografía",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO3204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3202",
+     "nombre": "Análisis estadístico",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO6118",
+     "nombre": "Hidrología",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FO5213"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO6210",
+     "nombre": "Silvicultura ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO5211"
+      ],
+      [
+       "FO5214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO6221",
+     "nombre": "Protección forestal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FO5211"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO6317",
+     "nombre": "Inventarios forestales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FO5312"
+      ],
+      [
+       "FO5315"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO6416",
+     "nombre": "Economía forestal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI3202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "FO7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "FO6118"
+      ],
+      [
+       "FO6210"
+      ],
+      [
+       "FO6221"
+      ],
+      [
+       "FO6317"
+      ],
+      [
+       "FO6416"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO8001",
+     "nombre": "Electiva",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "FO8225",
+     "nombre": "Aprovechamiento forestal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FO6118"
+      ],
+      [
+       "FO6210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO8423",
+     "nombre": "Política y legislación forestal",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "FO8424"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO8424",
+     "nombre": "Ordenación forestal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FO6317"
+      ],
+      [
+       "FO6416"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FO8426",
+     "nombre": "Manejo de cuencas hidrográficas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FO6118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

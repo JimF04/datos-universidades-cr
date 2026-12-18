@@ -1,0 +1,531 @@
+{
+ "id": "13595",
+ "universidad": "UNA",
+ "carrera": "Enseñanza de los Estudios Sociales y Educación Cívica",
+ "nombre": "Bachillerato en la Enseñanza de los Estudios Sociales y la Educación Cívica",
+ "codigo": "BA-ESTSOC 2022-20",
+ "grado": "Bachillerato y Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13595",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13595/EC%20BACH%20%20ESTUD%20SOCIALES.pdf?sequence=5&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "HIG400",
+     "nombre": "Introducción a la Historia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIG402",
+     "nombre": "Metodología de la Investigación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GEK406",
+     "nombre": "Fundamentos de Geografía para Estudios Sociales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY488",
+     "nombre": "Introducción a la Pedagogía para la Enseñanza de los Estudios Sociales y la Educación Cívica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "ESTGEN",
+     "nombre": "Estudios Generales IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "DEY485",
+     "nombre": "Enseñanza de los Estudios Sociales y Educación Cívica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY489",
+     "nombre": "Innovaciones Didácticas en Estudios Soc (colegiado)",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "HIG442",
+     "nombre": "Historia Antigua",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIG445",
+     "nombre": "Historia Antigua de las Sociedades Americanas",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIJ400",
+     "nombre": "Teoría Social",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GEY415",
+     "nombre": "Cartografía y Tecnologías de Información Geográfica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY494",
+     "nombre": "Educación para la Diversidad, la Inclusión y la Cohesión Social",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY486",
+     "nombre": "Identidad Profesional y Ejercicio de la Docencia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo II",
+   "cursos": [
+    {
+     "sigla": "HIG443",
+     "nombre": "Historia Medieval",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIG446",
+     "nombre": "Historia de América Latina y el Caribe I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIG449",
+     "nombre": "Historia de Costa Rica en Perspectiva Centroam I",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GEK411",
+     "nombre": "Geografía Ambiental Curriculum y Planeamiento para la Mediación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY490",
+     "nombre": "Pedagógica en la Enseñanza de los Estudios Sociales y la Educación Cívica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY491",
+     "nombre": "Evaluación de los Aprendizajes para la Enseñanza de los Estudios Sociales y la Educación Cívica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo I",
+   "cursos": [
+    {
+     "sigla": "HIG444",
+     "nombre": "Historia Moderna",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIG447",
+     "nombre": "Historia de América Latina y el Caribe II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIG450",
+     "nombre": "Historia de Costa Rica en Perspectiva Centroam II",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GEK407",
+     "nombre": "Análisis Regional y Geopolítica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY493",
+     "nombre": "Mediación Pedagógica en la Enseñanza de los Estudios Sociales y Educación Cívica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIG436",
+     "nombre": "Análisis del Relato y Crítica Conceptual",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel III, ciclo II",
+   "cursos": [
+    {
+     "sigla": "HIG440",
+     "nombre": "Historia Contemporánea",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIG448",
+     "nombre": "Historia de América Latina y el Caribe III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIG451",
+     "nombre": "Historia de Costa Rica en Perspectiva Centroam III",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GEK408",
+     "nombre": "Globalización y Sociedad Contemporánea Investigación Educativa en el Contexto de la",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY492",
+     "nombre": "Enseñanza y Aprendizaje de los Estudios Sociales y la Educación Cívica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIJ407",
+     "nombre": "Estado, Sociedad y Ciudadanía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo I",
+   "cursos": [
+    {
+     "sigla": "HIG452",
+     "nombre": "Historia de Costa Rica en Perspectiva Centroam IV",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ECY420",
+     "nombre": "Historia y Pensamiento Económico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "GEK410",
+     "nombre": "Territorio y Ciudadanía (colegiado)",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DEY495",
+     "nombre": "Desafíos de la Práctica Docente para la Enseñanza de los Estudios Sociales y la Educación Cívica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo I Educología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel IV, ciclo II",
+   "cursos": [
+    {
+     "sigla": "HIG453",
+     "nombre": "Seminario de Centroamérica Contemporánea en Perspectiva Histórica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIG439",
+     "nombre": "Participación para la Ciudadanía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "HIJ409",
+     "nombre": "Seminario Debates Educativos para la Construcción de Ciudadanía (colegiado)",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo II Geografía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo III Historia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "licenciatura-en-la-ensenanza-de-los-estudios-sociales-y-la-educacion-civica",
+   "nombre": "Licenciatura en la Enseñanza de los Estudios Sociales y la Educación Cívica",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "Nivel V, ciclo I",
+     "cursos": [
+      {
+       "sigla": "HIL500",
+       "nombre": "Perspectivas Pedagógicas Latinoamericanas en la Enseñanza de los Estudios Sociales y Educación Cívica",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "HIL501",
+       "nombre": "Investigación Socioeducativa Aplicada a los Estudios Sociales y Educación Cívica",
+       "creditos": 5,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "HIL508",
+       "nombre": "Didáctica de las Ciencias Sociales: teoría e investigación",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel V, ciclo II",
+     "cursos": [
+      {
+       "sigla": "HIL502",
+       "nombre": "Tendencias Epistemológicas de los Estudios Sociales",
+       "creditos": 4,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "HIL503",
+       "nombre": "Retos de la Ciudadanía en el Contexto Actual",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "HIL504",
+       "nombre": "Gestión de Proyectos de Investigación en la Enseñanza de los Estudios Sociales y Educación Cívica I",
+       "creditos": 5,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel VI, ciclo I",
+     "cursos": [
+      {
+       "sigla": "HIL509",
+       "nombre": "Seminario de debates interdisciplinarios para Estudios Sociales y Educación Cívica",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "HIL506",
+       "nombre": "Gestión de Proyectos de Investigación en la Enseñanza de los Estudios Sociales y Educación Cívica II",
+       "creditos": 5,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo V",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    },
+    {
+     "nombre": "Nivel VI, ciclo II",
+     "cursos": [
+      {
+       "sigla": "HIL510",
+       "nombre": "Trabajo Final de Graduación",
+       "creditos": 0,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ],
+   "optativos": [],
+   "fuente": "https://documentos.una.ac.cr/handle/unadocs/13595",
+   "pdf": null,
+   "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13595/EC%20LIC%20ESTUDIOS%20SOCIALES.pdf?sequence=6&isAllowed=y"
+  }
+ ],
+ "enfasisPorDefecto": {},
+ "huella": "a3b370ac14e6"
+}

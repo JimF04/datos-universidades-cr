@@ -1,0 +1,279 @@
+{
+ "id": "404",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Computación",
+ "codigo": "404",
+ "nombre": "Plan 404 · DIPLOMADO EN COMPUTACION 1993-1999",
+ "grado": "Diplomado",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AE4208",
+     "nombre": "Desarrollo de emprendedores",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA1001",
+     "nombre": "Fundamentos de computación",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA1107",
+     "nombre": "Programación 1",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CA2102",
+     "nombre": "Programación 2",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA1001"
+      ],
+      [
+       "CA1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA2105",
+     "nombre": "Estructura de datos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1105",
+     "nombre": "Comunicación ii",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CA1500",
+     "nombre": "Estructuras discretas",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA3106",
+     "nombre": "Organización de archivos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2102"
+      ],
+      [
+       "CA2105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CA2501",
+     "nombre": "Lógica y semántica formal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CA1500"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA3404",
+     "nombre": "Arquitectura 1",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "CA3106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1101"
+      ]
+     ],
+     "correquisitos": [
+      "CI1105"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CA3104",
+     "nombre": "Metodología de la programación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2105"
+      ],
+      [
+       "CA2501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA4403",
+     "nombre": "Arquitectura 2",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA3404"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1115",
+     "nombre": "Cálculo para computación",
+     "creditos": 5,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CA4108",
+     "nombre": "Lenguajes de programación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA2102"
+      ],
+      [
+       "CA3104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA4303",
+     "nombre": "Bases de datos 1",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CA3106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2115",
+     "nombre": "Análisis combinatorio",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "CA1500"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,1459 @@
+{
+ "id": "administracion-aduanera-y-comercio-exterior",
+ "universidad": "UCR",
+ "carrera": "Administración Aduanera y Comercio Exterior",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Diplomado y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Economicas/Administracion_Aduanera/330212-1.pdf",
+ "pdf": "administracion-aduanera-y-comercio-exterior.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Sociales/Ciencias_Economicas/Administracion_Aduanera/330212-1.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XE0156",
+     "nombre": "Introducción a la economía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FL2075",
+     "nombre": "Técnicas de expresión escrita y oral",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0240",
+     "nombre": "Introducción al estado, sociedad, comercio y aduanas",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0243",
+     "nombre": "Métodos y técnicas de investigación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "FL0275"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1021",
+     "nombre": "Cálculo para ciencias económicas i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0201",
+     "nombre": "Economía internacional",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "XE0156"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0241",
+     "nombre": "Introducción al derecho aduanero",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0240",
+       "XP0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0242",
+     "nombre": "Merceología y clasificación i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0240",
+       "XP0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0301",
+     "nombre": "Aspectos legales del procedimiento administrativo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0241"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP",
+     "nombre": "0244 merceología y clasificación ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0242",
+       "XP0213"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0246",
+     "nombre": "Teoría de las organizaciones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0247",
+     "nombre": "Comercio multilateral y regional i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0240",
+       "XP0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LM0348",
+     "nombre": "Inglés para administración y comercio i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0527",
+     "nombre": "Derecho aduanero",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0248",
+     "nombre": "Merceología y clasificación iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0244",
+       "XP0233"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0249",
+     "nombre": "Comercio multilateral y regional ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0247",
+       "XP0302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0250",
+     "nombre": "Planificación estratégica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0246",
+       "XP1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "XP0252",
+     "nombre": "Merceología y clasificación iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0248",
+       "XP0333"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0253",
+     "nombre": "Arancel y barreras no arancelarias",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0248",
+       "XP0333"
+      ]
+     ],
+     "correquisitos": [
+      "XP0252",
+      "XP0105"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0502",
+     "nombre": "Regímenes aduaneros y sus procedimientos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0527"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0503",
+     "nombre": "Valoración aduanera de mercancías i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0527"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0245",
+     "nombre": "Contabilidad para comercio internacional",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "XP0251",
+     "nombre": "Finanzas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0245",
+       "MA0230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0254",
+     "nombre": "Mercadeo estratégico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0250",
+       "XP4016"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0255",
+     "nombre": "Normas de origen",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0253",
+       "XP0501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0602",
+     "nombre": "Regímenes aduaneros y sus procedimientos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0603",
+     "nombre": "Valoración aduanera de mercancías ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "XP0256",
+     "nombre": "Modelos de negocios de la economía digital",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0801",
+       "XP0254"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0257",
+     "nombre": "Introducción a la logística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0602"
+      ],
+      [
+       "XP0603"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0258",
+     "nombre": "Acceso a mercados en los tratados comerciales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0601",
+       "XP0255"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0259",
+     "nombre": "Control y fiscalización aduanera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0602"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0260",
+     "nombre": "Taller práctico",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "XP0253"
+      ],
+      [
+       "XP0255",
+       "XP0601"
+      ],
+      [
+       "XP0603"
+      ],
+      [
+       "XP0252",
+       "XP0105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "XP0261",
+     "nombre": "Facilitación del comercio",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0259",
+       "XP0803"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0262",
+     "nombre": "Administración de tratados y sus mejores prácticas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0258",
+       "XP0560"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0263",
+     "nombre": "Comercio de servicios i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0258",
+       "XP0560"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0264",
+     "nombre": "Formulación de proyectos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XP0256",
+       "XP0804"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XP0265",
+     "nombre": "Taller de tics con énfasis en pedimentación",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "XP0260",
+       "XP0702"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "opcionesEnfasis": [
+  {
+   "id": "comercio-internacional",
+   "nombre": "Énfasis en comercio internacional",
+   "grupo": "continuacion",
+   "grado": "Diplomado",
+   "niveles": [
+    {
+     "nombre": "IX ciclo",
+     "cursos": [
+      {
+       "sigla": "XP0266",
+       "nombre": "Comercio de mercancías",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0263",
+         "XP0563"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0267",
+       "nombre": "Comercio de servicios ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0263",
+         "XP0563"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0268",
+       "nombre": "Solución de controversias",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0262",
+         "XP0574"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0269",
+       "nombre": "Atracción de inversión extranjera directa",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0263",
+         "XP0563"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0312",
+       "nombre": "Seminario de investigación",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "X ciclo",
+     "cursos": [
+      {
+       "sigla": "XP0270",
+       "nombre": "Defensa comercial",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0266",
+         "XP0562"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0271",
+       "nombre": "Propiedad intelectual",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0267"
+        ],
+        [
+         "XP0269"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0272",
+       "nombre": "Reglas de origen y sus procedimientos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0601"
+        ],
+        [
+         "XP0266",
+         "XP0562"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0273",
+       "nombre": "Negociación de tratados y técnicas de negociación",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0266",
+         "XP0562"
+        ],
+        [
+         "XP0267"
+        ],
+        [
+         "XP0268"
+        ],
+        [
+         "XP0269"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": []
+  },
+  {
+   "id": "gestion-aduanera",
+   "nombre": "Énfasis en gestión aduanera",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "IX ciclo",
+     "cursos": [
+      {
+       "sigla": "XP0313",
+       "nombre": "Análisis de datos para comercio internacional",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0201"
+        ],
+        [
+         "XP0258",
+         "XP0560"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0314",
+       "nombre": "Sistemas de información aduanera",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0265",
+         "XP0104"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0315",
+       "nombre": "Regímenes aduaneros y sus procedimientos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0602"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0316",
+       "nombre": "Derecho aduanero especializado",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0104"
+        ],
+        [
+         "XP0527"
+        ],
+        [
+         "XP0602"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0312",
+       "nombre": "Seminario de investigación",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "X ciclo",
+     "cursos": [
+      {
+       "sigla": "XP0317",
+       "nombre": "Gestión e inteligencia del riesgo aduanero",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0803"
+        ],
+        [
+         "XP0313"
+        ],
+        [
+         "XP0314"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0318",
+       "nombre": "Política aduanera y gestión tributaria",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0702"
+        ],
+        [
+         "XP0259",
+         "XP0803"
+        ],
+        [
+         "XP0314"
+        ],
+        [
+         "XP0315"
+        ],
+        [
+         "XP0316"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0319",
+       "nombre": "Gerencia aduanera",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0901"
+        ],
+        [
+         "XP0259",
+         "XP0803"
+        ],
+        [
+         "XP0314"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0272",
+       "nombre": "Reglas de origen y sus procedimientos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0601"
+        ],
+        [
+         "XP0266",
+         "XP0562"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo/2 - t",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": [
+    {
+     "nombre": "Lista de cursos optativos",
+     "cursos": [
+      {
+       "sigla": "XP0290",
+       "nombre": "Construcción e interpretación de indicadores de gestión",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0250"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0291",
+       "nombre": "Economía de la innovación",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0250"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0292",
+       "nombre": "Economía política internacional",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0249"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0293",
+       "nombre": "Elementos esenciales en los negocios internacionales",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0254"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0294",
+       "nombre": "Emprendimiento social",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0254"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0295",
+       "nombre": "Estudios de mercado",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0254"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0296",
+       "nombre": "Financiamiento y banca internacional",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0251"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0297",
+       "nombre": "Haciendo negocios con asia",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0254"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0298",
+       "nombre": "Haciendo negocios con oriente medio y áfrica",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0254"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0299",
+       "nombre": "Haciendo negocios con la unión europea",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0254"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0303",
+       "nombre": "Interpretando datos estadísticos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0243"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0304",
+       "nombre": "Logística inversa y medio ambiente",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0257",
+         "XP0701"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0305",
+       "nombre": "Manejo de bases de datos",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0306",
+       "nombre": "Oma - tendencias y actualidad",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0259"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0307",
+       "nombre": "Omc - tendencias y actualidad",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0249"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0308",
+       "nombre": "Pasantía profesional",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0260"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0309",
+       "nombre": "Presentando licitaciones internacionales",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0310",
+       "nombre": "Técnicas de búsqueda de empleo y de selección",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0311",
+       "nombre": "Toma de decisiones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0250"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "LM0349",
+       "nombre": "Inglés para administración y comercio ii",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "LM0348"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "logistica-y-cadena-de-abastecimiento",
+   "nombre": "Énfasis en logística y cadena de abastecimiento",
+   "grupo": "continuacion",
+   "grado": "Licenciatura",
+   "niveles": [
+    {
+     "nombre": "IX ciclo",
+     "cursos": [
+      {
+       "sigla": "XP0274",
+       "nombre": "Gestión de la cadena de abastecimiento",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0257",
+         "XP0701"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0275",
+       "nombre": "Compraventa internacional y medios de pagos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0257",
+         "XP0701"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0276",
+       "nombre": "Sistema de redes de transporte",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0257",
+         "XP0701"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0277",
+       "nombre": "Gestión de la calidad en logística",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0257",
+         "XP0701"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0312",
+       "nombre": "Seminario de investigación",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0282",
+       "nombre": "Mercadeo internacional",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP3005"
+        ],
+        [
+         "XP0254",
+         "XP0801"
+        ],
+        [
+         "XP0264",
+         "XP0901"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0283",
+       "nombre": "Gestión y procesos de las organizaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP3005"
+        ],
+        [
+         "XP0254",
+         "XP0801"
+        ],
+        [
+         "XP0264",
+         "XP0901"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0284",
+       "nombre": "Evaluación de proyectos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP3005"
+        ],
+        [
+         "XP0254",
+         "XP0801"
+        ],
+        [
+         "XP0264",
+         "XP0901"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0285",
+       "nombre": "Gestión de la financiación de operaciones",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP3005"
+        ],
+        [
+         "XP0254",
+         "XP0801"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0312",
+       "nombre": "Seminario de investigación",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      }
+     ]
+    },
+    {
+     "nombre": "X ciclo",
+     "cursos": [
+      {
+       "sigla": "XP0278",
+       "nombre": "Gestión estratégica de compras",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0274"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0279",
+       "nombre": "Tecnologías de la informacón en logística",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0274"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0280",
+       "nombre": "Gestión de inventarios y almacenes",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0275"
+        ],
+        [
+         "XP0276"
+        ],
+        [
+         "XP0277"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0281",
+       "nombre": "Taller de logística y cadena de abastecimiento",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0275"
+        ],
+        [
+         "XP0276"
+        ],
+        [
+         "XP0277"
+        ]
+       ],
+       "correquisitos": [
+        "XP0278",
+        "XP0279",
+        "XP0280"
+       ],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo/2 - gestión de organizaciones de",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      },
+      {
+       "sigla": "XP0286",
+       "nombre": "Gestión de riesgos operativos y financieros",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0285"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0287",
+       "nombre": "Gestión de servicios",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0282"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0288",
+       "nombre": "Etiqueta, protocolo y cultura de",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0285"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "XP0289",
+       "nombre": "Liderazgo y gestión efectiva de equipos",
+       "creditos": 3,
+       "requisitos": [
+        [
+         "XP0283"
+        ]
+       ],
+       "correquisitos": [],
+       "tipo": "obligatorio"
+      },
+      {
+       "sigla": "OPT",
+       "nombre": "Optativo",
+       "creditos": 3,
+       "requisitos": [],
+       "correquisitos": [],
+       "tipo": "optativo",
+       "espacio": true
+      }
+     ]
+    }
+   ],
+   "optativos": []
+  }
+ ],
+ "enfasisPorDefecto": {},
+ "huella": "f60d761dc9b5"
+}

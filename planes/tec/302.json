@@ -1,0 +1,624 @@
+{
+ "id": "302",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Agronomía",
+ "codigo": "302",
+ "nombre": "Plan 302 · BACHILLERATO UNIVERSITARIO 1980-1983",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AG1000",
+     "nombre": "Práctica de campo i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1101",
+     "nombre": "Matemática general",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1209",
+     "nombre": "Química general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1210",
+     "nombre": "Laboratorio de química general",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AG2000",
+     "nombre": "Práctica de campo ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AG1000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI2403",
+     "nombre": "Botánica",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2113",
+     "nombre": "Geometría",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2210",
+     "nombre": "Química orgánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1209"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU2212",
+     "nombre": "Laboratorio química orgánica",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AG3111",
+     "nombre": "Zootecnia general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG2000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3112",
+     "nombre": "Anatomía y fisiología animal",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "AG3111"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3211",
+     "nombre": "Entomología económica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "BI3405"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3212",
+     "nombre": "Fisiología vegetal",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI2403"
+      ],
+      [
+       "QU2210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3213",
+     "nombre": "Edafología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1209"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG3411",
+     "nombre": "Estadística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA2113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3405",
+     "nombre": "Ecología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI2403"
+      ]
+     ],
+     "correquisitos": [
+      "AG3411"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AG4113",
+     "nombre": "Nutrición animal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AG3112"
+      ],
+      [
+       "QU2210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG4114",
+     "nombre": "Sanidad animal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AG3112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG4214",
+     "nombre": "Patología vegetal",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AG3211"
+      ],
+      [
+       "AG3212"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG4215",
+     "nombre": "Fertilizantes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG3213"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG4311",
+     "nombre": "Taller en la granja",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "BI3408",
+     "nombre": "Laboratorio de genética",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AG5115",
+     "nombre": "Mejoramiento animal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG5116",
+     "nombre": "Avicultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG4113"
+      ],
+      [
+       "AG4114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG5117",
+     "nombre": "Bovinos de leche",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG5216",
+     "nombre": "Fruticultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG4214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG5217",
+     "nombre": "Fitomejoramiento",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG5218",
+     "nombre": "Cultivos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AG4214"
+      ],
+      [
+       "AG4215"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG5312",
+     "nombre": "Maquinaria agrícola",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AG4311"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG6412",
+     "nombre": "Economía agrícola",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AG6118",
+     "nombre": "Ganado menor",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG5117"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG6119",
+     "nombre": "Porcinos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG4113"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG6120",
+     "nombre": "Agrostología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG6219",
+     "nombre": "Tecnología y conservación de suelos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG3213"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG6220",
+     "nombre": "Apicultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG3211"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG6221",
+     "nombre": "Cultivos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AG4215"
+      ],
+      [
+       "AG5312"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3102",
+     "nombre": "Sociología rural",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AG7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AG5117"
+      ],
+      [
+       "AG6220"
+      ],
+      [
+       "AG6221"
+      ],
+      [
+       "AG6412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AG8121",
+     "nombre": "Bovinos de carne",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG5117"
+      ],
+      [
+       "AG6120"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG8122",
+     "nombre": "Tecnología de carne",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG3111"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG8123",
+     "nombre": "Tecnología de leche",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG6120"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG8222",
+     "nombre": "Cultivos iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG5218"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG8223",
+     "nombre": "Olericultura",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG6221"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG8413",
+     "nombre": "Administración de empresas agropecuarias",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AG6412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AG8514",
+     "nombre": "Topografía",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS6308",
+     "nombre": "Derecho agrario",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,184 @@
+{
+ "id": "1560",
+ "universidad": "TEC",
+ "carrera": "Educación Técnica",
+ "codigo": "1560",
+ "nombre": "Plan 1560 · LICENCIATURA EN EDUCACION TECNICA",
+ "grado": "Licenciatura",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "LE1101",
+     "nombre": "Teoría de la educación i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "LE1102",
+     "nombre": "Teoría de la educación ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LE1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "LE1103",
+     "nombre": "Didáctica de la ciencia y tecnología",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "LE1104",
+     "nombre": "Psicología educativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "LE1105",
+     "nombre": "Estrategias de enseñanza y aprendizaje",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "LE1103"
+      ],
+      [
+       "LE1104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "LE1106",
+     "nombre": "Planeamiento educativo",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LE1103"
+      ],
+      [
+       "LE1105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "LE1201",
+     "nombre": "Evaluación de los aprendizajes",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LE1105"
+      ],
+      [
+       "LE1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "LE1202",
+     "nombre": "Desarrollo curricular",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "LE1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "LE1203",
+     "nombre": "Práctica docente",
+     "creditos": 7,
+     "requisitos": [
+      [
+       "LE1101"
+      ],
+      [
+       "LE1102"
+      ],
+      [
+       "LE1103"
+      ],
+      [
+       "LE1104"
+      ],
+      [
+       "LE1105"
+      ],
+      [
+       "LE1106"
+      ],
+      [
+       "LE1201"
+      ],
+      [
+       "LE1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

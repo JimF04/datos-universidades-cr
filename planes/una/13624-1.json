@@ -1,0 +1,103 @@
+{
+ "id": "13624-1",
+ "universidad": "UNA",
+ "carrera": "Lingüística Aplicada con énfasis en Francés",
+ "nombre": "Licenciatura en Lingüística Aplicada con Énfasis en Francés",
+ "codigo": "LI-LINGFR 201910",
+ "grado": "Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13624",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13624/Lic.%20Lingu%cc%88i%cc%81stica%20aplicada%20con%20e%cc%81nfasis%20en%20France%cc%81s.pdf?sequence=1&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "LLJ503",
+     "nombre": "Seminario de Adquisición de Lengua Extranjera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LLJ508",
+     "nombre": "Francés Lengua Extranjera",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LLJ509",
+     "nombre": "Seminario de Investigación I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "LLJ510",
+     "nombre": "Francés de Especialidad y sobre Objetivos Específicos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LLJ511",
+     "nombre": "Literatura y Cultura en Clase de Lengua",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LLJ512",
+     "nombre": "Seminario de Investigación II",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel II, ciclo I",
+   "cursos": [
+    {
+     "sigla": "LLJ501",
+     "nombre": "Lingüística del Discurso",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LLJ506",
+     "nombre": "Evaluación en Francés Lengua Extranjera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "LLJ513",
+     "nombre": "Seminario de Investigación III",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "ca8b1c3f229d"
+}

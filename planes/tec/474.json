@@ -1,0 +1,217 @@
+{
+ "id": "474",
+ "universidad": "TEC",
+ "carrera": "Maestría Ciberseguridad",
+ "codigo": "474",
+ "nombre": "Plan 474 · MAESTRIA EN CIBERSEGURIDAD CON ENFASIS EN SEGURIDAD DEL SOFTWARE",
+ "grado": "Maestría",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "MC1001",
+     "nombre": "Análisis de datos en ciberseguridad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MC1002"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1002",
+     "nombre": "Taller de investigación práctica aplicada",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "MC1003",
+     "nombre": "Seguridad y criptografía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1004",
+     "nombre": "Investigación práctica aplicada i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "MC1005",
+     "nombre": "Principios de seguridad en sistemas operativos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "MC1006",
+     "nombre": "Políticas y gobernanza de ciberseguridad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1007",
+     "nombre": "Investigación práctica aplicada ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC1004"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "MC1008",
+     "nombre": "Tópicos electivos en tendencia",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "MC1301",
+     "nombre": "Ipa avanzada i en seguridad del software",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1007"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2001",
+     "nombre": "Tópicos electivos profesionalizantes i seguridad del software",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "MC1302",
+     "nombre": "Ipa avanzada ii en seguridad del software",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2002",
+     "nombre": "Tópicos electivos profesionalizantes ii seguridad del software",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "MC1303",
+     "nombre": "Ipa avanzada iii en seguridad del software",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2003",
+     "nombre": "Tópicos electivos profesionalizantes iii seguridad del software",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "MC1304",
+     "nombre": "Presentación de proyecto de ipa avanzada en seguridad del software",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MC1303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2004",
+     "nombre": "Tópicos electivos profesionalizantes iv seguridad del software",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

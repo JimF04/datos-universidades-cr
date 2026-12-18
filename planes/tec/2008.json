@@ -1,0 +1,254 @@
+{
+ "id": "2008",
+ "universidad": "TEC",
+ "carrera": "Gerencia de Proyectos",
+ "codigo": "2008",
+ "nombre": "Plan 2008 · MAESTRIA PROFESIONAL EN GERENCIA DE PROYECTOS CON ENFASIS EN TECNOLOGIA DE INFORMACIÓN",
+ "grado": "Maestría",
+ "modalidad": "Bimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Bimestre 1",
+   "cursos": [
+    {
+     "sigla": "GP0101",
+     "nombre": "Contabilidad gerencial para proyectos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 2",
+   "cursos": [
+    {
+     "sigla": "GP1201",
+     "nombre": "Formulación y evaluación de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 3",
+   "cursos": [
+    {
+     "sigla": "GP1202",
+     "nombre": "Administración de proyectos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP1201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 4",
+   "cursos": [
+    {
+     "sigla": "GP1203",
+     "nombre": "Administración de proyectos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP1202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 5",
+   "cursos": [
+    {
+     "sigla": "GP1303",
+     "nombre": "Herramientas para la administración de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP1203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 6",
+   "cursos": [
+    {
+     "sigla": "GP1301",
+     "nombre": "Habilidades gerenciales para proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP1303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 7",
+   "cursos": [
+    {
+     "sigla": "GP2402",
+     "nombre": "Finanzas para proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 8",
+   "cursos": [
+    {
+     "sigla": "GP2403",
+     "nombre": "Gerencia de calidad en proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP2402"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 9",
+   "cursos": [
+    {
+     "sigla": "GP2481",
+     "nombre": "Gerencia de riesgos en proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP2403"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 10",
+   "cursos": [
+    {
+     "sigla": "GP2501",
+     "nombre": "Proyectos y estrategia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP2481"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 11",
+   "cursos": [
+    {
+     "sigla": "GP2503",
+     "nombre": "Oficina de proyectos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "GP2501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 12",
+   "cursos": [
+    {
+     "sigla": "GP2513",
+     "nombre": "Electiva i énfasis en proyectos de tecnologías de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 13",
+   "cursos": [
+    {
+     "sigla": "GP2514",
+     "nombre": "Electiva ii énfasis en proyectos de tecnologías de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 14",
+   "cursos": [
+    {
+     "sigla": "GP3904",
+     "nombre": "Seminario de investigación i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Bimestre 15",
+   "cursos": [
+    {
+     "sigla": "GP3905",
+     "nombre": "Seminario de investigación ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "GP3904"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,491 @@
+{
+ "id": "1000",
+ "universidad": "TEC",
+ "carrera": "Ingeniería Agrícola",
+ "codigo": "1000",
+ "nombre": "Plan 1000 · INGENIERIA AGRICOLA",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1101",
+     "nombre": "Taller básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "IA2101",
+     "nombre": "Edafología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "IA2102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA2102",
+     "nombre": "Laboratorio de edafología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "IA2101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA2201",
+     "nombre": "Dibujo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AA4106",
+     "nombre": "Métodos estadísticos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CA9120",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CO3204",
+     "nombre": "Topografía i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA2201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA3103",
+     "nombre": "Sistemas técnicas producción agrícola i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CO4306",
+     "nombre": "Topografía ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "CO3204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4104",
+     "nombre": "Sistemas técnicas producción agrícola ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4202",
+     "nombre": "Hidrología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4203",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA4204",
+     "nombre": "Hidráulica i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "CS3102",
+     "nombre": "Sociología rural",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3304",
+     "nombre": "Legislación agrícola",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5105",
+     "nombre": "Relación suelo-agua-planta",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA2101"
+      ],
+      [
+       "IA4202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5205",
+     "nombre": "Hidráulica ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA4204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA5206",
+     "nombre": "Resistencia de materiales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA4203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI5130",
+     "nombre": "Termodinámica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI6210",
+     "nombre": "Electricidad",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CO5209",
+     "nombre": "Construcción de obras rurales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA5206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA6301",
+     "nombre": "Conservación de suelos y aguas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CO4306"
+      ],
+      [
+       "IA5105"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA6302",
+     "nombre": "Riego",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA5105"
+      ],
+      [
+       "IA5205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA6401",
+     "nombre": "Tractores agrícolas",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI5130"
+      ]
+     ],
+     "correquisitos": [
+      "MI5125"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI5125",
+     "nombre": "Fundamentos de diseño de máquinas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IA2201"
+      ],
+      [
+       "IA5206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "IA7002",
+     "nombre": "Seminario de ingeniería agrícola",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CO5209"
+      ],
+      [
+       "IA6301"
+      ],
+      [
+       "IA6302"
+      ],
+      [
+       "IA6401"
+      ],
+      [
+       "MI5125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA7003",
+     "nombre": "Práctica de especialidad",
+     "creditos": 8,
+     "requisitos": [
+      [
+       "CO5209"
+      ],
+      [
+       "IA6301"
+      ],
+      [
+       "IA6302"
+      ],
+      [
+       "IA6401"
+      ],
+      [
+       "MI5125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AA9301",
+     "nombre": "Análisis económico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA8303",
+     "nombre": "Operación y mantenimiento de sistemas de riego",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "IA8304"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA8304",
+     "nombre": "Drenaje",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA4202"
+      ],
+      [
+       "IA5205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA8402",
+     "nombre": "Mecanización agrícola",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA6401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI8211",
+     "nombre": "Electrificación rural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI6210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

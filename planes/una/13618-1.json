@@ -1,0 +1,188 @@
+{
+ "id": "13618-1",
+ "universidad": "UNA",
+ "carrera": "Deporte",
+ "nombre": "Licenciatura en Ciencias del Deporte con Énfasis en Salud",
+ "codigo": "LI-DEPORT 2016-10",
+ "grado": "Licenciatura",
+ "sede": "",
+ "enfasis": null,
+ "fuente": "https://documentos.una.ac.cr/handle/unadocs/13618",
+ "pdfOficial": "https://documentos.una.ac.cr/bitstream/handle/unadocs/13618/Licenciatura%20en%20Ciencias%20del%20Deporte.pdf?sequence=3&isAllowed=y",
+ "niveles": [
+  {
+   "nombre": "Nivel I, ciclo I",
+   "cursos": [
+    {
+     "sigla": "CDJ533",
+     "nombre": "Prescripción Clínica del Ejercicio Físico I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ534",
+     "nombre": "Bases Metodológicas de Intervenciones Psicosociales en Salud Física",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ535",
+     "nombre": "Planificación de Proyectos en Salud",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ528",
+     "nombre": "Estadística Inferencial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ536",
+     "nombre": "Taller de Graduación I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ500",
+     "nombre": "Teoría y Sistemas de Entrenamiento Planificación, Programación y",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ504",
+     "nombre": "Periodización del Entrenamiento Deportivo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ501",
+     "nombre": "Psicosociología del Rendimiento Deportivo",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ528",
+     "nombre": "Estadística Inferencial",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ536",
+     "nombre": "Taller de Graduación I",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Nivel I, ciclo II",
+   "cursos": [
+    {
+     "sigla": "CDJ537",
+     "nombre": "Prescripción Clínica del Ejercicio Físico II",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ538",
+     "nombre": "Actividad física en la niñez y adolescencia Entrenamiento en eventos individuales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ550",
+     "nombre": "de resistencia para la salud (práctica clínica)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ539",
+     "nombre": "Taller de Graduación II",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo SALUD la persona docente",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "CDJ502",
+     "nombre": "Nutrición del Deportista de Rendimiento",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ505",
+     "nombre": "Estrategia y Táctica Aplicada al Rendimiento Deportivo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ506",
+     "nombre": "Rendimiento Deportivo",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CDJ539",
+     "nombre": "Taller de Graduación II",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo RENDIMIENTO DEPORTIVO la persona docente LICENCIATURA EN CIENCIAS DEL DEPORTE CON ÉNFASIS LI-DEPORT 2016-10 la persona docente",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [],
+ "huella": "ea6eb0d6928a"
+}

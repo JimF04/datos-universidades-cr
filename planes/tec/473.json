@@ -1,0 +1,211 @@
+{
+ "id": "473",
+ "universidad": "TEC",
+ "carrera": "Maestría en Computación",
+ "codigo": "473",
+ "nombre": "Plan 473 · MAESTRIA EN GERENCIA DE TECNOLOGIAS DE LA INFORMACION",
+ "grado": "Maestría",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "MC1101",
+     "nombre": "Sistemas estratégicos empresariales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1102",
+     "nombre": "Investigación práctica aplicada sistemas estratégicos empresariales",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1103",
+     "nombre": "Gerencia de tecnología de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1104",
+     "nombre": "Investigación práctica aplicada gerencia de tecnologías de información",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC1103"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "MC1201",
+     "nombre": "Administración financiera de tecnologías de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1202",
+     "nombre": "Investigación práctica aplicada administración financiera de tecnología de información",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC1201"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1203",
+     "nombre": "Administración y estrategia de proyectos i",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1204",
+     "nombre": "Investigación práctica aplicada administración y estrategia de proyectos i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC1203"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC1205",
+     "nombre": "Electiva i gerencia de tecnologías de la información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "MC2301",
+     "nombre": "Planificación estratégica de tecnologías de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2302",
+     "nombre": "Investigación práctica aplicada planificación estratégica de tecnologías de información",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC2301"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2303",
+     "nombre": "Administración y estrategia de proyectos ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MC1203"
+      ],
+      [
+       "MC1204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2304",
+     "nombre": "Investigación práctica aplicada administración y estrategia de proyectos ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC2303"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2305",
+     "nombre": "Electiva ii gerencia de tecnologías de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "MC2401",
+     "nombre": "Administración de servicios de tecnología de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2402",
+     "nombre": "Investigación práctica aplicada administración de servicios de tecnología de información",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC2401"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2403",
+     "nombre": "Gestión del riesgo en tecnología de información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2404",
+     "nombre": "Investigación práctica aplicada gestión del riesgo en tecnología de información",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [
+      "MC2403"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MC2405",
+     "nombre": "Electiva iii gerencia tecnologías de la información",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

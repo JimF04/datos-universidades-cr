@@ -1,0 +1,319 @@
+{
+ "id": "805",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Electrónica",
+ "codigo": "805",
+ "nombre": "Plan 805 · DIPLOMADO EN ELECTRONICA",
+ "grado": "Diplomado",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "EL1301",
+     "nombre": "Electricidad",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1104",
+     "nombre": "Física",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [
+      "MA1107"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1125",
+     "nombre": "Introducción a la computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1107",
+     "nombre": "Matemática i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1404",
+     "nombre": "Documentación técnica",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1404",
+     "nombre": "Seminario de ciencia tecnología y desarrollo en la globalización",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL1302",
+     "nombre": "Microelectrónica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1903",
+     "nombre": "Química",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SO1403",
+     "nombre": "Seguridad ocupacional",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "AE1203",
+     "nombre": "Formación profesional",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1221",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL1303",
+     "nombre": "Electromecánica",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL1301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL1304",
+     "nombre": "Electrónica digital",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "EL1302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI1906",
+     "nombre": "Control estadístico de procesos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "CI1222",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1221"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2305",
+     "nombre": "Hidroneumática",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL1303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI2302",
+     "nombre": "Física para semiconductores",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA2108",
+     "nombre": "Matemática ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1107"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "CI1223",
+     "nombre": "Inglés iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1222"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2306",
+     "nombre": "Vacío",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC1125"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2307",
+     "nombre": "Manufactura de semiconductores i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI2302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2308",
+     "nombre": "Automatización",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL2305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "EL2309",
+     "nombre": "Manufactura de semiconductores ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA2108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2310",
+     "nombre": "Electrónica de potencia",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL1304"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "EL2311",
+     "nombre": "Robótica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "EL2308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI2204",
+     "nombre": "Tecnología de la producción",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "PI1906"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

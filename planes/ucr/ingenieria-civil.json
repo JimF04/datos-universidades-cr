@@ -1,0 +1,1371 @@
+{
+ "id": "ingenieria-civil",
+ "universidad": "UCR",
+ "carrera": "Ingeniería Civil",
+ "nombre": "Plan 02",
+ "codigo": "420101-02",
+ "grado": "Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ingenieria/Civil/420101-2.pdf",
+ "pdf": "ingenieria-civil.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ingenieria/Civil/420101-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0100",
+     "nombre": "Introducción a la ingeniería",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1002",
+     "nombre": "Cálculo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0210",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0250",
+       "MA1210",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0211"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0211",
+     "nombre": "Laboratorio de física general i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA0250",
+       "MA1210",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [
+      "FS0210",
+      "FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0102",
+     "nombre": "Química general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0103",
+     "nombre": "Laboratorio de química general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0102"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "IC0302",
+     "nombre": "Diseño gráfico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0211"
+      ],
+      [
+       "IC0101",
+       "IC0100"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1003",
+     "nombre": "Cálculo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "MA1004",
+      "MA0307"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0310",
+     "nombre": "Física general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0211"
+      ],
+      [
+       "MA2210",
+       "MA0350"
+      ],
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "FS0311"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0311",
+     "nombre": "Laboratorio de física general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0227"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "MA2210"
+      ],
+      [
+       "MA0350",
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "FS0310",
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Principios de informática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0205",
+       "MA0225",
+       "MA0230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "IC0401",
+     "nombre": "Estática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1003"
+      ],
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "T1200",
+     "nombre": "Topografía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IB0002"
+      ],
+      [
+       "FS0310"
+      ],
+      [
+       "FS0311"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0410",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0311"
+      ],
+      [
+       "MA1003",
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [
+      "FS0411"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0411",
+     "nombre": "Laboratorio de física general iii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0310",
+       "FS0327"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "MA1003",
+       "MA0450"
+      ]
+     ],
+     "correquisitos": [
+      "FS0410",
+      "FS0427"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1005",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1004",
+       "MA1004+MA1023"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0403",
+     "nombre": "Comunicación técnica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0302"
+      ],
+      [
+       "EG0125",
+       "EG0127"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "IC0501",
+     "nombre": "Mecánica del sólido i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1005"
+      ],
+      [
+       "QU0102"
+      ],
+      [
+       "QU0103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0502",
+     "nombre": "Dinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1005"
+      ],
+      [
+       "FS0410"
+      ],
+      [
+       "FS0411"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XS0217",
+     "nombre": "Probabilidades e inferencia",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0303",
+       "MA1004",
+       "MA0325"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1006",
+     "nombre": "Introducción al análisis",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1005"
+      ],
+      [
+       "CI0202",
+       "CI0112"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0507",
+     "nombre": "Sistemas de ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0403"
+      ],
+      [
+       "MA1005"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0601",
+     "nombre": "Mecánica del sólido ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0501"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0605",
+     "nombre": "Mecánica de fluidos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0502"
+      ],
+      [
+       "MA1006"
+      ],
+      [
+       "IC0516"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0604",
+     "nombre": "Materiales de construcción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0510"
+      ],
+      [
+       "IC0516"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "XE0156",
+     "nombre": "Introducción a la economía",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0606",
+     "nombre": "Estadística aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XS0217"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "IC0701",
+     "nombre": "Análisis estructural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0610"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0703",
+     "nombre": "Mecánica de suelos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC0610"
+      ],
+      [
+       "IC0604"
+      ],
+      [
+       "IC0605"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0704",
+     "nombre": "Métodos constructivos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0604"
+      ],
+      [
+       "IT0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0709",
+     "nombre": "Hidráulica general",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0605"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0711",
+     "nombre": "Transportes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0607"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0712",
+     "nombre": "Fundamentos de ingeniería ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0605"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "IC0801",
+     "nombre": "Concreto reforzado",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0701"
+      ],
+      [
+       "IC0604"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0804",
+     "nombre": "Programación y prespuestación de obra",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0704"
+      ],
+      [
+       "IC0811"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0808",
+     "nombre": "Hidrología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0709"
+      ],
+      [
+       "IC0712"
+      ],
+      [
+       "IT0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0810",
+     "nombre": "Diseño vial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0703"
+      ],
+      [
+       "IC0711"
+      ],
+      [
+       "IT0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0811",
+     "nombre": "Administración en ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "XE0156"
+      ],
+      [
+       "IC0516"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0913",
+     "nombre": "Mecánica de suelos aplicada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "IC0905",
+     "nombre": "Taller de diseño",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IC0804"
+      ],
+      [
+       "IC0808"
+      ],
+      [
+       "IC0913"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0906",
+     "nombre": "Normas y reglamentos en ingeniería civil",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "IC0804"
+      ],
+      [
+       "IC0808"
+      ],
+      [
+       "IC0809"
+      ],
+      [
+       "IC0810"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo",
+     "creditos": 12,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1006",
+     "nombre": "Análisis de impacto ambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0712"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Curso optativo",
+     "creditos": 9,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo opcional",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos de la licenciatura en ingeniería civil",
+   "cursos": [
+    {
+     "sigla": "IC0911",
+     "nombre": "Análisis estructural avanzado",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1011",
+     "nombre": "Diseño estructural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0912"
+      ],
+      [
+       "IC0951"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1012",
+     "nombre": "Diseño de estructuras de acero",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1014",
+     "nombre": "Diseño de estructuras de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1015",
+     "nombre": "Análisis y diseño estructural de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0912",
+     "nombre": "Diseño de estructuras de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1113",
+     "nombre": "Tópicos de ingeniería de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0912"
+      ],
+      [
+       "IC0951"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0951",
+     "nombre": "Conceptos básicos de la ingeniería",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0952",
+     "nombre": "Diseño de estructuras de madera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0801"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0809",
+     "nombre": "Ingeniería geotécnica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1013",
+     "nombre": "Ingeniería de cimentaciones",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0801"
+      ],
+      [
+       "IC0913"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1016",
+     "nombre": "Diseño geotécnico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0913"
+      ]
+     ],
+     "correquisitos": [
+      "IC1013"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1017",
+     "nombre": "Ingeniería geoambiental",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0703"
+      ],
+      [
+       "IC0712"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1018",
+     "nombre": "Tópicos de ingeniería geotécnica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0808"
+      ],
+      [
+       "IC0913"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Área geotecnia",
+   "cursos": [
+    {
+     "sigla": "IC0921",
+     "nombre": "Recursos hidráulicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0808"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0922",
+     "nombre": "Hidráulica avanzada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0808"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1021",
+     "nombre": "Obras hidráulicas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0801"
+      ],
+      [
+       "IC0808"
+      ],
+      [
+       "IC0913"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0914",
+     "nombre": "Hidrología avanzada",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0808"
+      ],
+      [
+       "IC0712"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0915",
+     "nombre": "Ingeniería marítima",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0808"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0917",
+     "nombre": "Sistemas de drenaje pluvial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0808"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0924",
+     "nombre": "Sistemas de tratamiento de aguas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0808"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1024",
+     "nombre": "Diseño de acueductos y",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0808"
+      ],
+      [
+       "IC0703"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1111",
+     "nombre": "Tópicos de ingeniería del ambiente",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0808"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1025",
+     "nombre": "Diseño para la gestión integral de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0808"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1026",
+     "nombre": "Construcción sostenible",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC1006"
+      ],
+      [
+       "IC0704"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0934",
+     "nombre": "Ingeniería de tránsito",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0810"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0936",
+     "nombre": "Ordenamiento territorial y",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0810"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0937",
+     "nombre": "Planificación del transporte",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0810"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0938",
+     "nombre": "Seguridad vial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0810"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1031",
+     "nombre": "Introducción al diseño de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0810"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Pavimentos",
+   "cursos": [
+    {
+     "sigla": "IC1114",
+     "nombre": "Tópicos de ingeniería de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0810"
+      ],
+      [
+       "IC0811"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1302",
+     "nombre": "Transporte público",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0810"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0904",
+     "nombre": "Planificación y gestión de",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0804"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0944",
+     "nombre": "Inspección de obras",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0804"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1041",
+     "nombre": "Administración de empresas",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0804"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC0942",
+     "nombre": "Métodos constructivos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0804"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1045",
+     "nombre": "Avalúos inmobiliarios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0804"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IC1112",
+     "nombre": "Tópicos de ingeniería en",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IC0804"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "0402caf3265d"
+}

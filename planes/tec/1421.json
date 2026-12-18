@@ -1,0 +1,107 @@
+{
+ "id": "1421",
+ "universidad": "TEC",
+ "carrera": "Maestría en Salud Ocupacional",
+ "codigo": "1421",
+ "nombre": "Plan 1421 · MAESTRIA EN SALUD OCUPACIONAL (MODALIDAD ACADEMICA)",
+ "grado": "Maestría",
+ "modalidad": "Cuatrimestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Cuatrimestre 1",
+   "cursos": [
+    {
+     "sigla": "MS1110",
+     "nombre": "Módulo i, condiciones de trabajo, salud y ambiente i",
+     "creditos": 9,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 2",
+   "cursos": [
+    {
+     "sigla": "MS1211",
+     "nombre": "Módulo ii, condiciones de trabajo, salud y ambiente ii",
+     "creditos": 9,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 3",
+   "cursos": [
+    {
+     "sigla": "MS1312",
+     "nombre": "Módulo iii, salud ocupacional en el ámbito de la salud pública",
+     "creditos": 9,
+     "requisitos": [
+      [
+       "MS1211"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 4",
+   "cursos": [
+    {
+     "sigla": "MS2421",
+     "nombre": "Módulo iv, caracterización evaluación y control agentes químicos biológicos",
+     "creditos": 12,
+     "requisitos": [
+      [
+       "MS1312"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 5",
+   "cursos": [
+    {
+     "sigla": "MS2523",
+     "nombre": "Módulo v, caracterización evaluación y control de agentes ambientales físicos",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "MS2421"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Cuatrimestre 6",
+   "cursos": [
+    {
+     "sigla": "MS2627",
+     "nombre": "Tesis",
+     "creditos": 22,
+     "requisitos": [
+      [
+       "MS2523"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

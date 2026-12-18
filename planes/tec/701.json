@@ -1,0 +1,610 @@
+{
+ "id": "701",
+ "universidad": "TEC",
+ "carrera": "Diseño Industrial",
+ "codigo": "701",
+ "nombre": "Plan 701 · DISEÑO INDUSTRIAL",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 0",
+   "cursos": [
+    {
+     "sigla": "CI0200",
+     "nombre": "Examen diagnóstico",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Inglés básico",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "BI1901",
+     "nombre": "Fundamentos de bioestructura",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1106",
+     "nombre": "Comunicación escrita",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS1502",
+     "nombre": "Introducción a la técnica ciencia y tecnología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1101",
+     "nombre": "Física general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI1201",
+     "nombre": "Laboratorio física general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "FI1101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0101",
+     "nombre": "Matemática general",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU1902",
+     "nombre": "Fundamentos de química",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "CI1107",
+     "nombre": "Comunicación oral",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI1230",
+     "nombre": "Inglés i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI0200"
+      ],
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI1212",
+     "nombre": "Fotografía",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI1501",
+     "nombre": "Fundamentos de estética",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2205",
+     "nombre": "Sistemas de estructuras",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "BI1901"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FH1000",
+     "nombre": "Centros de formación humanística",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1102",
+     "nombre": "Cálculo diferencial e integral",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA0101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CI1231",
+     "nombre": "Inglés ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1230"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2101",
+     "nombre": "Dibujo básico",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2201",
+     "nombre": "Fundamentos bidimensionales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2204",
+     "nombre": "Metodología operativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2301",
+     "nombre": "Tecnología de la madera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU1902"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FI2103",
+     "nombre": "Física general iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FI1101"
+      ],
+      [
+       "FI1201"
+      ]
+     ],
+     "correquisitos": [
+      "MA1102"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "DI2102",
+     "nombre": "Dibujo mecánico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2203",
+     "nombre": "Ergonomía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI2204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2207",
+     "nombre": "Diseño i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DI2201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2213",
+     "nombre": "Presentación en tres dimensiones",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2214",
+     "nombre": "Fundamentos tridimensionales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI2201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI2306",
+     "nombre": "Tecnología de la cerámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI2301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "DI3105",
+     "nombre": "Técnicas de presentación 1",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "DI3108"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3108",
+     "nombre": "Geometría descriptiva",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI2102"
+      ]
+     ],
+     "correquisitos": [
+      "DI3105"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3206",
+     "nombre": "Biónica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI2205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3208",
+     "nombre": "Diseño 2",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DI2203"
+      ],
+      [
+       "DI2214"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3502",
+     "nombre": "Historia del arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3139",
+     "nombre": "Innovación de procesos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI2306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "DI3104",
+     "nombre": "Perspectiva",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI3108"
+      ]
+     ],
+     "correquisitos": [
+      "DI3106"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3106",
+     "nombre": "Técnicas de presentación 2",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI3105"
+      ]
+     ],
+     "correquisitos": [
+      "DI3104"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3107",
+     "nombre": "Grafica por computadora",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI2102"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3209",
+     "nombre": "Diseño 3",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "DI3208"
+      ]
+     ],
+     "correquisitos": [
+      "DI3304"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3304",
+     "nombre": "Tecnología de plásticos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI3139"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI3504",
+     "nombre": "Historia del arte precolombino",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "DI3502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AE3411",
+     "nombre": "Mercadotecnia i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4121",
+     "nombre": "Ingeniería económica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CI1106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI4210",
+     "nombre": "Diseño 4",
+     "creditos": 5,
+     "requisitos": [
+      [
+       "DI3209"
+      ]
+     ],
+     "correquisitos": [
+      "AE4121"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI4505",
+     "nombre": "Historia del diseño industrial",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "DI3504"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "CS4106",
+     "nombre": "Análisis publicitario",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI4211",
+     "nombre": "Proyecto de graduación",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AE3411"
+      ],
+      [
+       "DI4210"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "DI4305",
+     "nombre": "Seminario diseño ambiente energía",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

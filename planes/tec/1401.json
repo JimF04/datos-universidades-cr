@@ -1,0 +1,431 @@
+{
+ "id": "1401",
+ "universidad": "TEC",
+ "carrera": "Ingeniería en Producción Industrial",
+ "codigo": "1401",
+ "nombre": "Plan 1401 · INGENIERIA EN PRODUCCION INDUSTRIAL 1979-1988",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "CI1101",
+     "nombre": "Comunicación i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI1110",
+     "nombre": "Dibujo técnico i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SO2601",
+     "nombre": "Fundamentos de seguridad e higiene ocupacional",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "CS2101",
+     "nombre": "Ambiente humano",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI3120",
+     "nombre": "Estática",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3101",
+     "nombre": "Procesos industriales",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI3509",
+     "nombre": "Elementos de computación",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "CS2303",
+     "nombre": "Relaciones laborales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MI4510",
+     "nombre": "Electrotecnia",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI4401",
+     "nombre": "Métodos y tiempos i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MI1110"
+      ]
+     ],
+     "correquisitos": [
+      "PI4502"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI4402",
+     "nombre": "Laboratorio de métodos i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "PI4401"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI4502",
+     "nombre": "Análisis estadístico i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "PI3509"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "MI5511",
+     "nombre": "Mecanismos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MI1110"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5201",
+     "nombre": "Recursos humanos en la producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CS2303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5301",
+     "nombre": "Programación de la producción i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "PI5503"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5403",
+     "nombre": "Métodos y tiempos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI4401"
+      ]
+     ],
+     "correquisitos": [
+      "PI5404"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5404",
+     "nombre": "Laboratorio de métodos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI4402"
+      ]
+     ],
+     "correquisitos": [
+      "PI5403"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI5503",
+     "nombre": "Análisis estadístico ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI4502"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI6000",
+     "nombre": "Electiva i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI5503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "PI6202",
+     "nombre": "Contabilidad de costos",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI6302",
+     "nombre": "Control y manejo de materiales",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI6304",
+     "nombre": "Programación de la producción ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI5301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI6305",
+     "nombre": "Control de calidad",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI5503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI8000",
+     "nombre": "Electiva ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI6000"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "electivo",
+     "espacio": true
+    },
+    {
+     "sigla": "PI8203",
+     "nombre": "Análisis económico",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI6202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI8406",
+     "nombre": "Distribución en planta",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "PI6302"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI8505",
+     "nombre": "Casos de producción",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "PI6305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "PI8508",
+     "nombre": "Seminario sobre tramites fiscales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "PI6305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "PI7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "PI5201"
+      ],
+      [
+       "PI5403"
+      ],
+      [
+       "PI6202"
+      ],
+      [
+       "PI6302"
+      ],
+      [
+       "PI6304"
+      ],
+      [
+       "PI6305"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

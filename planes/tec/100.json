@@ -1,0 +1,535 @@
+{
+ "id": "100",
+ "universidad": "TEC",
+ "carrera": "Agronegocios",
+ "codigo": "100",
+ "nombre": "Plan 100 · ADMINISTRACION AGROPECUARIA 1979-1984",
+ "grado": "Bachillerato Universitario",
+ "modalidad": "Semestre",
+ "enfasis": null,
+ "niveles": [
+  {
+   "nombre": "Semestre 1",
+   "cursos": [
+    {
+     "sigla": "AA1204",
+     "nombre": "Introducción a la administración agropecuaria",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1101",
+     "nombre": "Matemática general",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1100",
+     "nombre": "Actividad cultural i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "SE1200",
+     "nombre": "Actividad deportiva i",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 2",
+   "cursos": [
+    {
+     "sigla": "AE3108",
+     "nombre": "Matemática financiera",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SE1400",
+     "nombre": "Actividad cultural-deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 3",
+   "cursos": [
+    {
+     "sigla": "AA3303",
+     "nombre": "Fundamentos de anatomía y fisiología animal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA3304",
+     "nombre": "Introducción a la patología vegetal y entomología agrícola",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE3103",
+     "nombre": "Contabilidad general",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA2101",
+     "nombre": "Edafología",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "IA2102"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA2102",
+     "nombre": "Laboratorio de edafología",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "IA2101"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 4",
+   "cursos": [
+    {
+     "sigla": "AA4102",
+     "nombre": "Análisis económico agrícola",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA1204"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4106",
+     "nombre": "Métodos estadísticos",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4301",
+     "nombre": "Granos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3304"
+      ],
+      [
+       "IA2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4306",
+     "nombre": "Manejo y conservación de suelos",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "IA2101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA4307",
+     "nombre": "Nutrición y agrostología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA3303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE4118",
+     "nombre": "Contabilidad de costos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3103"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 5",
+   "cursos": [
+    {
+     "sigla": "AA5101",
+     "nombre": "Economía de la producción",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA4102"
+      ],
+      [
+       "AA4106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5103",
+     "nombre": "Diseños experimentales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA4106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5201",
+     "nombre": "Contabilidad agrícola",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE4118"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5308",
+     "nombre": "Producción pecuaria i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4307"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA5322",
+     "nombre": "Cultivos tropicales",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4301"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IA9403",
+     "nombre": "Taller y maquinaria agrícola",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA4306"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 6",
+   "cursos": [
+    {
+     "sigla": "AA6104",
+     "nombre": "Mercadeo agropecuario i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA5101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA6203",
+     "nombre": "Métodos administración empresas agropecuarias",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA5101"
+      ],
+      [
+       "AA5201"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA6305",
+     "nombre": "Horticultura",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "AA5322"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA6309",
+     "nombre": "Producción pecuaria ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA5308"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AE6114",
+     "nombre": "Administración financiera i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AE3103"
+      ],
+      [
+       "AE3108"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3401",
+     "nombre": "Seminario de estudios filosóficos históricos",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 7",
+   "cursos": [
+    {
+     "sigla": "AA7000",
+     "nombre": "Práctica de especialidad",
+     "creditos": 10,
+     "requisitos": [
+      [
+       "AA6104"
+      ],
+      [
+       "AA6203"
+      ],
+      [
+       "AA6305"
+      ],
+      [
+       "AA6309"
+      ],
+      [
+       "AE6114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "Semestre 8",
+   "cursos": [
+    {
+     "sigla": "AA8105",
+     "nombre": "Mercadeo agropecuario ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA6104"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8202",
+     "nombre": "Preparación y evaluación proyectos agropecuarios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA6104"
+      ],
+      [
+       "AA6203"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8203",
+     "nombre": "Crédito agrícola",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA5201"
+      ],
+      [
+       "AA6203"
+      ],
+      [
+       "AA7000"
+      ],
+      [
+       "AE6114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8309",
+     "nombre": "Análisis de casos agropecuarios",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA5201"
+      ],
+      [
+       "AA6203"
+      ],
+      [
+       "AA7000"
+      ],
+      [
+       "AE6114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8803",
+     "nombre": "Tópicos avanzados de administración rural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA5201"
+      ],
+      [
+       "AA6203"
+      ],
+      [
+       "AA7000"
+      ],
+      [
+       "AE6114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AA8804",
+     "nombre": "Toma de decisiones administración rural",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AA5201"
+      ],
+      [
+       "AA6203"
+      ],
+      [
+       "AA7000"
+      ],
+      [
+       "AE6114"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3102",
+     "nombre": "Sociología rural",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS3304",
+     "nombre": "Legislación agrícola",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CS4402",
+     "nombre": "Seminario de estudios costarricenses",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "CS3401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "optativos": []
+}

@@ -1,0 +1,1270 @@
+{
+ "id": "meteorologia",
+ "universidad": "UCR",
+ "carrera": "Meteorología",
+ "nombre": "Plan 1",
+ "codigo": "",
+ "grado": "Bachillerato y Licenciatura",
+ "enfasis": null,
+ "fuente": "https://cea.ucr.ac.cr/images/planes/Ciencias_Basicas/Meteorologia/210202-3.pdf",
+ "pdf": "meteorologia.pdf",
+ "pdfOficial": "https://cea.ucr.ac.cr/images/planes/Ciencias_Basicas/Meteorologia/210202-3.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1001",
+     "nombre": "Cálculo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA0001"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0100",
+     "nombre": "Química general i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0101"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0101",
+     "nombre": "Laboratorio de química general i",
+     "creditos": 1,
+     "requisitos": [],
+     "correquisitos": [
+      "QU0100"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA0001",
+     "nombre": "Precálculo",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "MA1002",
+     "nombre": "Cálculo ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA1101"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0227",
+     "nombre": "Física general para físicos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [
+      "FS0228"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0228",
+     "nombre": "Laboratorio de física general para físicos i",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "MA1001"
+      ]
+     ],
+     "correquisitos": [
+      "FS0227"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0102",
+     "nombre": "Química general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0103"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "QU0103",
+     "nombre": "Laboratorio de química general ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "QU0100"
+      ],
+      [
+       "QU0101"
+      ]
+     ],
+     "correquisitos": [
+      "QU0102"
+     ],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "CI0202",
+     "nombre": "Principios de informática",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1001",
+       "MA0205"
+      ],
+      [
+       "MA0225",
+       "MA0230",
+       "MA1210"
+      ],
+      [
+       "CA0151",
+       "MA1101",
+       "MA0155"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1003",
+     "nombre": "Cálculo iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002"
+      ]
+     ],
+     "correquisitos": [
+      "MA1004",
+      "MA0307"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0327",
+     "nombre": "Física general para físicos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1002"
+      ],
+      [
+       "FS0211"
+      ],
+      [
+       "FS0227"
+      ]
+     ],
+     "correquisitos": [
+      "FS0328"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0328",
+     "nombre": "Laboratorio de física general para físicos ii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0228"
+      ],
+      [
+       "FS0227"
+      ]
+     ],
+     "correquisitos": [
+      "FS0327"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1004",
+     "nombre": "Álgebra lineal",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "LM1030",
+     "nombre": "Estrategias de lectura en inglés i (para otras carreras)",
+     "creditos": 4,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0408",
+     "nombre": "Termodinámica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0327"
+      ],
+      [
+       "MA1003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0427",
+     "nombre": "Física general para físicos iii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1003"
+      ],
+      [
+       "FS0311"
+      ],
+      [
+       "FS0327"
+      ]
+     ],
+     "correquisitos": [
+      "FS0428"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0428",
+     "nombre": "Laboratorio de física general para físicos iii",
+     "creditos": 1,
+     "requisitos": [
+      [
+       "FS0327"
+      ],
+      [
+       "FS0328"
+      ]
+     ],
+     "correquisitos": [
+      "FS0427"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0409",
+     "nombre": "Métodos matemáticos de física i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1003"
+      ],
+      [
+       "MA1004"
+      ]
+     ],
+     "correquisitos": [
+      "MA1005"
+     ],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "MA1005",
+     "nombre": "Ecuaciones diferenciales",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1002"
+      ],
+      [
+       "MA1004"
+      ],
+      [
+       "MA1023"
+      ],
+      [
+       "MA1004",
+       "MA0232"
+      ],
+      [
+       "MA0292"
+      ],
+      [
+       "MA0294"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0524",
+     "nombre": "Laboratorio avanzado i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FS0411",
+       "FS0428"
+      ],
+      [
+       "FS0427"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0515",
+     "nombre": "Mecánica teórica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0409"
+      ],
+      [
+       "MA1005"
+      ],
+      [
+       "FS0427"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0516",
+     "nombre": "Métodos matemáticos de física ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "MA1003"
+      ],
+      [
+       "MA1005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0511",
+     "nombre": "Dinámica de fluidos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0408",
+       "FS0642"
+      ],
+      [
+       "FS0409",
+       "FS0433",
+       "FS4401"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0527",
+     "nombre": "Física general para físicos iv",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "MA1005"
+      ],
+      [
+       "FS0427"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0600",
+     "nombre": "Física moderna",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0527"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0616",
+     "nombre": "Métodos matemáticos de física iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FS0409"
+      ],
+      [
+       "FS0516"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0617",
+     "nombre": "Física estadística",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0408"
+      ],
+      [
+       "FS0527"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0619",
+     "nombre": "Mecánica teórica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0515"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0621",
+     "nombre": "Dinámica de la atmósfera i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FS0511"
+      ],
+      [
+       "FS0515"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0718",
+     "nombre": "Electromagnetismo i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0515"
+      ],
+      [
+       "FS0616"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0721",
+     "nombre": "Física de nubes",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0617"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0722",
+     "nombre": "Dinámica de la atmósfera ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0616"
+      ],
+      [
+       "FS0619"
+      ],
+      [
+       "FS0621"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0723",
+     "nombre": "Meteorología sinóptica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0621"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0724",
+     "nombre": "Instrumentos meteorológicos y métodos de observación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0621"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0624",
+     "nombre": "Laboratorio avanzado ii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FS0524"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0823",
+     "nombre": "Radiación y óptica atmosférica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0718",
+       "FS0715",
+       "FS4601"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0824",
+     "nombre": "Meteorología sinóptica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0722"
+      ],
+      [
+       "FS0723"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0825",
+     "nombre": "Métodos estadísticos de la meteorología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0621"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo opcional",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "FS0917",
+     "nombre": "Hidrometeorología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0621"
+      ],
+      [
+       "FS0721"
+      ],
+      [
+       "FS0825"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0918",
+     "nombre": "Agrometeorología",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0621"
+      ],
+      [
+       "FS0823"
+      ],
+      [
+       "FS0825"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0919",
+     "nombre": "Meteorología sinóptica tropical",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0824"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0900",
+     "nombre": "Seminario de meteorología i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0624"
+      ],
+      [
+       "FS0823"
+      ],
+      [
+       "FS0824"
+      ],
+      [
+       "FS0825"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "FS1013",
+     "nombre": "Dinámica de la atmósfera tropical",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0919"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS1016",
+     "nombre": "Sistemas convectivos atmosféricos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0621"
+      ],
+      [
+       "FS0721"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS1000",
+     "nombre": "Seminario de meteorología ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0900"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativa",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos del bachillerato y licenciatura en meteorología",
+   "cursos": [
+    {
+     "sigla": "FS0200",
+     "nombre": "Mecánica estadística computacional",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI0202"
+      ],
+      [
+       "FS0427",
+       "FS0430"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0406",
+     "nombre": "Óptica física",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0527",
+       "FS0530"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0503",
+     "nombre": "Fundamentos de electrónica i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0427",
+       "FS0430"
+      ],
+      [
+       "FS0409",
+       "FS0433"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0518",
+     "nombre": "Tópicos de física i",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0525",
+     "nombre": "Relatividad general i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0427",
+       "FS0430"
+      ],
+      [
+       "MA1005"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0603",
+     "nombre": "Fundamentos de electrónica ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0503"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0622",
+     "nombre": "Tópicos de física ii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0625",
+     "nombre": "Relatividad general ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0525"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0713",
+     "nombre": "Fundamentos de electrónica iii",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "FS0603"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0719",
+     "nombre": "Oceanografía física i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0511"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0720",
+     "nombre": "Geofísica de la tierra sólida i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0427",
+       "FS0430"
+      ],
+      [
+       "FS0409",
+       "FS0433"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0726",
+     "nombre": "Métodos numéricos i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "CI0202"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0727",
+     "nombre": "Percepción remota i",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0427",
+       "FS0430"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0730",
+     "nombre": "Tópicos de física iii",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0733",
+     "nombre": "Tópicos de métodos matemáticos de la física",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0734",
+     "nombre": "Tópicos de física moderna",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0735",
+     "nombre": "Tópicos de astronomía",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0527",
+       "FS0530"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0737",
+     "nombre": "Tópicos de ciencias de la atmósfera",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0738",
+     "nombre": "Tópicos de geofísica de la tierra sólida",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0741",
+     "nombre": "Tópicos de física iv",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0750",
+     "nombre": "Teoría cuántica de campo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0619"
+      ],
+      [
+       "FS0616"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0800",
+     "nombre": "Tópicos de física v",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0818",
+     "nombre": "Principios de astrofísica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0600",
+       "FS0635"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0821",
+     "nombre": "Oceanografía física ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0511"
+      ],
+      [
+       "FS0616",
+       "FS0633"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0822",
+     "nombre": "Geofísica de la tierra sólida ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0720"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0827",
+     "nombre": "Percepción remota ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0727"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0828",
+     "nombre": "Métodos numéricos ii",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0726"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0850",
+     "nombre": "Teoría de campo",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0530",
+       "FS0527"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0914",
+     "nombre": "Interacción atmósfera océano",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0621"
+      ],
+      [
+       "FS0719"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0915",
+     "nombre": "Física de nubes y precipitación",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0617"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS0920",
+     "nombre": "Tópicos de física vi",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS1007",
+     "nombre": "Satélites meteorológicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "FS0823"
+      ],
+      [
+       "FS0824"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS1014",
+     "nombre": "Seminario de meteorología aplicada",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "FS1015",
+     "nombre": "Seminario de física atmosférica",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ND0002",
+     "nombre": "Laboratorio de ciencia de materiales y nanotecnología i",
+     "creditos": 4,
+     "requisitos": [
+      [
+       "QU0103"
+      ],
+      [
+       "FS0527",
+       "FS0530"
+      ],
+      [
+       "FS0524",
+       "FS0631",
+       "QU0472"
+      ],
+      [
+       "QU0473"
+      ],
+      [
+       "QU0366"
+      ],
+      [
+       "QU0367"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "3d03714b06b4"
+}

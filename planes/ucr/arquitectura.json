@@ -1,0 +1,645 @@
+{
+ "id": "arquitectura",
+ "universidad": "UCR",
+ "carrera": "Arquitectura",
+ "nombre": "Plan 2",
+ "codigo": "2",
+ "grado": "Licenciatura",
+ "enfasis": null,
+ "fuente": "https://www.cea.ucr.ac.cr/images/planes/Ingenieria/Arquitectura/420601-2.pdf",
+ "pdf": "arquitectura.pdf",
+ "pdfOficial": "https://www.cea.ucr.ac.cr/images/planes/Ingenieria/Arquitectura/420601-2.pdf",
+ "niveles": [
+  {
+   "nombre": "I ciclo",
+   "cursos": [
+    {
+     "sigla": "EGI",
+     "nombre": "Curso integrado de humanidades i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "EF",
+     "nombre": "Actividad deportiva",
+     "creditos": 0,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AQ0122",
+     "nombre": "Fundamentos de arquitectura i",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0119",
+     "nombre": "Arquitectura, escritura",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "II ciclo",
+   "cursos": [
+    {
+     "sigla": "EGII",
+     "nombre": "Curso integrado de humanidades ii",
+     "creditos": 6,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AQ0123",
+     "nombre": "Fundamentos de arquitectura ii",
+     "creditos": 6,
+     "requisitos": [
+      [
+       "AQ0122",
+       "AQ0100"
+      ],
+      [
+       "AQ0216"
+      ],
+      [
+       "AQ0232"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0233",
+     "nombre": "Las estructuras",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "III ciclo",
+   "cursos": [
+    {
+     "sigla": "SRI",
+     "nombre": "Seminario de realidad nacional i",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IV ciclo",
+   "cursos": [
+    {
+     "sigla": "SRII",
+     "nombre": "Seminario de realidad nacional ii",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0219",
+     "nombre": "Historia de la arquitectura i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0234"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "V ciclo",
+   "cursos": [
+    {
+     "sigla": "AQ0220",
+     "nombre": "Historia de la arquitectura ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0219"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VI ciclo",
+   "cursos": [
+    {
+     "sigla": "RP",
+     "nombre": "Repertorio",
+     "creditos": 3,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "repertorio",
+     "espacio": true
+    },
+    {
+     "sigla": "AQ0300",
+     "nombre": "Instalaciones en los edificios i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "FS0121"
+      ],
+      [
+       "AQ0105"
+      ],
+      [
+       "AQ0368"
+      ],
+      [
+       "AQ0205"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0222",
+     "nombre": "Historia de la arquitectura iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0220"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VII ciclo",
+   "cursos": [
+    {
+     "sigla": "AQ0121",
+     "nombre": "Instalaciones en los edificios ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0300"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "VIII ciclo",
+   "cursos": [
+    {
+     "sigla": "AQ0249",
+     "nombre": "Estructuras de concreto armado",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0105"
+      ],
+      [
+       "AQ0303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0257",
+     "nombre": "Arquitectura paisajista",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0229"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "IX ciclo",
+   "cursos": [
+    {
+     "sigla": "EG",
+     "nombre": "Curso de arte",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "general",
+     "espacio": true
+    },
+    {
+     "sigla": "AQ0259",
+     "nombre": "Control de obras",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0206"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0253",
+     "nombre": "Estructuras acero y madera",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0303"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  },
+  {
+   "nombre": "X ciclo",
+   "cursos": [
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    },
+    {
+     "sigla": "OPT",
+     "nombre": "Optativo",
+     "creditos": 2,
+     "requisitos": [],
+     "correquisitos": [],
+     "tipo": "optativo",
+     "espacio": true
+    }
+   ]
+  }
+ ],
+ "optativos": [
+  {
+   "nombre": "Lista de cursos optativos",
+   "cursos": [
+    {
+     "sigla": "AQ0260",
+     "nombre": "Modelos de la estructura y de la forma",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0261",
+     "nombre": "Audiovisuales",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0263",
+     "nombre": "Modelos y maquetas",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0264",
+     "nombre": "Grabado para arquitectura",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0274",
+     "nombre": "Temas avanzados i",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0275",
+     "nombre": "Temas avanzados ii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0276",
+     "nombre": "Temas avanzados iii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0280",
+     "nombre": "Temas avanzados iv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0281",
+     "nombre": "Temas avanzados v",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0282",
+     "nombre": "Temas avanzados vi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0283",
+     "nombre": "Temas avanzados vii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0284",
+     "nombre": "Temas avanzados viii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0285",
+     "nombre": "Temas avanzados ix",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0286",
+     "nombre": "Temas avanzados x",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0124",
+     "nombre": "Temas avanzados xi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0125",
+     "nombre": "Temas avanzados xii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0126",
+     "nombre": "Temas avanzados xiii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0127",
+     "nombre": "Temas avanzados xiv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0128",
+     "nombre": "Temas avanzados xv",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0129",
+     "nombre": "Temas avanzados xvi",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0130",
+     "nombre": "Temas avanzados xvii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0131",
+     "nombre": "Temas avanzados xviii",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0132",
+     "nombre": "Temas avanzados xix",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0133",
+     "nombre": "Temas avanzados xx",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0106"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "AQ0279",
+     "nombre": "Seminario de arquitectura latinoamericana",
+     "creditos": 2,
+     "requisitos": [
+      [
+       "AQ0222"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "ND0008",
+     "nombre": "Biomímesis, biomateriales y desafíos socioecológicos",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "AQ0106",
+       "IM0451"
+      ],
+      [
+       "AP7011"
+      ],
+      [
+       "AP7007"
+      ],
+      [
+       "B0239"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  }
+ ],
+ "huella": "837ca5ae8e27"
+}
