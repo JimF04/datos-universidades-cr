@@ -1,0 +1,94 @@
+name: Planes de estudio
+
+# Los planes casi no cambian: se actualizan cada 3 meses (1 de enero, abril, julio y octubre) y se
+# guardan en la rama datos (datos/planes). El historial de esa rama es el respaldo. Si una universidad falla, sus planes quedan como estaban (los scrapers
+# conservan cada plan anterior que no pudieron leer o que vino sospechoso) y se avisa por Telegram.
+on:
+  schedule:
+    - cron: "13 9 1 1,4,7,10 *" # dia 1 de enero, abril, julio y octubre, 3:00 hora de Costa Rica
+  workflow_dispatch:
+
+permissions:
+  contents: write # para guardar los planes en el repositorio
+
+# mismo grupo que guias.yml, calendario.yml y reintento.yml: los tres escriben la rama datos
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+env:
+  PLANES_DIR: datos/planes # los planes se guardan directo en la rama datos
+  RESUMEN_CORRIDA: /tmp/resumen-corrida.jsonl # lo que pasa en la corrida, para el aviso de Telegram
+  SITIO_URL: ${{ secrets.SITIO_URL }} # opcional: respaldo de datos si el almacen esta vacio (secreto: no sale en los registros)
+
+jobs:
+  planes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - run: pip install -r scraper/requirements.txt
+
+      # Las copias de los PDF oficiales (UCR y UNA) van en la rama datos, no en main: pesan ~50 MB
+      - name: Bajar el almacen de datos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          remoto="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads origin datos > /dev/null; then
+            git clone --depth 1 --branch datos --single-branch "$remoto" datos
+          else
+            git init -b datos datos
+            git -C datos remote add origin "$remoto"
+          fi
+
+      # Cada universidad se reintenta hasta 3 veces (esperando 5 y 10 min) si no se pudo leer su lista
+      # de carreras; un plan suelto que falla no se reintenta (se conserva el anterior)
+      - name: Planes TEC
+        continue-on-error: true
+        run: bash scraper/reintentar.sh TEC python scraper/planes_tec.py
+      - name: Planes UCR
+        continue-on-error: true
+        run: bash scraper/reintentar.sh UCR python scraper/planes_ucr.py --copias datos/planes-pdf/ucr
+      - name: Planes UNA
+        continue-on-error: true
+        run: bash scraper/reintentar.sh UNA python scraper/planes_una.py --copias datos/planes-pdf/una
+
+      - name: Guardar cambios
+        id: guardar
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cambios=no
+          git -C datos add -A
+          if git -C datos diff --cached --quiet; then
+            echo "Los planes no cambiaron."
+          else
+            git -C datos commit -q -m "[DATOS] Planes de estudio $(date +%Y-%m)"
+            git -C datos push origin datos
+            cambios=si
+          fi
+          echo "cambios=$cambios" >> "$GITHUB_OUTPUT"
+
+      # Avisa al repo de la pagina (por dispatch) que hay datos nuevos: ahi se reconstruye y publica el sitio.
+      # DEPLOY_REPO (usuario/repositorio) y DEPLOY_TOKEN son secretos: no se ven en los registros.
+      - name: Avisar a la pagina
+        if: steps.guardar.outputs.cambios == 'si'
+        env:
+          GH_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+          DEPLOY_REPO: ${{ secrets.DEPLOY_REPO }}
+        run: gh api "repos/$DEPLOY_REPO/dispatches" -f event_type=datos
+
+      - name: Avisar por Telegram
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: >
+          python scraper/avisar.py --titulo "Planes de estudio" --estado "${{ job.status }}" --siempre
+          --url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

@@ -1,0 +1,40 @@
+name: Pruebas del calendario
+
+# Pruebas del lector de la UCR con los PDF reales (scraper/pruebas/ucr/) y de las correcciones manuales del
+# calendario. Corren cuando cambia el lector, la validacion o las pruebas: un ajuste que rompe un ano que ya
+# funcionaba se ve aqui y no en la pagina.
+on:
+  push:
+    paths:
+      - "scraper/calendario.py"
+      - "scraper/calendario_ucr.py"
+      - "scraper/calendario_ucr_anclas.json"
+      - "scraper/pruebas/**"
+      - ".github/workflows/pruebas.yml"
+  pull_request:
+    paths:
+      - "scraper/calendario.py"
+      - "scraper/calendario_ucr.py"
+      - "scraper/calendario_ucr_anclas.json"
+      - "scraper/pruebas/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - run: pip install -r scraper/requirements.txt pytest
+
+      - name: Pruebas
+        working-directory: scraper
+        run: python -m pytest pruebas -q

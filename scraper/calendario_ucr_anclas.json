@@ -1,0 +1,23 @@
+{
+ "nota": "Actividades que la UCR publica todos los anos (calendario_ucr.revisar_anclas). 'titulo' es una expresion regular sobre el titulo en minusculas y sin tildes; 'periodo' null = cualquiera; 'meses' es la ventana esperada contada desde el ano del calendario (1 = enero, 0 = diciembre del ano anterior, 13 = enero del siguiente) y se le suma +-1 mes. Un ancla falla si mas de 'tolerancia' de sus filas cae fuera (hay tablas especiales, como Medicina o los cursos de 52 semanas, con otras fechas, y el PDF 2027 trae dos 'Inicio de lecciones' que son fin). La validacion falla si faltan mas de 'faltantes' anclas o si alguna cae fuera. Armadas con 2026 y 2027.",
+ "tolerancia": 0.34,
+ "faltantes": 1,
+ "anclas": [
+  {"nombre": "Inicio de lecciones del I Ciclo", "titulo": "^inicio de lecciones", "periodo": "I Ciclo", "meses": [2, 3]},
+  {"nombre": "Inicio de lecciones del II Ciclo", "titulo": "^inicio de lecciones", "periodo": "II Ciclo", "meses": [7, 8]},
+  {"nombre": "Inicio de lecciones del III Ciclo", "titulo": "^inicio de lecciones", "periodo": "III Ciclo", "meses": [13, 13]},
+  {"nombre": "Fin de lecciones del I Ciclo", "titulo": "^fin de lecciones", "periodo": "I Ciclo", "meses": [6, 7]},
+  {"nombre": "Fin de lecciones del II Ciclo", "titulo": "^fin de lecciones", "periodo": "II Ciclo", "meses": [11, 12]},
+  {"nombre": "Fin de lecciones del III Ciclo", "titulo": "^fin de lecciones", "periodo": "III Ciclo", "meses": [14, 14]},
+  {"nombre": "Matricula ordinaria del I Ciclo", "titulo": "^matricula ordinaria", "periodo": "I Ciclo", "meses": [-1, 2]},
+  {"nombre": "Matricula ordinaria del II Ciclo", "titulo": "^matricula ordinaria", "periodo": "II Ciclo", "meses": [6, 7]},
+  {"nombre": "Matricula ordinaria del III Ciclo", "titulo": "^matricula ordinaria", "periodo": "III Ciclo", "meses": [11, 11]},
+  {"nombre": "Semana Universitaria", "titulo": "^semana universitaria", "periodo": null, "meses": [4, 4]},
+  {"nombre": "Retiro de matricula del I Ciclo", "titulo": "^retiro de matricula", "periodo": "I Ciclo", "meses": [1, 3]},
+  {"nombre": "Retiro de matricula del II Ciclo", "titulo": "^retiro de matricula", "periodo": "II Ciclo", "meses": [7, 8]},
+  {"nombre": "Retiro de matricula del III Ciclo", "titulo": "^retiro de matricula", "periodo": "III Ciclo", "meses": [13, 13]},
+  {"nombre": "Matricula de aprovechamiento de cupos del I Ciclo", "titulo": "^matricula de aprovechamiento de cupos", "periodo": "I Ciclo", "meses": [3, 3]},
+  {"nombre": "Matricula de aprovechamiento de cupos del II Ciclo", "titulo": "^matricula de aprovechamiento de cupos", "periodo": "II Ciclo", "meses": [8, 8]},
+  {"nombre": "Matricula de aprovechamiento de cupos del III Ciclo", "titulo": "^matricula de aprovechamiento de cupos", "periodo": "III Ciclo", "meses": [13, 13]}
+ ]
+}

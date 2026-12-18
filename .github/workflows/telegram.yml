@@ -1,0 +1,52 @@
+name: Correcciones por Telegram
+
+# Cada 12 horas lee los archivos de correccion que se le mandaron al bot de Telegram (los descargan el
+# editor de planes y el del calendario), los guarda en scraper/correcciones/ y corre 'Planes de estudio' o
+# 'Calendario institucional' (un push hecho con GITHUB_TOKEN no lanza otros workflows: se lanzan a mano).
+# Si el Worker de Cloudflare (bot.yml) esta activo, se salta: el Worker los guarda al instante.
+# Telegram guarda los mensajes pendientes 24 horas.
+on:
+  schedule:
+    - cron: "27 1,13 * * *" # 7:00 y 19:00 hora de Costa Rica (Telegram guarda los mensajes 24 horas)
+  workflow_dispatch:
+
+permissions:
+  contents: write # para guardar las correcciones
+  actions: write # para lanzar 'Planes de estudio'
+
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+
+jobs:
+  telegram:
+    # con el Worker activo (variable BOT_ACTIVO = true) no hay nada que revisar: el job se salta y no gasta minutos
+    if: vars.BOT_ACTIVO != 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+
+      - name: Leer los mensajes del bot
+        id: leer
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SITIO_URL: ${{ secrets.SITIO_URL }}
+          BOT_ADMINS: ${{ secrets.BOT_ADMINS }}
+        run: python scraper/telegram_correcciones.py
+
+      - name: Guardar y aplicar
+        if: steps.leer.outputs.guardadas > 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scraper/correcciones
+          git commit -m "[DATOS] Correcciones manuales desde Telegram $(date -u +%Y-%m-%d)"
+          git push
+          if [ "${{ steps.leer.outputs.planes }}" != "0" ]; then gh workflow run planes.yml --ref main; fi
+          if [ "${{ steps.leer.outputs.calendario }}" != "0" ]; then gh workflow run calendario.yml --ref main; fi

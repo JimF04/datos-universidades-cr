@@ -1,0 +1,28 @@
+{
+ "anio": 2027,
+ "pdf": "Calendario Estudiantil Universitario 2027 UCR (post 832, 832_6aea4fb7bed32.pdf)",
+ "minimo_fechas": 850,
+ "nota": "Filas revisadas a mano contra el PDF (pagina = pagina del archivo: cada una trae dos paginas impresas lado a lado, con tablas lado a lado). Tres filas copian errores del propio PDF y estan a proposito: el lector tiene que leer lo que dice el documento (se corrigen a mano, no en el lector).",
+ "filas": [
+  {"pagina": 9, "titulo_contiene": "Renuncia de materias asignadas", "periodo": "I Ciclo", "desde": "2027-02-16", "hasta": "2027-02-16"},
+  {"pagina": 9, "titulo_contiene": "Verificación del cumplimiento de requisitos (Trámite por O.R.I.", "periodo": "II Ciclo", "desde": "2027-07-20", "hasta": "2027-07-20"},
+  {"pagina": 9, "titulo_contiene": "Solicitud de inclusión por parte", "periodo": "III Ciclo", "desde": "2027-11-30", "hasta": "2027-12-02"},
+  {"pagina": 9, "titulo_contiene": "Citas de matrícula de inclusión WEB", "periodo": "I Ciclo", "desde": "2027-02-19", "hasta": "2027-02-19"},
+  {"pagina": 9, "titulo_contiene": "comunique el resultado", "periodo": "III Ciclo", "desde": "2027-12-08", "hasta": "2028-01-13"},
+  {"pagina": 9, "titulo_contiene": "Matrícula de inclusión WEB (Trámite", "periodo": "II Ciclo", "desde": "2027-07-24", "hasta": "2027-07-27"},
+  {"pagina": 9, "titulo_contiene": "Apelaciones sobre la matrícula de inclusión WEB", "periodo": "III Ciclo", "desde": "2027-08-04", "hasta": "2027-12-14", "error_del_pdf": "Inicio 04-08-2027 (seria diciembre)"},
+  {"pagina": 11, "titulo": "Fin de lecciones", "periodo": "II Ciclo", "desde": "2027-11-27", "hasta": "2027-11-27"},
+  {"pagina": 11, "titulo": "Exámenes Finales", "periodo": "III Ciclo", "desde": "2028-02-28", "hasta": "2028-03-04"},
+  {"pagina": 11, "titulo_contiene": "Acceso a solicitudes de justificación de carga", "periodo": "II Ciclo", "desde": "2027-08-09", "hasta": "2027-08-20"},
+  {"pagina": 11, "titulo_contiene": "Lista de clase definitiva", "periodo": "II Ciclo", "desde": "2027-09-13", "hasta": "2027-09-13"},
+  {"pagina": 11, "titulo_contiene": "Recepción gestiones estudiantiles", "periodo": "III Ciclo", "desde": "2027-11-23", "hasta": "2028-01-07"},
+  {"pagina": 11, "titulo_contiene": "declaración jurada de títulos", "periodo": "I Ciclo", "desde": "2027-03-08", "hasta": "2027-04-21"},
+  {"pagina": 15, "titulo_contiene": "Matricula ordinaria (El S.R.S.R.", "periodo": "I Ciclo", "desde": "2027-01-18", "hasta": "2027-01-21"},
+  {"pagina": 15, "titulo_contiene": "Escuela de Medicina comunique", "periodo": "II Ciclo", "desde": "2027-05-31", "hasta": "2027-05-31"},
+  {"pagina": 15, "titulo": "Fin de lecciones", "periodo": "I Ciclo", "desde": "2027-06-26", "hasta": "2027-06-26"},
+  {"pagina": 15, "titulo": "Inicio de lecciones", "periodo": "II Ciclo", "desde": "2027-12-04", "hasta": "2027-12-04", "error_del_pdf": "dice Inicio y es el fin (Medicina)"},
+  {"pagina": 23, "titulo_contiene": "Interrupción de estudios (IT)", "periodo": "II Ciclo", "desde": "2027-08-09", "hasta": "2028-07-28"},
+  {"pagina": 23, "titulo_contiene": "recursos de revocatoria de residencias", "periodo": "", "desde": "2027-02-12", "hasta": "2027-02-18"},
+  {"pagina": 26, "titulo_contiene": "Lista de Clase con matrícula ordinaria", "periodo": "Segundo Cuatrimestre", "desde": "2027-09-06", "hasta": "2027-09-06"}
+ ]
+}

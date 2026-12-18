@@ -1,0 +1,5 @@
+salida/
+datos/
+scraper/cache/
+__pycache__/
+.pytest_cache/

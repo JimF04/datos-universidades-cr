@@ -1,0 +1,27 @@
+{
+ "anio": 2026,
+ "pdf": "Calendario Estudiantil Universitario 2026 (post 776, 776_691f51cee0a74.pdf)",
+ "minimo_fechas": 880,
+ "nota": "Filas revisadas a mano contra el PDF (pagina = pagina del archivo, no el numero impreso). Una por tipo de tabla: Inicio/Final con celdas unidas, solo periodos ('del ... al ...'), Motivo/Fecha, dos niveles (ciclo y cuota), ultima fila fuera del borde de la tabla.",
+ "filas": [
+  {"pagina": 18, "titulo_contiene": "REINCORPORACIÓN POR IT/ITP", "periodo": "II Ciclo", "desde": "2026-07-03", "hasta": "2026-07-03"},
+  {"pagina": 18, "titulo_contiene": "PREMATRÍCULA ORDINARIA (Trámite en", "periodo": "III Ciclo", "desde": "2026-11-18", "hasta": "2026-11-20"},
+  {"pagina": 18, "titulo_contiene": "CITAS DE MATRÍCULA ORDINARIA (Publicación)", "periodo": "I Ciclo", "desde": "2026-02-11", "hasta": "2026-02-11"},
+  {"pagina": 18, "titulo_contiene": "MATRÍCULA ORDINARIA (Trámite en la dirección", "periodo": "II Ciclo", "desde": "2026-07-16", "hasta": "2026-07-20"},
+  {"pagina": 18, "titulo_contiene": "APELACIONES SOBRE LA MATRÍCULA ORDINARIA", "periodo": "III Ciclo", "desde": "2026-11-27", "hasta": "2026-12-04"},
+  {"pagina": 15, "titulo_contiene": "POSGRADOS CON FINANCIAMIENTO COMPLEMENTARIO MODALIDAD NO SEMESTRAL", "periodo": "II Cuatrimestre", "desde": "2026-05-04", "hasta": "2026-07-09"},
+  {"pagina": 15, "titulo_contiene": "BECA “JORGE DEBRAVO”", "periodo": "II Ciclo", "desde": "2026-08-10", "hasta": "2026-09-04"},
+  {"pagina": 15, "titulo_contiene": "ARREGLO DE PAGO", "periodo": "III Ciclo", "desde": "2026-10-27", "hasta": "2026-11-08"},
+  {"pagina": 15, "titulo_contiene": "DÍA DE LA REGIONALIZACIÓN UNIVERSITARIA", "periodo": "", "desde": "2026-09-11", "hasta": "2026-09-11"},
+  {"pagina": 15, "titulo": "SEMANA UNIVERSITARIA", "periodo": "", "desde": "2026-04-20", "hasta": "2026-04-26"},
+  {"pagina": 16, "titulo_contiene": "Recargo 10%", "periodo": "III Ciclo · Cuota única", "desde": "2027-02-08", "hasta": "2027-02-14"},
+  {"pagina": 16, "titulo_contiene": "CANCELACIÓN POR CONCEPTO", "periodo": "III Ciclo · Cuota única", "desde": "2027-01-25", "hasta": "2027-02-07"},
+  {"pagina": 27, "titulo_contiene": "PRÉSTAMO DE LIBROS", "periodo": "II Ciclo", "desde": "2026-08-10", "hasta": "2026-08-28"},
+  {"pagina": 27, "titulo_contiene": "Rige a partir de la segunda entrega", "periodo": "III Ciclo", "desde": "2027-01-11", "hasta": "2027-01-12"},
+  {"pagina": 46, "titulo_contiene": "RECEPCIÓN DE JUSTIFICACIÓN DE CARGA ACADÉMICA", "periodo": "I Ciclo", "desde": "2025-11-24", "hasta": "2025-11-28"},
+  {"pagina": 46, "titulo_contiene": "FIN DE LA PDG", "periodo": "II Ciclo", "desde": "2026-12-31", "hasta": "2026-12-31"},
+  {"pagina": 58, "titulo_contiene": "DÍA DE RESIDENCIAS ESTUDIANTILES", "periodo": "", "desde": "2026-08-21", "hasta": "2026-08-21"},
+  {"pagina": 58, "titulo_contiene": "RECEPCIÓN DE RECURSOS DE REVOCATORIA", "periodo": "", "desde": "2026-02-13", "hasta": "2026-02-19"},
+  {"pagina": 58, "titulo_contiene": "partir de la cuarta", "periodo": "II Ciclo", "desde": "2026-09-21", "hasta": "2026-09-23"}
+ ]
+}

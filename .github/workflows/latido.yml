@@ -1,0 +1,24 @@
+name: Latido
+
+# GitHub desactiva los workflows programados de un repositorio publico que pasa 60 dias sin actividad.
+# Una vez al mes se sube un commit a la rama principal (un archivo con la fecha) para que eso no pase.
+on:
+  schedule:
+    - cron: "37 3 7 * *" # dia 7 de cada mes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  latido:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          date -u +%Y-%m-%d > .latido
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .latido
+          git commit -q -m "[LATIDO] $(date -u +%Y-%m-%d)"
+          git push
