@@ -1,6 +1,6 @@
 {
   "universidad": "TEC",
-  "actualizado": "2026-12-18T16:52:15",
+  "actualizado": "2026-12-18T17:10:40",
   "recintos": [
     {
       "archivo": "2026_B_1.json",
@@ -339,7 +339,7 @@
         "CENTRO ACADEMICO DE ALAJUELA",
         "CENTRO ACADEMICO DE LIMON"
       ],
-      "cursos": 603,
+      "cursos": 615,
       "visto": "2026-12-18"
     },
     {
