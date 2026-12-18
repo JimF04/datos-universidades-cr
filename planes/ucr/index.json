@@ -1,6 +1,6 @@
 {
  "universidad": "UCR",
- "generado": "2026-11-27T14:17:51",
+ "generado": "2026-12-18T08:44:21",
  "carreras": [
   {
    "id": "administracion-aduanera-y-comercio-exterior",
@@ -1932,7 +1932,7 @@
    "carrera": "informatica-empresarial",
    "nombre": "Informática Empresarial",
    "plan": "informatica-empresarial",
-   "motivo": "Informática Empresarial: formato de PDF no reconocido"
+   "motivo": "Informática Empresarial: 404 Client Error: Not Found for url: https://portal.so.ucr.ac.cr/sites/default/files/documents/PlanEstudiosInformaticaEmpresarial.pdf"
   },
   {
    "carrera": "marina-civil",

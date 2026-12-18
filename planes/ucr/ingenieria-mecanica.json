@@ -568,6 +568,9 @@
      "requisitos": [
       [
        "IM0315"
+      ],
+      [
+       "MA1005"
       ]
      ],
      "correquisitos": [],
@@ -601,6 +604,9 @@
      "requisitos": [
       [
        "IM0315"
+      ],
+      [
+       "IM0317"
       ]
      ],
      "correquisitos": [],
@@ -648,10 +654,10 @@
      "creditos": 3,
      "requisitos": [
       [
-       "IM0423"
+       "IM0413"
       ],
       [
-       "IM0413"
+       "IM0423"
       ]
      ],
      "correquisitos": [],
@@ -699,9 +705,6 @@
      "nombre": "Máquinas hidráulicas",
      "creditos": 3,
      "requisitos": [
-      [
-       "IM0423"
-      ],
       [
        "IM0305"
       ]
@@ -765,9 +768,6 @@
      "creditos": 3,
      "requisitos": [
       [
-       "IM0423"
-      ],
-      [
        "IM0305"
       ]
      ],
@@ -779,9 +779,6 @@
      "nombre": "Plantas de vapor",
      "creditos": 3,
      "requisitos": [
-      [
-       "IM0423"
-      ],
       [
        "IM0305"
       ]
@@ -1030,12 +1027,378 @@
     },
     {
      "sigla": "ND0008",
-     "nombre": "Biomímesis, biomateriales y desafíos socioecológicos",
+     "nombre": "Biomímesis, biomateriales y desafíos",
      "creditos": 3,
      "requisitos": [
       [
+       "AQ0106",
        "IM0451",
        "AP7003"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0116",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0117",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0118",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0119",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0120",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0121",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0122",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0123",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0124",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0125",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0126",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0127",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0128",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0129",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    }
+   ]
+  },
+  {
+   "nombre": "T p ltp",
+   "cursos": [
+    {
+     "sigla": "IM0130",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0131",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0132",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0133",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0134",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
+      ]
+     ],
+     "correquisitos": [],
+     "tipo": "obligatorio"
+    },
+    {
+     "sigla": "IM0135",
+     "nombre": "Temas especiales en ingeniería mecánica",
+     "creditos": 3,
+     "requisitos": [
+      [
+       "IM0407"
+      ],
+      [
+       "IM0409"
+      ],
+      [
+       "IM0412"
       ]
      ],
      "correquisitos": [],
@@ -1089,5 +1452,5 @@
    ]
   }
  ],
- "huella": "4870b40a806e"
+ "huella": "5b193897e690"
 }

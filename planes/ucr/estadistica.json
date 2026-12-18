@@ -105,17 +105,14 @@
      "creditos": 4,
      "requisitos": [
       [
-       "XS0124",
-       "XS1110"
+       "XS0124"
       ],
       [
        "MA0001"
       ]
      ],
      "correquisitos": [
-      "CA0151",
-      "MA0155",
-      "MA1021"
+      "MA0155"
      ],
      "tipo": "obligatorio"
     }
@@ -176,10 +173,6 @@
      "creditos": 4,
      "requisitos": [
       [
-       "CA0151",
-       "MA1021"
-      ],
-      [
        "MA0155"
       ],
       [
@@ -212,7 +205,6 @@
      "creditos": 4,
      "requisitos": [
       [
-       "CA0252",
        "MA1004"
       ],
       [
@@ -253,8 +245,7 @@
        "MA1023"
       ],
       [
-       "XS0122",
-       "XS2310"
+       "XS0122"
       ]
      ],
      "correquisitos": [],
@@ -278,18 +269,18 @@
      "creditos": 4,
      "requisitos": [
       [
-       "CA0252",
        "MA1004"
       ],
       [
-       "XS0122"
-      ],
-      [
+       "XS0122",
        "XS2310"
       ],
       [
        "XS0129",
        "XS2210"
+      ],
+      [
+       "XS3150"
       ]
      ],
      "correquisitos": [],
@@ -629,7 +620,7 @@
    "cursos": [
     {
      "sigla": "CC0009",
-     "nombre": "Seminario de comunicación básica para otras carreras",
+     "nombre": "Seminario de comunicación básica para otras",
      "creditos": 3,
      "requisitos": [],
      "correquisitos": [],
@@ -812,7 +803,7 @@
     },
     {
      "sigla": "HA0111",
-     "nombre": "Historia de las mujeres de costa rica (siglos xix- xxi)",
+     "nombre": "Historia de las mujeres en costa rica (siglos xix- xxi)",
      "creditos": 3,
      "requisitos": [],
      "correquisitos": [],
@@ -932,5 +923,5 @@
    ]
   }
  ],
- "huella": "034aedfee01f"
+ "huella": "b384abe68702"
 }
