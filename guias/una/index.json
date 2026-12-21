@@ -1,6 +1,6 @@
 {
   "universidad": "UNA",
-  "generado": "2026-12-20T16:18:28",
+  "generado": "2026-12-21T20:24:51",
   "recintos": [
     {
       "archivo": "202600.json",
@@ -12,7 +12,7 @@
         "Campus Omar Dengo"
       ],
       "cursos": 39,
-      "visto": "2026-12-20"
+      "visto": "2026-12-21"
     },
     {
       "archivo": "202605.json",
@@ -24,7 +24,7 @@
         "Campus Omar Dengo"
       ],
       "cursos": 79,
-      "visto": "2026-12-20"
+      "visto": "2026-12-21"
     },
     {
       "archivo": "202610.json",
@@ -43,7 +43,7 @@
         "Sec.Reg.Ctrl.Occ.Camp.Alajuela"
       ],
       "cursos": 1277,
-      "visto": "2026-12-20"
+      "visto": "2026-12-21"
     },
     {
       "archivo": "202613.json",
@@ -54,7 +54,7 @@
         "SRCh. Campus Nicoya"
       ],
       "cursos": 1,
-      "visto": "2026-12-20"
+      "visto": "2026-12-21"
     },
     {
       "archivo": "202615.json",
@@ -66,7 +66,7 @@
         "Campus Omar Dengo"
       ],
       "cursos": 86,
-      "visto": "2026-12-20"
+      "visto": "2026-12-21"
     },
     {
       "archivo": "202620.json",
@@ -85,7 +85,7 @@
         "Sec.Reg.Ctrl.Occ.Camp.Alajuela"
       ],
       "cursos": 1279,
-      "visto": "2026-12-20"
+      "visto": "2026-12-21"
     },
     {
       "archivo": "202625.json",
@@ -97,7 +97,7 @@
         "Campus Omar Dengo"
       ],
       "cursos": 79,
-      "visto": "2026-12-20"
+      "visto": "2026-12-21"
     },
     {
       "archivo": "202695.json",
@@ -115,7 +115,7 @@
         "Sec.Reg.Ctrl.Occ.Camp.Alajuela"
       ],
       "cursos": 123,
-      "visto": "2026-12-20"
+      "visto": "2026-12-21"
     },
     {
       "archivo": "202705.json",
@@ -127,7 +127,7 @@
         "Campus Omar Dengo"
       ],
       "cursos": 130,
-      "visto": "2026-12-20"
+      "visto": "2026-12-21"
     }
   ]
 }
