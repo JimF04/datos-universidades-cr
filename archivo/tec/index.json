@@ -1,6 +1,6 @@
 {
   "universidad": "TEC",
-  "actualizado": "2026-12-26T16:55:57",
+  "actualizado": "2026-12-26T17:14:22",
   "recintos": [
     {
       "archivo": "2026_B_1.json",
@@ -12,7 +12,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
       ],
       "cursos": 40,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_B_2.json",
@@ -25,7 +25,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
       ],
       "cursos": 44,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_B_3.json",
@@ -38,7 +38,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
       ],
       "cursos": 37,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_B_4.json",
@@ -51,7 +51,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
       ],
       "cursos": 38,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_B_5.json",
@@ -63,7 +63,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN CARLOS"
       ],
       "cursos": 37,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_B_6.json",
@@ -75,7 +75,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN CARLOS"
       ],
       "cursos": 36,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_B_7.json",
@@ -87,7 +87,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN CARLOS"
       ],
       "cursos": 33,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_C_1.json",
@@ -98,7 +98,7 @@
         "CAMPUS TECNOLOGICO CENTRAL CARTAGO"
       ],
       "cursos": 39,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_C_2.json",
@@ -109,7 +109,7 @@
         "CAMPUS TECNOLOGICO CENTRAL CARTAGO"
       ],
       "cursos": 39,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_C_3.json",
@@ -120,7 +120,7 @@
         "CAMPUS TECNOLOGICO CENTRAL CARTAGO"
       ],
       "cursos": 39,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_H_1.json",
@@ -135,7 +135,7 @@
         "CENTRO ACADEMICO DE LIMON"
       ],
       "cursos": 12,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_H_2.json",
@@ -150,7 +150,7 @@
         "CENTRO ACADEMICO DE LIMON"
       ],
       "cursos": 16,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_H_3.json",
@@ -165,7 +165,7 @@
         "CENTRO ACADEMICO DE LIMON"
       ],
       "cursos": 13,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_H_4.json",
@@ -180,7 +180,7 @@
         "CENTRO ACADEMICO DE LIMON"
       ],
       "cursos": 10,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_H_5.json",
@@ -195,7 +195,7 @@
         "CENTRO ACADEMICO DE LIMON"
       ],
       "cursos": 18,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_H_6.json",
@@ -209,7 +209,7 @@
         "CENTRO ACADEMICO DE ALAJUELA"
       ],
       "cursos": 14,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_S_1.json",
@@ -224,7 +224,7 @@
         "CENTRO ACADEMICO DE LIMON"
       ],
       "cursos": 718,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_S_2.json",
@@ -239,7 +239,7 @@
         "CENTRO ACADEMICO DE LIMON"
       ],
       "cursos": 716,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_T_1.json",
@@ -251,7 +251,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
       ],
       "cursos": 13,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_T_2.json",
@@ -263,7 +263,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
       ],
       "cursos": 16,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_T_3.json",
@@ -275,7 +275,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
       ],
       "cursos": 13,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_T_4.json",
@@ -287,7 +287,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
       ],
       "cursos": 13,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2026_V_1.json",
@@ -302,7 +302,7 @@
         "CENTRO ACADEMICO DE LIMON"
       ],
       "cursos": 138,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2027_B_1.json",
@@ -314,7 +314,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN CARLOS"
       ],
       "cursos": 34,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2027_C_1.json",
@@ -325,7 +325,7 @@
         "CAMPUS TECNOLOGICO CENTRAL CARTAGO"
       ],
       "cursos": 37,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2027_S_1.json",
@@ -340,7 +340,7 @@
         "CENTRO ACADEMICO DE LIMON"
       ],
       "cursos": 700,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     },
     {
       "archivo": "2027_T_1.json",
@@ -352,7 +352,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
       ],
       "cursos": 23,
-      "visto": "2026-12-25"
+      "visto": "2026-12-26"
     }
   ]
 }
