@@ -1,6 +1,6 @@
 {
   "universidad": "TEC",
-  "actualizado": "2026-12-31T18:55:57",
+  "actualizado": "2027-01-01T19:34:41",
   "recintos": [
     {
       "archivo": "2026_B_1.json",
@@ -314,7 +314,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN CARLOS"
       ],
       "cursos": 34,
-      "visto": "2026-12-31"
+      "visto": "2027-01-01"
     },
     {
       "archivo": "2027_C_1.json",
@@ -325,7 +325,7 @@
         "CAMPUS TECNOLOGICO CENTRAL CARTAGO"
       ],
       "cursos": 37,
-      "visto": "2026-12-31"
+      "visto": "2027-01-01"
     },
     {
       "archivo": "2027_S_1.json",
@@ -340,7 +340,7 @@
         "CENTRO ACADEMICO DE LIMON"
       ],
       "cursos": 700,
-      "visto": "2026-12-31"
+      "visto": "2027-01-01"
     },
     {
       "archivo": "2027_T_1.json",
@@ -352,7 +352,7 @@
         "CAMPUS TECNOLOGICO LOCAL SAN JOSE"
       ],
       "cursos": 23,
-      "visto": "2026-12-31"
+      "visto": "2027-01-01"
     }
   ]
 }

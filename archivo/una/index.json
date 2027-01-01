@@ -1,6 +1,6 @@
 {
   "universidad": "UNA",
-  "actualizado": "2026-12-31T18:57:23",
+  "actualizado": "2027-01-01T19:34:47",
   "recintos": [
     {
       "archivo": "202600.json",
@@ -127,7 +127,7 @@
         "Campus Omar Dengo"
       ],
       "cursos": 130,
-      "visto": "2026-12-31"
+      "visto": "2027-01-01"
     }
   ]
 }
